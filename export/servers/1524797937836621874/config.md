@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+  - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -106,7 +106,7 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+    - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players

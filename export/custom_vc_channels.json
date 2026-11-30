@@ -65,7 +65,14 @@
       "exists_now": true
     },
     "panel_message_id": 1576407760931913879,
-    "active_custom_vcs": {}
+    "active_custom_vcs": {
+      "1576752624211071086": {
+        "owner": 1547837265961685072,
+        "banned": [],
+        "block_drags": false,
+        "created": 1795997520.4876702
+      }
+    }
   },
   "1506692944604823696": {
     "server_name": "OG-Bunny  (testing server)",

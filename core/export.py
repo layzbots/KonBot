@@ -204,7 +204,7 @@ def collect(bot, afk_data: dict) -> dict:
                 raw_settings[key] = val
         shop_items = db.shop_list(gid)
         afk = {u: v for u, v in afk_all.items() if str(v.get("guild_id")) == str(gid)}
-        afk_view = {u: {"reason": v.get("reason"), "since": v.get("since"), "old_nick": v.get("old_nick"),
+        afk_view = {u.split(":")[-1]: {"reason": v.get("reason"), "since": v.get("since"), "old_nick": v.get("old_nick"),
                         "mentions_waiting": len(v.get("mentions", []))} for u, v in afk.items()}
         players = db.conn.execute("SELECT COUNT(*) FROM users WHERE guild_id=?", (gid,)).fetchone()[0]
         for (uid,) in db.conn.execute("SELECT user_id FROM users WHERE guild_id=?", (gid,)):

@@ -9,6 +9,15 @@
    "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 883620221112434718,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
   }
  ],
  "channel_progress": [],
@@ -17,15 +26,7 @@
  "purchases": [],
  "settings": [],
  "point_log": [],
- "left_members": [
-  {
-   "guild_id": 1559521164194353232,
-   "user_id": 1536301558759821422,
-   "name": "Skyper_17 (@skyper_17.)",
-   "roles": "[1559531207127994418]",
-   "left_ts": 1795948121.5214715
-  }
- ],
+ "left_members": [],
  "aura_log": [],
  "transfer_log": []
 }

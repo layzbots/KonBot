@@ -1052,7 +1052,12 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
       - **vc_need_others**: no
       - **vc_need_muted**: no
       - **vc_disabled_channels**: *(empty)*
-- **active_custom_vcs**: *(empty)*
+- **active_custom_vcs**:
+  - **1576752624211071086** → #senvator.:
+    - **owner**: `1547837265961685072` → !! Lynx (lynx._.96)
+    - **banned**: *(empty)*
+    - **block_drags**: no
+    - **created**: 1795997520 (2026-11-30 00:12 UTC)
 
 ### Custom VC protection ($customvc config)
 
@@ -1194,15 +1199,6 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
 
 ### Role commands ($setrole)
 
-- **setmemer**:
-  - **role**: `1488691235970351105` → @︲Memer」
-  - **allowed**: *none*
-- **sethomies**:
-  - **role**: `1488691239678378015` → @ゝHomies ⌝
-  - **allowed**: *none*
-- **setguest**:
-  - **role**: `1488691229838540904` → @︲Server Guest」
-  - **allowed**: *none*
 - **setog**:
   - **role**: `1488691230861951078` → @︲OG Spider」
   - **allowed**: *none*
@@ -1214,6 +1210,9 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
   - **allowed**: *none*
 - **staff**:
   - **role**: `1488691195847643227` → @ゝStaff Team ⌝
+  - **allowed**: *none*
+- **mod**:
+  - **role**: `1488691189245939813` → @ゝMod ⌝
   - **allowed**: *none*
 
 ### Tickets ($ticket)
@@ -1374,7 +1373,7 @@ __select category from the dropdown menu to contact us__`
     - **created**: 1795691788 (2026-11-26 11:16 UTC)
     - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
     - **claimed_at**: 1795723420 (2026-11-26 20:03 UTC)
-    - **first_reply_by**: `1547837265961685072`
+    - **first_reply_by**: `1547837265961685072` → !! Lynx (lynx._.96)
     - **first_reply_at**: 1795691862 (2026-11-26 11:17 UTC)
     - **answer**: 50m
     - **log**:
@@ -1388,7 +1387,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Giveaways ($giveaway)
 
-- **counter**: 5
+- **counter**: 7
 - **templates**:
   - **bauni**:
     - **name**: Bauni
@@ -1452,7 +1451,157 @@ __select category from the dropdown menu to contact us__`
           - **phrase**: bauni
           - **target**: `1425991437396217960`
           - **channel**: *none*
-- **active**: *(empty)*
+- **active**:
+  - **1576753900680118315**:
+    - **n**: 6
+    - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
+    - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
+    - **msg**: `1576753900680118315`
+    - **host**: `650534818517483526` → Lazy (whysolayz)
+    - **start**: 1795997824 (2026-11-30 00:17 UTC)
+    - **end**: 1796084224
+    - **cfg**:
+      - **title**: GIVEAWAY
+      - **prize**: Role
+      - **description**: Click the button below to enter!
+      - **winners**: 2
+      - **duration**: 86400
+      - **color**: 10181046
+      - **image**:
+        - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&
+        - **ref**:
+          - **c**: `1572663742091632681`
+          - **m**: `1574622625496436830`
+      - **thumbnail**:
+        - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
+        - **ref**:
+          - **c**: `1572663742091632681`
+          - **m**: `1574622703137194117`
+      - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+      - **emojis**:
+        - **title**: `<a:spider_disc:1517500076782649477>`
+        - **prize**: `<a:giveaway:1571559456037277837>`
+        - **winners**: `<a:dancing_star:1572638621813440643>`
+        - **host**: `<a:Madira_yo:1570284031457890314>`
+        - **ends**: `<a:Oliviaaa_nooooo:1570284034532188210>`
+        - **req**: `<a:exo_announce:1565559608502657125>`
+        - **entries**: `<a:Spider_Hero:1517496670697422918>`
+        - **todo**: `<:LazyCafeDogesh:1570285024895434802>`
+        - **done**: `<:spider_mastiii:1573018958813208587>`
+        - **ended**: `<:53joker:1572657288915845301>`
+      - **buttons**:
+        - **join**:
+          - **label**: Join Giveaway
+          - **emoji**: `<a:Madira_dance:1570574375160385546>`
+          - **style**: primary
+          - **ended_label**: Giveaway Ended
+        - **entries**:
+          - **emoji**: `<a:scrajj:1570284076609568919>`
+          - **show**: yes
+        - **progress**:
+          - **label**: My Progress
+          - **emoji**: `<a:Cat:1570284005067198464>`
+          - **show**: yes
+      - **prize_role**:
+        - **role**: `1488691203858890833` → @ゝ2x XP Boost ⌝
+        - **mode**: permanent
+        - **seconds**: 604800
+      - **points**: 0
+      - **req**:
+        - **roles**: *(empty)*
+        - **roles_mode**: any
+        - **messages**:
+          - **count**: 0
+          - **exclude**:
+            - `1570386957056348251` → #╰ ¤〢Casino ︲☃️︲
+            - `1488691409744695417` → #🍃︲bot_usage⌝
+            - `1488691349212495892` → #╰ ¤〢Games ︲🎄︲
+        - **invites**: 0
+        - **task**:
+          - **enabled**: no
+          - **phrase**: happy birthday
+          - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
+          - **channel**: *none*
+    - **status**: active
+    - **entries**: 0
+    - **users_with_counted_messages**: 0
+    - **inviters**: 0
+    - **task_done**: 0
+  - **1576754043102171309**:
+    - **n**: 7
+    - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
+    - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
+    - **msg**: `1576754043102171309`
+    - **host**: `650534818517483526` → Lazy (whysolayz)
+    - **start**: 1795997857 (2026-11-30 00:17 UTC)
+    - **end**: 1796084257
+    - **cfg**:
+      - **title**: GIVEAWAY
+      - **prize**: Role
+      - **description**: Click the button below to enter!
+      - **winners**: 2
+      - **duration**: 86400
+      - **color**: 10181046
+      - **image**:
+        - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&
+        - **ref**:
+          - **c**: `1572663742091632681`
+          - **m**: `1574622625496436830`
+      - **thumbnail**:
+        - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
+        - **ref**:
+          - **c**: `1572663742091632681`
+          - **m**: `1574622703137194117`
+      - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+      - **emojis**:
+        - **title**: `<a:spider_disc:1517500076782649477>`
+        - **prize**: `<a:giveaway:1571559456037277837>`
+        - **winners**: `<a:dancing_star:1572638621813440643>`
+        - **host**: `<a:Madira_yo:1570284031457890314>`
+        - **ends**: `<a:Oliviaaa_nooooo:1570284034532188210>`
+        - **req**: `<a:exo_announce:1565559608502657125>`
+        - **entries**: `<a:Spider_Hero:1517496670697422918>`
+        - **todo**: `<:LazyCafeDogesh:1570285024895434802>`
+        - **done**: `<:spider_mastiii:1573018958813208587>`
+        - **ended**: `<:53joker:1572657288915845301>`
+      - **buttons**:
+        - **join**:
+          - **label**: Join Giveaway
+          - **emoji**: `<a:Madira_dance:1570574375160385546>`
+          - **style**: primary
+          - **ended_label**: Giveaway Ended
+        - **entries**:
+          - **emoji**: `<a:scrajj:1570284076609568919>`
+          - **show**: yes
+        - **progress**:
+          - **label**: My Progress
+          - **emoji**: `<a:Cat:1570284005067198464>`
+          - **show**: yes
+      - **prize_role**:
+        - **role**: `1488691203858890833` → @ゝ2x XP Boost ⌝
+        - **mode**: permanent
+        - **seconds**: 604800
+      - **points**: 0
+      - **req**:
+        - **roles**: *(empty)*
+        - **roles_mode**: any
+        - **messages**:
+          - **count**: 0
+          - **exclude**:
+            - `1570386957056348251` → #╰ ¤〢Casino ︲☃️︲
+            - `1488691409744695417` → #🍃︲bot_usage⌝
+            - `1488691349212495892` → #╰ ¤〢Games ︲🎄︲
+        - **invites**: 0
+        - **task**:
+          - **enabled**: no
+          - **phrase**: happy birthday
+          - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
+          - **channel**: *none*
+    - **status**: active
+    - **entries**: 1
+    - **users_with_counted_messages**: 0
+    - **inviters**: 0
+    - **task_done**: 0
 - **ended**:
   - **1574623540207026270**:
     - **n**: 1
@@ -1598,7 +1747,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+      - `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -1673,7 +1822,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -1751,7 +1900,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -1830,7 +1979,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
@@ -1856,7 +2005,7 @@ __select category from the dropdown menu to contact us__`
     - **gw**: 2
     - **tries**: 0
   - #3
-    - **u**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+    - **u**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
     - **r**: `1488691203858890833` → @ゝ2x XP Boost ⌝
     - **exp**: 1796181340 (2026-12-02 03:15 UTC)
     - **gw**: 2
@@ -1874,11 +2023,11 @@ __select category from the dropdown menu to contact us__`
       - **c**: `1572663742091632681`
       - **m**: `1574622625496436830`
   - **thumbnail**:
-    - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b06512b&is=6b04ffab&hm=c4796c70563ab85d7474fec6b78b04352403c2e59898060ef778cb6a0d0e89ed&
+    - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
     - **ref**:
       - **c**: `1572663742091632681`
       - **m**: `1574622703137194117`
-  - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+  - **channel**: `1572381729233051669` → #︲🛠・bot-kon」
   - **emojis**:
     - **title**: `<a:spider_disc:1517500076782649477>`
     - **prize**: `<a:giveaway:1571559456037277837>`
@@ -1921,7 +2070,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+      - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
       - **channel**: *none*
 
 ### Autoreact
@@ -1945,7 +2094,7 @@ __select category from the dropdown menu to contact us__`
     - `<a:Oliviaaa_nooooo:1570284034532188210>`
   - **1299765230011678834** → Meow-Gamer (soul_reaperx2):
     - `<:LazyCafeCat:1570284011136491742>`
-  - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
     - `<:cute:1569605481364852909>`
 
 ### Aura ($aura config)
@@ -2009,7 +2158,7 @@ __select category from the dropdown menu to contact us__`
     - **best_clean**: 6
     - **best_ms**: 1079
     - **train_best_avg**: 1223
-  - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
     - **games**: 1
     - **false_starts**: 1
     - **taps**: 10
@@ -2099,7 +2248,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 2
     - **scissors**: 1
-  - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
     - **games**: 2
     - **titles**: 1
     - **rounds_won**: 1
@@ -2132,7 +2281,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ (anshumanfr_):
+  - **1262248731353546763** → [AFK]Kαli Liηυx ⏱ (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2221,8 +2370,8 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
-  - **name**: Kαli Liηυx ⏱ (anshumanfr_)
+  - **id**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
+  - **name**: [AFK]Kαli Liηυx ⏱ (anshumanfr_)
   - **found**: yes
 - #2
   - **id**: `1154489620499800127` → Dark Ojas (darkojas)
@@ -2246,6 +2395,11 @@ __select category from the dropdown menu to contact us__`
   - **743845224287043665** → whoknow_008 (whoknow_008):
     - **reason**: AFK
     - **since**: 1795885867 (2026-11-28 17:11 UTC)
+    - **old_nick**: *none*
+    - **mentions_waiting**: 0
+  - **1172102565291364375** → Lily (lilybloom_12):
+    - **reason**: phone is not charged
+    - **since**: 1796007744 (2026-11-30 03:02 UTC)
     - **old_nick**: *none*
     - **mentions_waiting**: 0
 
@@ -2278,7 +2432,7 @@ __select category from the dropdown menu to contact us__`
       - `<a:Oliviaaa_nooooo:1570284034532188210>`
     - **1299765230011678834** → Meow-Gamer (soul_reaperx2):
       - `<:LazyCafeCat:1570284011136491742>`
-    - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+    - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
       - `<:cute:1569605481364852909>`
 - **cmd_disable**:
   - **rules**:
@@ -2302,7 +2456,7 @@ __select category from the dropdown menu to contact us__`
       - `1488691338026418288` → #╰ ¤〢Lounge ︲🍃︲
       - `1488691331848208415` → #╰ ¤〢Dashboard ︲🌿︲
 - **giveaway**:
-  - **counter**: 5
+  - **counter**: 7
   - **templates**:
     - **bauni**:
       - **name**: Bauni
@@ -2366,7 +2520,157 @@ __select category from the dropdown menu to contact us__`
             - **phrase**: bauni
             - **target**: `1425991437396217960`
             - **channel**: *none*
-  - **active**: *(empty)*
+  - **active**:
+    - **1576753900680118315**:
+      - **n**: 6
+      - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
+      - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
+      - **msg**: `1576753900680118315`
+      - **host**: `650534818517483526` → Lazy (whysolayz)
+      - **start**: 1795997824 (2026-11-30 00:17 UTC)
+      - **end**: 1796084224
+      - **cfg**:
+        - **title**: GIVEAWAY
+        - **prize**: Role
+        - **description**: Click the button below to enter!
+        - **winners**: 2
+        - **duration**: 86400
+        - **color**: 10181046
+        - **image**:
+          - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&
+          - **ref**:
+            - **c**: `1572663742091632681`
+            - **m**: `1574622625496436830`
+        - **thumbnail**:
+          - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
+          - **ref**:
+            - **c**: `1572663742091632681`
+            - **m**: `1574622703137194117`
+        - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+        - **emojis**:
+          - **title**: `<a:spider_disc:1517500076782649477>`
+          - **prize**: `<a:giveaway:1571559456037277837>`
+          - **winners**: `<a:dancing_star:1572638621813440643>`
+          - **host**: `<a:Madira_yo:1570284031457890314>`
+          - **ends**: `<a:Oliviaaa_nooooo:1570284034532188210>`
+          - **req**: `<a:exo_announce:1565559608502657125>`
+          - **entries**: `<a:Spider_Hero:1517496670697422918>`
+          - **todo**: `<:LazyCafeDogesh:1570285024895434802>`
+          - **done**: `<:spider_mastiii:1573018958813208587>`
+          - **ended**: `<:53joker:1572657288915845301>`
+        - **buttons**:
+          - **join**:
+            - **label**: Join Giveaway
+            - **emoji**: `<a:Madira_dance:1570574375160385546>`
+            - **style**: primary
+            - **ended_label**: Giveaway Ended
+          - **entries**:
+            - **emoji**: `<a:scrajj:1570284076609568919>`
+            - **show**: yes
+          - **progress**:
+            - **label**: My Progress
+            - **emoji**: `<a:Cat:1570284005067198464>`
+            - **show**: yes
+        - **prize_role**:
+          - **role**: `1488691203858890833` → @ゝ2x XP Boost ⌝
+          - **mode**: permanent
+          - **seconds**: 604800
+        - **points**: 0
+        - **req**:
+          - **roles**: *(empty)*
+          - **roles_mode**: any
+          - **messages**:
+            - **count**: 0
+            - **exclude**:
+              - `1570386957056348251` → #╰ ¤〢Casino ︲☃️︲
+              - `1488691409744695417` → #🍃︲bot_usage⌝
+              - `1488691349212495892` → #╰ ¤〢Games ︲🎄︲
+          - **invites**: 0
+          - **task**:
+            - **enabled**: no
+            - **phrase**: happy birthday
+            - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
+            - **channel**: *none*
+      - **status**: active
+      - **entries**: 0
+      - **users_with_counted_messages**: 0
+      - **inviters**: 0
+      - **task_done**: 0
+    - **1576754043102171309**:
+      - **n**: 7
+      - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
+      - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
+      - **msg**: `1576754043102171309`
+      - **host**: `650534818517483526` → Lazy (whysolayz)
+      - **start**: 1795997857 (2026-11-30 00:17 UTC)
+      - **end**: 1796084257
+      - **cfg**:
+        - **title**: GIVEAWAY
+        - **prize**: Role
+        - **description**: Click the button below to enter!
+        - **winners**: 2
+        - **duration**: 86400
+        - **color**: 10181046
+        - **image**:
+          - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&
+          - **ref**:
+            - **c**: `1572663742091632681`
+            - **m**: `1574622625496436830`
+        - **thumbnail**:
+          - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
+          - **ref**:
+            - **c**: `1572663742091632681`
+            - **m**: `1574622703137194117`
+        - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+        - **emojis**:
+          - **title**: `<a:spider_disc:1517500076782649477>`
+          - **prize**: `<a:giveaway:1571559456037277837>`
+          - **winners**: `<a:dancing_star:1572638621813440643>`
+          - **host**: `<a:Madira_yo:1570284031457890314>`
+          - **ends**: `<a:Oliviaaa_nooooo:1570284034532188210>`
+          - **req**: `<a:exo_announce:1565559608502657125>`
+          - **entries**: `<a:Spider_Hero:1517496670697422918>`
+          - **todo**: `<:LazyCafeDogesh:1570285024895434802>`
+          - **done**: `<:spider_mastiii:1573018958813208587>`
+          - **ended**: `<:53joker:1572657288915845301>`
+        - **buttons**:
+          - **join**:
+            - **label**: Join Giveaway
+            - **emoji**: `<a:Madira_dance:1570574375160385546>`
+            - **style**: primary
+            - **ended_label**: Giveaway Ended
+          - **entries**:
+            - **emoji**: `<a:scrajj:1570284076609568919>`
+            - **show**: yes
+          - **progress**:
+            - **label**: My Progress
+            - **emoji**: `<a:Cat:1570284005067198464>`
+            - **show**: yes
+        - **prize_role**:
+          - **role**: `1488691203858890833` → @ゝ2x XP Boost ⌝
+          - **mode**: permanent
+          - **seconds**: 604800
+        - **points**: 0
+        - **req**:
+          - **roles**: *(empty)*
+          - **roles_mode**: any
+          - **messages**:
+            - **count**: 0
+            - **exclude**:
+              - `1570386957056348251` → #╰ ¤〢Casino ︲☃️︲
+              - `1488691409744695417` → #🍃︲bot_usage⌝
+              - `1488691349212495892` → #╰ ¤〢Games ︲🎄︲
+          - **invites**: 0
+          - **task**:
+            - **enabled**: no
+            - **phrase**: happy birthday
+            - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
+            - **channel**: *none*
+      - **status**: active
+      - **entries**: 1
+      - **users_with_counted_messages**: 0
+      - **inviters**: 0
+      - **task_done**: 0
   - **ended**:
     - **1574623540207026270**:
       - **n**: 1
@@ -2512,7 +2816,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+        - `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -2587,7 +2891,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -2665,7 +2969,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -2744,7 +3048,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
@@ -2770,7 +3074,7 @@ __select category from the dropdown menu to contact us__`
       - **gw**: 2
       - **tries**: 0
     - #3
-      - **u**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+      - **u**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
       - **r**: `1488691203858890833` → @ゝ2x XP Boost ⌝
       - **exp**: 1796181340 (2026-12-02 03:15 UTC)
       - **gw**: 2
@@ -2788,11 +3092,11 @@ __select category from the dropdown menu to contact us__`
         - **c**: `1572663742091632681`
         - **m**: `1574622625496436830`
     - **thumbnail**:
-      - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b06512b&is=6b04ffab&hm=c4796c70563ab85d7474fec6b78b04352403c2e59898060ef778cb6a0d0e89ed&
+      - **url**: https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&
       - **ref**:
         - **c**: `1572663742091632681`
         - **m**: `1574622703137194117`
-    - **channel**: `1517397020049014926` → #🌿︲giveaway⌝
+    - **channel**: `1572381729233051669` → #︲🛠・bot-kon」
     - **emojis**:
       - **title**: `<a:spider_disc:1517500076782649477>`
       - **prize**: `<a:giveaway:1571559456037277837>`
@@ -2835,7 +3139,7 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+        - **target**: `1262248731353546763` → [AFK]Kαli Liηυx ⏱ (anshumanfr_)
         - **channel**: *none*
 - **guessanime**:
   - **channel**: `1575970396094599298` → #🎄︲guessanime⌝
@@ -2925,7 +3229,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 2
     - **scissors**: 1
-  - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
     - **games**: 2
     - **titles**: 1
     - **rounds_won**: 1
@@ -2958,7 +3262,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ (anshumanfr_):
+  - **1262248731353546763** → [AFK]Kαli Liηυx ⏱ (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -3016,15 +3320,6 @@ __select category from the dropdown menu to contact us__`
   - **enabled_channels**: *(empty)*
   - **vc_disabled_channels**: *(empty)*
 - **rolecmds**:
-  - **setmemer**:
-    - **role**: `1488691235970351105` → @︲Memer」
-    - **allowed**: *none*
-  - **sethomies**:
-    - **role**: `1488691239678378015` → @ゝHomies ⌝
-    - **allowed**: *none*
-  - **setguest**:
-    - **role**: `1488691229838540904` → @︲Server Guest」
-    - **allowed**: *none*
   - **setog**:
     - **role**: `1488691230861951078` → @︲OG Spider」
     - **allowed**: *none*
@@ -3036,6 +3331,9 @@ __select category from the dropdown menu to contact us__`
     - **allowed**: *none*
   - **staff**:
     - **role**: `1488691195847643227` → @ゝStaff Team ⌝
+    - **allowed**: *none*
+  - **mod**:
+    - **role**: `1488691189245939813` → @ゝMod ⌝
     - **allowed**: *none*
 - **shop**:
   - **per_page**: 5
@@ -3198,7 +3496,7 @@ __select category from the dropdown menu to contact us__`
       - **created**: 1795691788 (2026-11-26 11:16 UTC)
       - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
       - **claimed_at**: 1795723420 (2026-11-26 20:03 UTC)
-      - **first_reply_by**: `1547837265961685072`
+      - **first_reply_by**: `1547837265961685072` → !! Lynx (lynx._.96)
       - **first_reply_at**: 1795691862 (2026-11-26 11:17 UTC)
       - **answer**: 50m
       - **log**:
@@ -3250,7 +3548,7 @@ __select category from the dropdown menu to contact us__`
     - **best_clean**: 6
     - **best_ms**: 1079
     - **train_best_avg**: 1223
-  - **1409148182944022699** → [T MOD] BRAVY (deleted_user_981649627401):
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
     - **games**: 1
     - **false_starts**: 1
     - **taps**: 10
@@ -3536,7 +3834,7 @@ __select category from the dropdown menu to contact us__`
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+  - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -3607,7 +3905,7 @@ __select category from the dropdown menu to contact us__`
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → Kαli Liηυx ⏱ (anshumanfr_)
+    - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players
@@ -3835,7 +4133,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 27 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
+- 28 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
 
 ## Vortex's Empire | FREE REWARDS  (`1543872217920573493`)
 
@@ -4362,7 +4660,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 506 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 507 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
 
 ## Amoxy's Nation  (`1553315223732232192`)
 
@@ -4754,7 +5052,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 1 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
+- 2 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
 
 ## Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ  (`1561595482604703805`)
 

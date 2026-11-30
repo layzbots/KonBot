@@ -784,43 +784,7 @@
    "ts": 1795859122.6747792
   }
  ],
- "left_members": [
-  {
-   "guild_id": 1556044009661530124,
-   "user_id": 1447873356669124721,
-   "name": "!    Srbloxyy (@srbloxyy)",
-   "roles": "[1574617260595871814]",
-   "left_ts": 1795938934.6066637
-  },
-  {
-   "guild_id": 1556044009661530124,
-   "user_id": 1501125524142162020,
-   "name": "Hristogamer99alt (@hristogamer99alt)",
-   "roles": "[1574617260595871814]",
-   "left_ts": 1795954075.3654594
-  },
-  {
-   "guild_id": 1556044009661530124,
-   "user_id": 1222502100748206130,
-   "name": "Syroxarzus (@muratistazy)",
-   "roles": "[1574617260595871814]",
-   "left_ts": 1795956527.2591565
-  },
-  {
-   "guild_id": 1556044009661530124,
-   "user_id": 1471240975224541296,
-   "name": "Ron (@ovaheards)",
-   "roles": "[1574617260595871814]",
-   "left_ts": 1795965654.3623762
-  },
-  {
-   "guild_id": 1556044009661530124,
-   "user_id": 1405826373255430186,
-   "name": "alookhalo (@alookhaogekyaplsss)",
-   "roles": "[1574617260595871814]",
-   "left_ts": 1795982493.6618967
-  }
- ],
+ "left_members": [],
  "aura_log": [],
  "transfer_log": []
 }

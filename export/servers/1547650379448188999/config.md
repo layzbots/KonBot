@@ -412,4 +412,4 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 506 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 507 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

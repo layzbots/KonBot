@@ -179,36 +179,7 @@
    "ts": 1795771074.630478
   }
  ],
- "left_members": [
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1510500939197321217,
-   "name": "Harsh💀 (@aryan097722)",
-   "roles": "[]",
-   "left_ts": 1795955017.5359972
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 747773209666912266,
-   "name": "! Aarav | Buying Drags (@aaravcricket18_new)",
-   "roles": "[]",
-   "left_ts": 1795955170.0433328
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1523693478247272480,
-   "name": "𝚊𝚜𝚝𝚎𝚛𝚛! | dm for rebirths (@yoasternos.)",
-   "roles": "[]",
-   "left_ts": 1795963302.06215
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1554971391781113878,
-   "name": "xxx (@rexswe2)",
-   "roles": "[1569994567023857705]",
-   "left_ts": 1795973340.99903
-  }
- ],
+ "left_members": [],
  "aura_log": [],
  "transfer_log": []
 }

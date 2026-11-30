@@ -74,14 +74,25 @@ def afk_len(text: str) -> int:
 class AFK(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
-        self.afk: dict[int, dict] = {}
+        self.afk: dict[tuple[int, int], dict] = {}   # (guild_id, user_id) -> data: AFK is per server
         self.tag_enabled: dict[int, bool] = {}
 
     # ---------- storage ----------
+    @staticmethod
+    def parse_key(k, v: dict):
+        """File key -> (guild_id, user_id). New format "guild:user"; old format "user" (guild taken from the entry)."""
+        try:
+            if ":" in str(k):
+                g, u = str(k).split(":", 1)
+                return int(g), int(u)
+            return int(v.get("guild_id")), int(k)
+        except Exception:
+            return None
+
     def save(self):
         tmp = str(AFK_FILE) + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            json.dump({"afk": {str(k): v for k, v in self.afk.items()},
+            json.dump({"afk": {f"{g}:{u}": v for (g, u), v in self.afk.items()},
                        "tag": {str(k): v for k, v in self.tag_enabled.items()}}, f)
         os.replace(tmp, AFK_FILE)
 
@@ -90,7 +101,10 @@ class AFK(commands.Cog):
             try:
                 with open(AFK_FILE, "r", encoding="utf-8") as f:
                     d = json.load(f)
-                self.afk.update({int(k): v for k, v in d.get("afk", {}).items()})
+                for k, v in d.get("afk", {}).items():
+                    key = self.parse_key(k, v)
+                    if key:
+                        self.afk[key] = v
                 self.tag_enabled.update({int(k): v for k, v in d.get("tag", {}).items()})
             except Exception as e:
                 print("AFK data load error:", e)
@@ -144,8 +158,9 @@ class AFK(commands.Cog):
         ctx = await self.bot.get_context(message)
         is_afk_cmd = ctx.valid and ctx.command and ctx.command.name == "afk"
 
-        if message.author.id in self.afk and not is_afk_cmd:
-            data = self.afk.pop(message.author.id)
+        gid = message.guild.id
+        if (gid, message.author.id) in self.afk and not is_afk_cmd:
+            data = self.afk.pop((gid, message.author.id))
             self.save()
             await self.remove_afk_nick(message.author, data)
             view = MentionPager(self, message.author, data, message.author.id) if len(data["mentions"]) > MENTIONS_PER_PAGE else None
@@ -154,9 +169,9 @@ class AFK(commands.Cog):
         if not is_afk_cmd:
             embeds, seen = [], set()
             for user in message.mentions:
-                if user.id in self.afk and user.id != message.author.id and not user.bot and user.id not in seen:
+                if (gid, user.id) in self.afk and user.id != message.author.id and not user.bot and user.id not in seen:
                     seen.add(user.id)
-                    data = self.afk[user.id]
+                    data = self.afk[(gid, user.id)]
                     data["mentions"].append({
                         "author": message.author.display_name,
                         "channel_id": message.channel.id,
@@ -190,7 +205,7 @@ class AFK(commands.Cog):
             return await ctx.reply(f"{I.s('cross')} Keep the reason under **{AFK_MAX}** characters (yours is {n}).", mention_author=False,
                                    allowed_mentions=discord.AllowedMentions.none())
         data = {"reason": reason, "since": time.time(), "guild_id": ctx.guild.id, "old_nick": None, "mentions": []}
-        self.afk[ctx.author.id] = data
+        self.afk[(ctx.guild.id, ctx.author.id)] = data
         await self.set_afk_nick(ctx.author, data)
         self.save()
         e = discord.Embed(description=f"{I.s('moon')} **You're now AFK**\n{I.s('info')} **Reason:** {reason}", color=BLURPLE)

@@ -882,8 +882,9 @@ class Backup(commands.Cog):
             return 0
         n = 0
         for k, v in (inc.get("afk") or {}).items():
-            if int(k) not in cog.afk:
-                cog.afk[int(k)] = v
+            key = cog.parse_key(k, v)
+            if key and key not in cog.afk:
+                cog.afk[key] = v
                 n += 1
         for k, v in (inc.get("tag") or {}).items():
             cog.tag_enabled.setdefault(int(k), v)
