@@ -1,0 +1,55 @@
+{
+  "afk": {
+    "1512822379061969028": {
+      "reason": "sone ja raha",
+      "since": 1794505670.9405162,
+      "guild_id": 1488690726870057165,
+      "old_nick": null,
+      "mentions": []
+    },
+    "1502235313081290855": {
+      "reason": "gn",
+      "since": 1794852923.8723984,
+      "guild_id": 1488690726870057165,
+      "old_nick": null,
+      "mentions": [
+        {
+          "author": "TheSKY",
+          "channel_id": 1571917188183363594,
+          "url": "https://discord.com/channels/1488690726870057165/1571917188183363594/1571951848339013683",
+          "content": "Gn"
+        }
+      ]
+    },
+    "743845224287043665": {
+      "reason": "AFK",
+      "since": 1795885866.9912105,
+      "guild_id": 1488690726870057165,
+      "old_nick": null,
+      "mentions": []
+    },
+    "1418933578007580683": {
+      "reason": "Sleeping",
+      "since": 1795973249.3518677,
+      "guild_id": 1553315223732232192,
+      "old_nick": null,
+      "mentions": [
+        {
+          "author": "Bokura",
+          "channel_id": 1576582115267715102,
+          "url": "https://discord.com/channels/1553315223732232192/1576582115267715102/1576651129939296368",
+          "content": "<@1510881768792789002> <@1418933578007580683> cisters tag udadiya kya"
+        },
+        {
+          "author": "Mod | DESKYY",
+          "channel_id": 1574702120882675782,
+          "url": "https://discord.com/channels/1553315223732232192/1574702120882675782/1576659138300350556",
+          "content": "<@1418933578007580683> mere naam ko bhi  gradient kr do"
+        }
+      ]
+    }
+  },
+  "tag": {
+    "1488690726870057165": false
+  }
+}

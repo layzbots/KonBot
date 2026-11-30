@@ -1,0 +1,902 @@
+{
+  "bot": "Kon#9118",
+  "created": "2026-11-30T00:02:18.496365+00:00",
+  "reason": "Automatic (every 30s)",
+  "status": "online",
+  "backup_number": 2026,
+  "kind": "code",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 199,
+      "sha1": "8218be7fa2bc36fb8f46a3dbed7a21c2a90069b3"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1062,
+      "sha1": "36ad5db07bbcf587ebbcd574d0ad4557813230c1"
+    },
+    {
+      "path": "README.md",
+      "size": 25397,
+      "sha1": "9dd86d46d6bdd48130533d6c4e464547c8738e5f"
+    },
+    {
+      "path": "assets/guess_anime.json",
+      "size": 8699,
+      "sha1": "d9f450db1ec2ce510b0b2b75834a3b64dfcbc56c"
+    },
+    {
+      "path": "assets/guess_emoji.json",
+      "size": 6874,
+      "sha1": "55996958f67efd430a132adfdb02357b2183ae19"
+    },
+    {
+      "path": "assets/kon_banner.gif",
+      "size": 322728,
+      "sha1": "dbc4105c5efdd56211eab92937eb8258d695e7eb"
+    },
+    {
+      "path": "assets/panel.gif",
+      "size": 1234139,
+      "sha1": "4174f1f5a39cf10166d474b0ccb6659d9f215ee1"
+    },
+    {
+      "path": "assets/panel.png",
+      "size": 66365,
+      "sha1": "2379ef55e969ddf9919d2d12cf8025e6c184afd2"
+    },
+    {
+      "path": "assets/words.txt",
+      "size": 1098525,
+      "sha1": "8a938df44fb6d666d7abbe4b759cc0c233feb815"
+    },
+    {
+      "path": "assets/words_extra.txt",
+      "size": 57,
+      "sha1": "ee62434494e57a502a6737eb5aee8dab93ea5442"
+    },
+    {
+      "path": "cogs/admin.py",
+      "size": 8387,
+      "sha1": "f648d5ca896acd0549859bf619a550fb731fdac5"
+    },
+    {
+      "path": "cogs/afk.py",
+      "size": 9834,
+      "sha1": "f5f46c04afdd4b13a83a7098b3e4ea7ec3acfa07"
+    },
+    {
+      "path": "cogs/aura.py",
+      "size": 16046,
+      "sha1": "6358f4723ee012f9704d6f42224d1b6ad119fa54"
+    },
+    {
+      "path": "cogs/autoreact.py",
+      "size": 16129,
+      "sha1": "6659e66b577d008b203a700d1cb1e4247ec4f051"
+    },
+    {
+      "path": "cogs/backup.py",
+      "size": 47880,
+      "sha1": "d6a480ed32e9b3ac416bf0adba9ba53e3ecaef34"
+    },
+    {
+      "path": "cogs/blacktea.py",
+      "size": 23355,
+      "sha1": "7e1c3f9feb0a40998ec1692f8ed8ab03d6b41744"
+    },
+    {
+      "path": "cogs/cmdcontrol.py",
+      "size": 25020,
+      "sha1": "bc8317c979c780a053890fef8ef1b6728a3f1016"
+    },
+    {
+      "path": "cogs/dashboard_api.py",
+      "size": 19134,
+      "sha1": "92d51418bc6063770dd8fc94566af847357eeea4"
+    },
+    {
+      "path": "cogs/drag.py",
+      "size": 5238,
+      "sha1": "f9a55793b45a70cdeed7bf519078c1066e462ac8"
+    },
+    {
+      "path": "cogs/errors.py",
+      "size": 4978,
+      "sha1": "e1eb0f80d9234965216fe9fad588b83f7d279c5f"
+    },
+    {
+      "path": "cogs/expressions.py",
+      "size": 37814,
+      "sha1": "2fc0f9c79f378deae677a34549a09dd85082e7d2"
+    },
+    {
+      "path": "cogs/games.py",
+      "size": 2354,
+      "sha1": "8a2ec902abfc1f3bb6243b43c86a4eb9865f71a4"
+    },
+    {
+      "path": "cogs/giveaway.py",
+      "size": 91642,
+      "sha1": "40df7594605ea8cf5f38bf73c890344438a25111"
+    },
+    {
+      "path": "cogs/guessanime.py",
+      "size": 22148,
+      "sha1": "0245d8f63c6ac95da85630a632383c5f876d1da3"
+    },
+    {
+      "path": "cogs/guessemoji.py",
+      "size": 13396,
+      "sha1": "d7f1474c5e7c9570d9cc0d467f590570e22b6714"
+    },
+    {
+      "path": "cogs/handfight.py",
+      "size": 17705,
+      "sha1": "6a4d339b40c563f15576c9966694403d47287d1e"
+    },
+    {
+      "path": "cogs/imagehost.py",
+      "size": 18904,
+      "sha1": "89fd6898af9a79f23ce5e51d64c75fa5adae5551"
+    },
+    {
+      "path": "cogs/interface.py",
+      "size": 8856,
+      "sha1": "28386d555d7ca15ccd05fd408294d5b7ab83dc7c"
+    },
+    {
+      "path": "cogs/lazytop.py",
+      "size": 15294,
+      "sha1": "d0e4db4a13c546d091093868977cd58d3f9b2e82"
+    },
+    {
+      "path": "cogs/meta.py",
+      "size": 38668,
+      "sha1": "502449e01855433c461a6df86b1a854563dda25f"
+    },
+    {
+      "path": "cogs/points.py",
+      "size": 37485,
+      "sha1": "bf844d6dc00bd0cd10fd6bc773673a286013ca15"
+    },
+    {
+      "path": "cogs/prefixes.py",
+      "size": 6465,
+      "sha1": "e0c3b4b789a8a539a8c7ea279c5b39749c6dfc21"
+    },
+    {
+      "path": "cogs/purge.py",
+      "size": 9476,
+      "sha1": "c01ee804715f2843afe232e7440e55daea08dcfc"
+    },
+    {
+      "path": "cogs/rolecmds.py",
+      "size": 10300,
+      "sha1": "0ec3cecd578c11c0ed31cd575d7903594f5e697f"
+    },
+    {
+      "path": "cogs/roletransfer.py",
+      "size": 23266,
+      "sha1": "3a9a8edb115a63f81780b5d78ca334d8800fc093"
+    },
+    {
+      "path": "cogs/selfroles.py",
+      "size": 37640,
+      "sha1": "b699434f69208c8bd8b7bd0b0acb8757da60c8bb"
+    },
+    {
+      "path": "cogs/shop.py",
+      "size": 22543,
+      "sha1": "8c2c99963916eaf941e1c8020d5ea9538cd47194"
+    },
+    {
+      "path": "cogs/simonsays.py",
+      "size": 14471,
+      "sha1": "c1b3a42af2ee0e39dcb557d22fd24764f6d2eaad"
+    },
+    {
+      "path": "cogs/soulguard.py",
+      "size": 4580,
+      "sha1": "9618472de521f39d37f9105f386e036c13cfb8b0"
+    },
+    {
+      "path": "cogs/status_api.py",
+      "size": 3547,
+      "sha1": "ae7cc973b843763d8426b852faa14046b91543b8"
+    },
+    {
+      "path": "cogs/tempcmd.py",
+      "size": 1928,
+      "sha1": "95b1e05d3d7cc2e9cea83b2fe33dbfdfde98b9ad"
+    },
+    {
+      "path": "cogs/tickets.py",
+      "size": 81577,
+      "sha1": "925e06ef6fad1fd9b35101bf347c49712d7faab8"
+    },
+    {
+      "path": "cogs/tictactoe.py",
+      "size": 10675,
+      "sha1": "9618da80d0dc93b7569eb4415935a2c659d56fd1"
+    },
+    {
+      "path": "cogs/timetap.py",
+      "size": 25166,
+      "sha1": "0cc02450a67dc695f1b4235fdf5d4659b7c6c240"
+    },
+    {
+      "path": "cogs/vc.py",
+      "size": 34213,
+      "sha1": "bc78ae55a33e2b69e4df6f9a41be9dd9f4b65f39"
+    },
+    {
+      "path": "core/chart.py",
+      "size": 5415,
+      "sha1": "b43142c879dc428be90b5353348d09e8bdd157f5"
+    },
+    {
+      "path": "core/checks.py",
+      "size": 1464,
+      "sha1": "fc13be27c262dd19cca9bfea06c04d187765ca2f"
+    },
+    {
+      "path": "core/config.py",
+      "size": 2460,
+      "sha1": "3f1b93ab200ff08e4a9e91c4c05def23a1a0b501"
+    },
+    {
+      "path": "core/db.py",
+      "size": 25123,
+      "sha1": "53ac1e760a08e1221d9dcc0eec1732442d0955f8"
+    },
+    {
+      "path": "core/emoji.py",
+      "size": 14113,
+      "sha1": "67d0f133864d40ec4ba90b3e2e005a07772a1862"
+    },
+    {
+      "path": "core/errors.py",
+      "size": 374,
+      "sha1": "24a3ac574832dce3c2c6dcab660fda6919870348"
+    },
+    {
+      "path": "core/export.py",
+      "size": 22425,
+      "sha1": "e942be2c1fad64e46fff0f8fb06630bb94f7e30f"
+    },
+    {
+      "path": "core/flair.py",
+      "size": 3805,
+      "sha1": "283bdf68220c055c4f75d7f4083703128cbd8451"
+    },
+    {
+      "path": "core/giveaway_logic.py",
+      "size": 10023,
+      "sha1": "80463b991fd521ada807a440082ea3b6cbc37243"
+    },
+    {
+      "path": "core/icons.py",
+      "size": 10352,
+      "sha1": "67590d8a3d932cad2e0e1001579db1d686b2329d"
+    },
+    {
+      "path": "core/media.py",
+      "size": 8761,
+      "sha1": "501994e9836c2393f3f9fb096362e9710e4c1b5e"
+    },
+    {
+      "path": "core/minigames.py",
+      "size": 26701,
+      "sha1": "92bdefa72bffc8f2a7cacc8a84f7d34bfee0084f"
+    },
+    {
+      "path": "core/names.py",
+      "size": 2376,
+      "sha1": "d3d8fd2d9507d592f317f1662071f7e0b7573b2b"
+    },
+    {
+      "path": "core/party.py",
+      "size": 20523,
+      "sha1": "d8150eb940a032181fda48afb0a0fe9fa8b5d3f1"
+    },
+    {
+      "path": "core/ratelimit.py",
+      "size": 3261,
+      "sha1": "6d14fb84ab6b05ea7b326b46495affa5afed19e2"
+    },
+    {
+      "path": "core/store.py",
+      "size": 2160,
+      "sha1": "7ddee4128fb63552ee7e3f51b95039e9b7831234"
+    },
+    {
+      "path": "core/transcript.py",
+      "size": 22097,
+      "sha1": "225843db21e1d515a45a42b736d6436b38cf3d35"
+    },
+    {
+      "path": "core/ui.py",
+      "size": 4222,
+      "sha1": "216aa661c0f19fccca36f0cea216c9b301bebec4"
+    },
+    {
+      "path": "export/LINKS.md",
+      "size": 1131,
+      "sha1": "486ed2f07601b66d6082970481aa78768ee1c39b"
+    },
+    {
+      "path": "export/SERVER_CONFIG.json",
+      "size": 181425,
+      "sha1": "56c9876e78d480023f2e18e0ae0e282f80e9f5cc"
+    },
+    {
+      "path": "export/SERVER_CONFIG.md",
+      "size": 170282,
+      "sha1": "5661784a0c197235c6217d3ccd837c1db5c7a292"
+    },
+    {
+      "path": "export/afk.json",
+      "size": 1621,
+      "sha1": "9c74512a4491758b3715e45ba546036e05583ac3"
+    },
+    {
+      "path": "export/custom_vc_channels.json",
+      "size": 7013,
+      "sha1": "bceb6fd77a1df01f9b53078c2a9de581c93e14b4"
+    },
+    {
+      "path": "export/db_dump.json",
+      "size": 4887524,
+      "sha1": "d6cf02adbaeed5d0b1aba8c75717c0ea2d83c4d7"
+    },
+    {
+      "path": "export/players_1154838258027606117.csv",
+      "size": 223,
+      "sha1": "4ab09dbe7a31f8bf67e064c8ef36638f95943aa4"
+    },
+    {
+      "path": "export/players_1469352773509189699.csv",
+      "size": 194,
+      "sha1": "5074ba8b9f394c1fb86a599cc2eb0472b3eb4d13"
+    },
+    {
+      "path": "export/players_1488690726870057165.csv",
+      "size": 12030,
+      "sha1": "2d25270b49027087aa111da2d2c72a8e70f336c7"
+    },
+    {
+      "path": "export/players_1506692944604823696.csv",
+      "size": 254,
+      "sha1": "ae8b646013fc7626bae8942f7ae5af9bf008f567"
+    },
+    {
+      "path": "export/players_1524797937836621874.csv",
+      "size": 2786,
+      "sha1": "94370b7e8d6b2f660f41cd186b317f28022464f7"
+    },
+    {
+      "path": "export/players_1528097634273984807.csv",
+      "size": 845,
+      "sha1": "d0b99fd6380f14eecbeb177db9e7e58f940da4f2"
+    },
+    {
+      "path": "export/players_1539934209530134618.csv",
+      "size": 1930,
+      "sha1": "a728277efe18d2ce9926a9cf5ad436c376cc79c0"
+    },
+    {
+      "path": "export/players_1543872217920573493.csv",
+      "size": 388,
+      "sha1": "9ca1c336b69c69278182fee3127975cfcf52abd6"
+    },
+    {
+      "path": "export/players_1547650379448188999.csv",
+      "size": 32640,
+      "sha1": "e98ccc7331422e38e0bfc1e7dd856aa1eac32070"
+    },
+    {
+      "path": "export/players_1553315223732232192.csv",
+      "size": 2080,
+      "sha1": "a9cb6e51c65463d730e91a58d2b90638aa1614f8"
+    },
+    {
+      "path": "export/players_1556044009661530124.csv",
+      "size": 4926,
+      "sha1": "4ce49a8729af4f91cbf76c0cb906b216bba71fdc"
+    },
+    {
+      "path": "export/players_1559521164194353232.csv",
+      "size": 184,
+      "sha1": "70238743fcdf44ad0464f6042f82684d360ea3d3"
+    },
+    {
+      "path": "export/players_1561595482604703805.csv",
+      "size": 607,
+      "sha1": "9a8359696809e41e01dfd02fbcbc664a30528ec7"
+    },
+    {
+      "path": "export/players_1562735431051903090.csv",
+      "size": 1294,
+      "sha1": "2630062b4655b4b413c2ec77aad0c297a3ba5fdd"
+    },
+    {
+      "path": "export/players_1564620144527806506.csv",
+      "size": 323,
+      "sha1": "df8951a09136964b413cdfe752a1d4718836214b"
+    },
+    {
+      "path": "export/players_1569526897614786571.csv",
+      "size": 258,
+      "sha1": "5bc0d127722ca1b4f07169cb0a93715a950bcf1c"
+    },
+    {
+      "path": "export/players_1574603839133192317.csv",
+      "size": 1491,
+      "sha1": "1b8167e2dd07e1cf52bbdc40145531ea809ee2c2"
+    },
+    {
+      "path": "export/servers/0/config.json",
+      "size": 1464,
+      "sha1": "db6cd11742b89963df4a96bcd179feaaf7c09f7f"
+    },
+    {
+      "path": "export/servers/0/config.md",
+      "size": 1840,
+      "sha1": "4384fa7c7255518e275a741fc0488f88ef0c7036"
+    },
+    {
+      "path": "export/servers/0/data.json",
+      "size": 217,
+      "sha1": "bb8bb72115948fb1004c691b95faecf383b141fb"
+    },
+    {
+      "path": "export/servers/0/database.json",
+      "size": 348,
+      "sha1": "8c1ce4714146f173bf01c31972c0d151baec70a6"
+    },
+    {
+      "path": "export/servers/1154838258027606117/config.json",
+      "size": 26894,
+      "sha1": "a3a91b1806b2a0a671e66a417214492b15764bce"
+    },
+    {
+      "path": "export/servers/1154838258027606117/config.md",
+      "size": 26041,
+      "sha1": "535f33bf09fce3c25aa4b3b592b95ebdc712a133"
+    },
+    {
+      "path": "export/servers/1154838258027606117/data.json",
+      "size": 916,
+      "sha1": "9e912c8641a7bc87cfedecde7927cfbc0f85cc0d"
+    },
+    {
+      "path": "export/servers/1154838258027606117/database.json",
+      "size": 12002,
+      "sha1": "0304a3d5040a8c9e0eeb18ebde6a64d3ef642a91"
+    },
+    {
+      "path": "export/servers/1469352773509189699/config.json",
+      "size": 1400,
+      "sha1": "a7984c2acf56b84426eeff8c85a6ffb628c60ca5"
+    },
+    {
+      "path": "export/servers/1469352773509189699/config.md",
+      "size": 1739,
+      "sha1": "7a7c94bdc0bc769ca94a1a79f000ab8281848615"
+    },
+    {
+      "path": "export/servers/1469352773509189699/data.json",
+      "size": 235,
+      "sha1": "f2d5a89986ce7a322934b2b2550c65f09b307f6b"
+    },
+    {
+      "path": "export/servers/1469352773509189699/database.json",
+      "size": 400,
+      "sha1": "afce58ca1dc8905c5f545f813562b627a4ac7261"
+    },
+    {
+      "path": "export/servers/1488690726870057165/config.json",
+      "size": 86251,
+      "sha1": "72617c4b4afe29da62d54a00349cfddb8eb41b03"
+    },
+    {
+      "path": "export/servers/1488690726870057165/config.md",
+      "size": 89961,
+      "sha1": "75aa844100c5fd99133a16a011b5642bbce1380d"
+    },
+    {
+      "path": "export/servers/1488690726870057165/data.json",
+      "size": 5181,
+      "sha1": "45170d6535b8c33953535a64e7053b1bec64d185"
+    },
+    {
+      "path": "export/servers/1488690726870057165/database.json",
+      "size": 4529067,
+      "sha1": "d1001d99c606c695436235a76aa76386f62a873d"
+    },
+    {
+      "path": "export/servers/1506692944604823696/config.json",
+      "size": 1412,
+      "sha1": "9419098492665f49f28cd39b74cfde8b410ea47b"
+    },
+    {
+      "path": "export/servers/1506692944604823696/config.md",
+      "size": 1751,
+      "sha1": "6f6620dea75d6ee44d74f76f298002abf9f4d310"
+    },
+    {
+      "path": "export/servers/1506692944604823696/data.json",
+      "size": 235,
+      "sha1": "dc9fca375fdc0e0887c8278d4efa2c373a8b45e2"
+    },
+    {
+      "path": "export/servers/1506692944604823696/database.json",
+      "size": 579,
+      "sha1": "bc75c0c4af9a312250a663e7b139bb6d49d1d9d0"
+    },
+    {
+      "path": "export/servers/1522544256307433562/config.json",
+      "size": 1406,
+      "sha1": "d86416ee28f0412801090f298a3209f642515513"
+    },
+    {
+      "path": "export/servers/1522544256307433562/config.md",
+      "size": 1746,
+      "sha1": "bef052f54a16b21c12f38d24098ef952300c1905"
+    },
+    {
+      "path": "export/servers/1522544256307433562/data.json",
+      "size": 235,
+      "sha1": "0a4e83f84c03cc4e3d0bb345080992748e2c648a"
+    },
+    {
+      "path": "export/servers/1524797937836621874/config.json",
+      "size": 1627,
+      "sha1": "2c0763dfb7c39b47bb43b8982ebcca4ac59318bc"
+    },
+    {
+      "path": "export/servers/1524797937836621874/config.md",
+      "size": 2043,
+      "sha1": "5e558c0661dc85db8afeba5f96ad7838ae173fec"
+    },
+    {
+      "path": "export/servers/1524797937836621874/data.json",
+      "size": 235,
+      "sha1": "1adeb700ac26be8c373fe6b17063bd380d4f4b58"
+    },
+    {
+      "path": "export/servers/1524797937836621874/database.json",
+      "size": 9900,
+      "sha1": "11c56d3d83d65bbfc2d6ea01d7b6b266642eb570"
+    },
+    {
+      "path": "export/servers/1528097634273984807/config.json",
+      "size": 1456,
+      "sha1": "70756f32eaf84912934a5e24b9d463985f7b416e"
+    },
+    {
+      "path": "export/servers/1528097634273984807/config.md",
+      "size": 1795,
+      "sha1": "94b53bce0f4fe4c2499005ee0fecb1e20ff94bf8"
+    },
+    {
+      "path": "export/servers/1528097634273984807/data.json",
+      "size": 235,
+      "sha1": "dc8b1d56e3bf85b2b3b7adc535c535216b5448f6"
+    },
+    {
+      "path": "export/servers/1528097634273984807/database.json",
+      "size": 2165,
+      "sha1": "52a7fcb9cd5bd9ee152d9083a35e722127630e7f"
+    },
+    {
+      "path": "export/servers/1539934209530134618/config.json",
+      "size": 1895,
+      "sha1": "bec93b263217bcc47e5fe4503055068ed8f66edb"
+    },
+    {
+      "path": "export/servers/1539934209530134618/config.md",
+      "size": 2276,
+      "sha1": "3380a930c7fbe0947f921a5987bb6c5db65d1387"
+    },
+    {
+      "path": "export/servers/1539934209530134618/data.json",
+      "size": 235,
+      "sha1": "4a6f2fa62a825258a96863492836e16e21547752"
+    },
+    {
+      "path": "export/servers/1539934209530134618/database.json",
+      "size": 7560,
+      "sha1": "ed240002a9eee38ca49b1f97a423a99d9a921adb"
+    },
+    {
+      "path": "export/servers/1543872217920573493/config.json",
+      "size": 1635,
+      "sha1": "f5f712f394ebed58ed1ba025e381a85660b0e693"
+    },
+    {
+      "path": "export/servers/1543872217920573493/config.md",
+      "size": 2019,
+      "sha1": "6a495c2d040d291ca77ee08a5def462693f66394"
+    },
+    {
+      "path": "export/servers/1543872217920573493/data.json",
+      "size": 235,
+      "sha1": "e65393a67da0934bdb2b499695c7576384c1ce98"
+    },
+    {
+      "path": "export/servers/1543872217920573493/database.json",
+      "size": 1270,
+      "sha1": "9b74992666f7d3243212b27f6b6b18a2f52464b3"
+    },
+    {
+      "path": "export/servers/1547650379448188999/config.json",
+      "size": 11585,
+      "sha1": "7c42cf10d0468ed7c545cec8b777c2d9b8756f98"
+    },
+    {
+      "path": "export/servers/1547650379448188999/config.md",
+      "size": 12956,
+      "sha1": "9147911982b143d89966b83b1661d056e73f2a21"
+    },
+    {
+      "path": "export/servers/1547650379448188999/data.json",
+      "size": 548,
+      "sha1": "8ad5c9de81c585d351580bbf969d84bddb7b5036"
+    },
+    {
+      "path": "export/servers/1547650379448188999/database.json",
+      "size": 265610,
+      "sha1": "cdb08995a5bc8c45736a1f1d9bb22823bbd4fd79"
+    },
+    {
+      "path": "export/servers/1553315223732232192/config.json",
+      "size": 3713,
+      "sha1": "74f52be18574c0a5b390c25df87ffcb2b94c598b"
+    },
+    {
+      "path": "export/servers/1553315223732232192/config.md",
+      "size": 4394,
+      "sha1": "921a702e22aabeaa8292051510fa13885d25a260"
+    },
+    {
+      "path": "export/servers/1553315223732232192/data.json",
+      "size": 1745,
+      "sha1": "6361bc118248f3d6ec2edd2c9f6271ecd1ff614c"
+    },
+    {
+      "path": "export/servers/1553315223732232192/database.json",
+      "size": 13554,
+      "sha1": "e20d543f99691e59299146f5073bfe6b9edfdd3d"
+    },
+    {
+      "path": "export/servers/1556044009661530124/config.json",
+      "size": 1568,
+      "sha1": "4036b1eced761e0fa53bc30f7205dae70b365ed8"
+    },
+    {
+      "path": "export/servers/1556044009661530124/config.md",
+      "size": 1890,
+      "sha1": "26bffe4f96fbe45049e3c77d5cf3ebfbd0b6e3ce"
+    },
+    {
+      "path": "export/servers/1556044009661530124/data.json",
+      "size": 235,
+      "sha1": "a3c7f25bcb9b5ceca47c0d17592e6fff9eac65cb"
+    },
+    {
+      "path": "export/servers/1556044009661530124/database.json",
+      "size": 16427,
+      "sha1": "c2d236a84b3fef6b6ef34d462f1219120f83aba2"
+    },
+    {
+      "path": "export/servers/1559521164194353232/config.json",
+      "size": 1396,
+      "sha1": "f518be58b2cd6d6174b23597e8ce891c6e4a0305"
+    },
+    {
+      "path": "export/servers/1559521164194353232/config.md",
+      "size": 1735,
+      "sha1": "cd8a8bf0abe4bd49c4aa3e6d373b33de88816576"
+    },
+    {
+      "path": "export/servers/1559521164194353232/data.json",
+      "size": 235,
+      "sha1": "cc2ae6f9cf35a78fe7f925615303c42ac8883918"
+    },
+    {
+      "path": "export/servers/1559521164194353232/database.json",
+      "size": 589,
+      "sha1": "6815a1b0fa6844a31911901dd00e7cdfc6818b43"
+    },
+    {
+      "path": "export/servers/1561595482604703805/config.json",
+      "size": 2575,
+      "sha1": "30910ebb3ff6edf9829b288534cca6babb43cadf"
+    },
+    {
+      "path": "export/servers/1561595482604703805/config.md",
+      "size": 3038,
+      "sha1": "68a201eddf65cb6b6439f3714755bb952a1c28d8"
+    },
+    {
+      "path": "export/servers/1561595482604703805/data.json",
+      "size": 934,
+      "sha1": "5dc5750d46dda027f252947cd38cf2d0e6a87daa"
+    },
+    {
+      "path": "export/servers/1561595482604703805/database.json",
+      "size": 13011,
+      "sha1": "5c321cfc60830c9fcf1e1dfbe4df45e54cf8d4be"
+    },
+    {
+      "path": "export/servers/1562735431051903090/config.json",
+      "size": 1402,
+      "sha1": "3b379164677a1e31aa77394c60984d5117d9af9d"
+    },
+    {
+      "path": "export/servers/1562735431051903090/config.md",
+      "size": 1740,
+      "sha1": "b9578a07903b4aa41fd9070271f8b25a35f4e599"
+    },
+    {
+      "path": "export/servers/1562735431051903090/data.json",
+      "size": 235,
+      "sha1": "674ccf343214588e0560cee48b2947c8df57b848"
+    },
+    {
+      "path": "export/servers/1562735431051903090/database.json",
+      "size": 4314,
+      "sha1": "ca40f04b5712ffec886bd19c1fc36c8c94d6dbc8"
+    },
+    {
+      "path": "export/servers/1564620144527806506/config.json",
+      "size": 3454,
+      "sha1": "2418d8d62df17f50a6cc85d367012032a0f38f96"
+    },
+    {
+      "path": "export/servers/1564620144527806506/config.md",
+      "size": 3773,
+      "sha1": "538d0d3c5542b520d3736e95db5a49700e6d46c2"
+    },
+    {
+      "path": "export/servers/1564620144527806506/data.json",
+      "size": 1022,
+      "sha1": "f38fb2efbe4e3bdc893f28fa89446a5543fbc092"
+    },
+    {
+      "path": "export/servers/1564620144527806506/database.json",
+      "size": 8901,
+      "sha1": "fa969ee443df770a27d17457bd8378a32294762d"
+    },
+    {
+      "path": "export/servers/1569042863465963680/config.json",
+      "size": 1394,
+      "sha1": "770a5d0ed17b55a76cbf8f077e78816b08301d6a"
+    },
+    {
+      "path": "export/servers/1569042863465963680/config.md",
+      "size": 1734,
+      "sha1": "af3c95e633b83008bb891beeadf1ce5c0a159fd2"
+    },
+    {
+      "path": "export/servers/1569042863465963680/data.json",
+      "size": 235,
+      "sha1": "99a4e2956fbedc2f51bf33241a268b4408dd1816"
+    },
+    {
+      "path": "export/servers/1569526897614786571/config.json",
+      "size": 2141,
+      "sha1": "e936997e9af905a04d9523d1aaa3c935e36b14e7"
+    },
+    {
+      "path": "export/servers/1569526897614786571/config.md",
+      "size": 2660,
+      "sha1": "823ad8e45b3ae0b4f47f9d5a34d41fb3c849e6b2"
+    },
+    {
+      "path": "export/servers/1569526897614786571/data.json",
+      "size": 950,
+      "sha1": "9559d057ed3f5cf92fa2d56bb651bb18045f9a3d"
+    },
+    {
+      "path": "export/servers/1569526897614786571/database.json",
+      "size": 579,
+      "sha1": "31b996b6a622071a92a3af1ab391b42da64089df"
+    },
+    {
+      "path": "export/servers/1573601753965011035/config.json",
+      "size": 1400,
+      "sha1": "6f1115aca00bda7a821f42fab906979eaf98522d"
+    },
+    {
+      "path": "export/servers/1573601753965011035/config.md",
+      "size": 1740,
+      "sha1": "7663e5ad39aebfeed609b5dfd03eb2b85f774237"
+    },
+    {
+      "path": "export/servers/1573601753965011035/data.json",
+      "size": 235,
+      "sha1": "c279ae3de27d49e4ed836dd5d2cfab38f5b3267d"
+    },
+    {
+      "path": "export/servers/1574603839133192317/config.json",
+      "size": 1622,
+      "sha1": "4d3dbf50bc3325ecff91ecf5ef2dd601024ca4b7"
+    },
+    {
+      "path": "export/servers/1574603839133192317/config.md",
+      "size": 1991,
+      "sha1": "04e16396819f275044fa5f0e105fa8deec056dc3"
+    },
+    {
+      "path": "export/servers/1574603839133192317/data.json",
+      "size": 235,
+      "sha1": "cd5e6ffb51d9f2f18529a71f39d8aab6d489d7e1"
+    },
+    {
+      "path": "export/servers/1574603839133192317/database.json",
+      "size": 5090,
+      "sha1": "a10862e5d0ae284c0c1cfc63a98a6c6f7a2ee609"
+    },
+    {
+      "path": "export/servers/1576383968163536979/config.json",
+      "size": 1399,
+      "sha1": "11bd471822beae10d4a4bd214643955cb13e4f94"
+    },
+    {
+      "path": "export/servers/1576383968163536979/config.md",
+      "size": 1739,
+      "sha1": "88a8f547ccd25aa71c873ca9e5c5b18c93c57d0f"
+    },
+    {
+      "path": "export/servers/1576383968163536979/data.json",
+      "size": 235,
+      "sha1": "8ccf232a100ef87d930a70cc4a8723f832eb9853"
+    },
+    {
+      "path": "main.py",
+      "size": 11654,
+      "sha1": "aafd6611dcd52131a33eae7055c21b2704bab517"
+    },
+    {
+      "path": "requirements-tools.txt",
+      "size": 94,
+      "sha1": "c7f7549b41fe6c0ad73538ea47136fa80d9f4731"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 69,
+      "sha1": "41455cbe67fcfb704257063cb29bd464dae82c0c"
+    },
+    {
+      "path": "tools/make_doodle_icons.py",
+      "size": 28025,
+      "sha1": "5ede9f86a752b9b53f6b0801eed730d13efc480e"
+    },
+    {
+      "path": "tools/make_icons.py",
+      "size": 28344,
+      "sha1": "1d1d431210a725dc125d929c3e2cf52c577e9de2"
+    },
+    {
+      "path": "tools/make_panel.py",
+      "size": 10470,
+      "sha1": "8dbd9160f3bd57c7b69837cfc595cfb452954e6b"
+    },
+    {
+      "path": "tools/restore.py",
+      "size": 5071,
+      "sha1": "db999fb2e14f83c6fd9d6755d9974b181665e952"
+    }
+  ],
+  "restore": [
+    "unzip",
+    "put your DISCORD_TOKEN (and BACKUP_WEBHOOK) back into .env",
+    "pip install -r requirements.txt",
+    "python main.py",
+    "then send kon_data.zip with $backupload to bring the data back"
+  ]
+}
