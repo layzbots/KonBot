@@ -58,7 +58,7 @@
   - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
     - `<:awesome:1539949741457018983>`
   - **1566815333447372985** → zoxy | comeback (eliteplayer738833639414041):
-    - `<a:872479327579697162:1551184370600255508>`
+    - `<:shinzo_bade_log:1569663448604741812>`
 
 ### Aura ($aura config)
 
@@ -111,8 +111,8 @@
     - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
       - `<:awesome:1539949741457018983>`
     - **1566815333447372985** → zoxy | comeback (eliteplayer738833639414041):
-      - `<a:872479327579697162:1551184370600255508>`
+      - `<:shinzo_bade_log:1569663448604741812>`
 
 ### Players
 
-- 28 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
+- 69 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)

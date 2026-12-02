@@ -4,7 +4,7 @@
     "name": "Dark ︲ Spider's Web",
     "bot_is_in_server": true,
     "owner_id": 1400039022855852113,
-    "members": 227
+    "members": 231
   },
   "custom_vc": {
     "join_to_create_channel": 1488691385266864208,
@@ -98,11 +98,11 @@
       }
     },
     "active_custom_vcs": {
-      "1576752624211071086": {
-        "owner": 1547837265961685072,
+      "1577632897534263378": {
+        "owner": 1262248731353546763,
         "banned": [],
         "block_drags": false,
-        "created": 1795997520.4876702
+        "created": 1796207398.2996962
       }
     }
   },
@@ -190,7 +190,7 @@
         "guild_id": 1488690726870057165,
         "role_id": 1488691208019771402,
         "price": 500,
-        "stock": 3,
+        "stock": 2,
         "emoji": "<:Kool:1569605493607890995>",
         "position": 2
       },
@@ -527,11 +527,11 @@
     },
     "guessanime": {
       "650534818517483526": {
-        "games": 2,
+        "games": 3,
         "wins": 1,
-        "points": 209,
-        "correct": 1,
-        "best": 209
+        "points": 867,
+        "correct": 4,
+        "best": 658
       },
       "1520228971365666996": {
         "games": 2,
@@ -539,6 +539,13 @@
         "points": 0,
         "correct": 0,
         "best": 0
+      },
+      "1214800662102020107": {
+        "games": 1,
+        "wins": 1,
+        "points": 1042,
+        "correct": 5,
+        "best": 1042
       }
     },
     "guessemoji": {
@@ -600,7 +607,7 @@
   "extra_owners": [
     {
       "id": 1262248731353546763,
-      "name": "[AFK]Kαli Liηυx ⏱ (anshumanfr_)",
+      "name": "Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)",
       "found": true
     },
     {
@@ -624,15 +631,21 @@
         "old_nick": null,
         "mentions_waiting": 1
       },
-      "743845224287043665": {
-        "reason": "AFK",
-        "since": 1795885866.9912105,
-        "old_nick": null,
-        "mentions_waiting": 0
-      },
       "1172102565291364375": {
         "reason": "phone is not charged",
         "since": 1796007744.0129137,
+        "old_nick": null,
+        "mentions_waiting": 0
+      },
+      "1458784851669811222": {
+        "reason": "AFK",
+        "since": 1796053281.8944058,
+        "old_nick": null,
+        "mentions_waiting": 0
+      },
+      "743845224287043665": {
+        "reason": "AFK",
+        "since": 1796059428.0890899,
         "old_nick": null,
         "mentions_waiting": 0
       }
@@ -714,7 +727,7 @@
         "opener_can_close": false
       }
     },
-    "counter": 18,
+    "counter": 22,
     "blacklist": [],
     "tickets": {
       "1573971039388434442": {
@@ -780,32 +793,32 @@
         "closing": false,
         "welcome_msg": 1574458192396689620
       },
-      "1575470287686996019": {
-        "num": 18,
-        "channel": 1575470287686996019,
-        "name": "ticket-whoknow_008",
+      "1577281341882368112": {
+        "num": 21,
+        "channel": 1577281341882368112,
+        "name": "ticket-pronikhilbro007",
         "panel": "main",
-        "category": "df8fd6b2",
-        "category_name": "Currency Loan",
-        "question": "Kindly mention the amount",
-        "opener": 743845224287043665,
-        "created": 1795691787.6163282,
-        "claimed_by": 650534818517483526,
-        "claimed_at": 1795723419.814148,
+        "category": "dsw-support",
+        "category_name": "General Support",
+        "question": "Kindly Mention your issue!",
+        "opener": 1214800662102020107,
+        "created": 1796123578.5289657,
+        "claimed_by": null,
+        "claimed_at": null,
         "first_reply_by": 1547837265961685072,
-        "first_reply_at": 1795691861.551,
-        "answer": "50m",
+        "first_reply_at": 1796124111.119,
+        "answer": ".",
         "log": [
           1570531039187566715,
-          1575470293210759279
+          1577281345187741720
         ],
         "closing": false,
-        "welcome_msg": 1575470291008618628
+        "welcome_msg": 1577281342977212585
       }
     },
     "stats": {
-      "opened": 18,
-      "closed": 14
+      "opened": 22,
+      "closed": 18
     }
   },
   "giveaways (templates, running, ended)": {
@@ -889,190 +902,7 @@
         }
       }
     },
-    "active": {
-      "1576753900680118315": {
-        "n": 6,
-        "gid": 1488690726870057165,
-        "ch": 1517397020049014926,
-        "msg": 1576753900680118315,
-        "host": 650534818517483526,
-        "start": 1795997824.1598134,
-        "end": 1796084224,
-        "cfg": {
-          "title": "GIVEAWAY",
-          "prize": "Role",
-          "description": "Click the button below to enter!",
-          "winners": 2,
-          "duration": 86400,
-          "color": 10181046,
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
-            "ref": {
-              "c": 1572663742091632681,
-              "m": 1574622625496436830
-            }
-          },
-          "thumbnail": {
-            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&",
-            "ref": {
-              "c": 1572663742091632681,
-              "m": 1574622703137194117
-            }
-          },
-          "channel": 1517397020049014926,
-          "emojis": {
-            "title": "<a:spider_disc:1517500076782649477>",
-            "prize": "<a:giveaway:1571559456037277837>",
-            "winners": "<a:dancing_star:1572638621813440643>",
-            "host": "<a:Madira_yo:1570284031457890314>",
-            "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
-            "req": "<a:exo_announce:1565559608502657125>",
-            "entries": "<a:Spider_Hero:1517496670697422918>",
-            "todo": "<:LazyCafeDogesh:1570285024895434802>",
-            "done": "<:spider_mastiii:1573018958813208587>",
-            "ended": "<:53joker:1572657288915845301>"
-          },
-          "buttons": {
-            "join": {
-              "label": "Join Giveaway",
-              "emoji": "<a:Madira_dance:1570574375160385546>",
-              "style": "primary",
-              "ended_label": "Giveaway Ended"
-            },
-            "entries": {
-              "emoji": "<a:scrajj:1570284076609568919>",
-              "show": true
-            },
-            "progress": {
-              "label": "My Progress",
-              "emoji": "<a:Cat:1570284005067198464>",
-              "show": true
-            }
-          },
-          "prize_role": {
-            "role": 1488691203858890833,
-            "mode": "permanent",
-            "seconds": 604800
-          },
-          "points": 0,
-          "req": {
-            "roles": [],
-            "roles_mode": "any",
-            "messages": {
-              "count": 0,
-              "exclude": [
-                1570386957056348251,
-                1488691409744695417,
-                1488691349212495892
-              ]
-            },
-            "invites": 0,
-            "task": {
-              "enabled": false,
-              "phrase": "happy birthday",
-              "target": 1262248731353546763,
-              "channel": null
-            }
-          }
-        },
-        "status": "active",
-        "entries": 0,
-        "users_with_counted_messages": 0,
-        "inviters": 0,
-        "task_done": 0
-      },
-      "1576754043102171309": {
-        "n": 7,
-        "gid": 1488690726870057165,
-        "ch": 1572381729233051669,
-        "msg": 1576754043102171309,
-        "host": 650534818517483526,
-        "start": 1795997857.269848,
-        "end": 1796084257,
-        "cfg": {
-          "title": "GIVEAWAY",
-          "prize": "Role",
-          "description": "Click the button below to enter!",
-          "winners": 2,
-          "duration": 86400,
-          "color": 10181046,
-          "image": {
-            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
-            "ref": {
-              "c": 1572663742091632681,
-              "m": 1574622625496436830
-            }
-          },
-          "thumbnail": {
-            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&",
-            "ref": {
-              "c": 1572663742091632681,
-              "m": 1574622703137194117
-            }
-          },
-          "channel": 1517397020049014926,
-          "emojis": {
-            "title": "<a:spider_disc:1517500076782649477>",
-            "prize": "<a:giveaway:1571559456037277837>",
-            "winners": "<a:dancing_star:1572638621813440643>",
-            "host": "<a:Madira_yo:1570284031457890314>",
-            "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
-            "req": "<a:exo_announce:1565559608502657125>",
-            "entries": "<a:Spider_Hero:1517496670697422918>",
-            "todo": "<:LazyCafeDogesh:1570285024895434802>",
-            "done": "<:spider_mastiii:1573018958813208587>",
-            "ended": "<:53joker:1572657288915845301>"
-          },
-          "buttons": {
-            "join": {
-              "label": "Join Giveaway",
-              "emoji": "<a:Madira_dance:1570574375160385546>",
-              "style": "primary",
-              "ended_label": "Giveaway Ended"
-            },
-            "entries": {
-              "emoji": "<a:scrajj:1570284076609568919>",
-              "show": true
-            },
-            "progress": {
-              "label": "My Progress",
-              "emoji": "<a:Cat:1570284005067198464>",
-              "show": true
-            }
-          },
-          "prize_role": {
-            "role": 1488691203858890833,
-            "mode": "permanent",
-            "seconds": 604800
-          },
-          "points": 0,
-          "req": {
-            "roles": [],
-            "roles_mode": "any",
-            "messages": {
-              "count": 0,
-              "exclude": [
-                1570386957056348251,
-                1488691409744695417,
-                1488691349212495892
-              ]
-            },
-            "invites": 0,
-            "task": {
-              "enabled": false,
-              "phrase": "happy birthday",
-              "target": 1262248731353546763,
-              "channel": null
-            }
-          }
-        },
-        "status": "active",
-        "entries": 1,
-        "users_with_counted_messages": 0,
-        "inviters": 0,
-        "task_done": 0
-      }
-    },
+    "active": {},
     "ended": {
       "1574623540207026270": {
         "n": 1,
@@ -1541,31 +1371,199 @@
         "users_with_counted_messages": 0,
         "inviters": 0,
         "task_done": 0
+      },
+      "1576753900680118315": {
+        "n": 6,
+        "gid": 1488690726870057165,
+        "ch": 1517397020049014926,
+        "msg": 1576753900680118315,
+        "host": 650534818517483526,
+        "start": 1795997824.1598134,
+        "end": 1796084224,
+        "cfg": {
+          "title": "GIVEAWAY",
+          "prize": "Role",
+          "description": "Click the button below to enter!",
+          "winners": 2,
+          "duration": 86400,
+          "color": 10181046,
+          "image": {
+            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
+            "ref": {
+              "c": 1572663742091632681,
+              "m": 1574622625496436830
+            }
+          },
+          "thumbnail": {
+            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0ee2eb&is=6b0d916b&hm=92c2cdc3604ebc38483f11018450e117154c5d206bc701617f4e5e2e0e1194df&",
+            "ref": {
+              "c": 1572663742091632681,
+              "m": 1574622703137194117
+            }
+          },
+          "channel": 1517397020049014926,
+          "emojis": {
+            "title": "<a:spider_disc:1517500076782649477>",
+            "prize": "<a:giveaway:1571559456037277837>",
+            "winners": "<a:dancing_star:1572638621813440643>",
+            "host": "<a:Madira_yo:1570284031457890314>",
+            "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
+            "req": "<a:exo_announce:1565559608502657125>",
+            "entries": "<a:Spider_Hero:1517496670697422918>",
+            "todo": "<:LazyCafeDogesh:1570285024895434802>",
+            "done": "<:spider_mastiii:1573018958813208587>",
+            "ended": "<:53joker:1572657288915845301>"
+          },
+          "buttons": {
+            "join": {
+              "label": "Join Giveaway",
+              "emoji": "<a:Madira_dance:1570574375160385546>",
+              "style": "primary",
+              "ended_label": "Giveaway Ended"
+            },
+            "entries": {
+              "emoji": "<a:scrajj:1570284076609568919>",
+              "show": true
+            },
+            "progress": {
+              "label": "My Progress",
+              "emoji": "<a:Cat:1570284005067198464>",
+              "show": true
+            }
+          },
+          "prize_role": {
+            "role": 1488691203858890833,
+            "mode": "permanent",
+            "seconds": 604800
+          },
+          "points": 0,
+          "req": {
+            "roles": [],
+            "roles_mode": "any",
+            "messages": {
+              "count": 0,
+              "exclude": [
+                1570386957056348251,
+                1488691409744695417,
+                1488691349212495892
+              ]
+            },
+            "invites": 0,
+            "task": {
+              "enabled": false,
+              "phrase": "happy birthday",
+              "target": 1262248731353546763,
+              "channel": null
+            }
+          }
+        },
+        "status": "ended",
+        "valid": 0,
+        "ended": 1796084228.4833615,
+        "winners": [],
+        "entries": 0,
+        "users_with_counted_messages": 0,
+        "inviters": 0,
+        "task_done": 0
+      },
+      "1576754043102171309": {
+        "n": 7,
+        "gid": 1488690726870057165,
+        "ch": 1572381729233051669,
+        "msg": 1576754043102171309,
+        "host": 650534818517483526,
+        "start": 1795997857.269848,
+        "end": 1796084257,
+        "cfg": {
+          "title": "GIVEAWAY",
+          "prize": "Role",
+          "description": "Click the button below to enter!",
+          "winners": 2,
+          "duration": 86400,
+          "color": 10181046,
+          "image": {
+            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
+            "ref": {
+              "c": 1572663742091632681,
+              "m": 1574622625496436830
+            }
+          },
+          "thumbnail": {
+            "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0ee2eb&is=6b0d916b&hm=92c2cdc3604ebc38483f11018450e117154c5d206bc701617f4e5e2e0e1194df&",
+            "ref": {
+              "c": 1572663742091632681,
+              "m": 1574622703137194117
+            }
+          },
+          "channel": 1517397020049014926,
+          "emojis": {
+            "title": "<a:spider_disc:1517500076782649477>",
+            "prize": "<a:giveaway:1571559456037277837>",
+            "winners": "<a:dancing_star:1572638621813440643>",
+            "host": "<a:Madira_yo:1570284031457890314>",
+            "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
+            "req": "<a:exo_announce:1565559608502657125>",
+            "entries": "<a:Spider_Hero:1517496670697422918>",
+            "todo": "<:LazyCafeDogesh:1570285024895434802>",
+            "done": "<:spider_mastiii:1573018958813208587>",
+            "ended": "<:53joker:1572657288915845301>"
+          },
+          "buttons": {
+            "join": {
+              "label": "Join Giveaway",
+              "emoji": "<a:Madira_dance:1570574375160385546>",
+              "style": "primary",
+              "ended_label": "Giveaway Ended"
+            },
+            "entries": {
+              "emoji": "<a:scrajj:1570284076609568919>",
+              "show": true
+            },
+            "progress": {
+              "label": "My Progress",
+              "emoji": "<a:Cat:1570284005067198464>",
+              "show": true
+            }
+          },
+          "prize_role": {
+            "role": 1488691203858890833,
+            "mode": "permanent",
+            "seconds": 604800
+          },
+          "points": 0,
+          "req": {
+            "roles": [],
+            "roles_mode": "any",
+            "messages": {
+              "count": 0,
+              "exclude": [
+                1570386957056348251,
+                1488691409744695417,
+                1488691349212495892
+              ]
+            },
+            "invites": 0,
+            "task": {
+              "enabled": false,
+              "phrase": "happy birthday",
+              "target": 1262248731353546763,
+              "channel": null
+            }
+          }
+        },
+        "status": "ended",
+        "valid": 1,
+        "ended": 1796084258.4836793,
+        "winners": [
+          650534818517483526
+        ],
+        "entries": 1,
+        "users_with_counted_messages": 0,
+        "inviters": 0,
+        "task_done": 0
       }
     },
-    "temp_roles": [
-      {
-        "u": 650534818517483526,
-        "r": 1488691203858890833,
-        "exp": 1796181109.687296,
-        "gw": 1,
-        "tries": 0
-      },
-      {
-        "u": 1414153115602518067,
-        "r": 1488691203858890833,
-        "exp": 1796181339.5284672,
-        "gw": 2,
-        "tries": 0
-      },
-      {
-        "u": 1262248731353546763,
-        "r": 1488691203858890833,
-        "exp": 1796181339.702228,
-        "gw": 2,
-        "tries": 0
-      }
-    ],
+    "temp_roles": [],
     "last": {
       "title": "GIVEAWAY",
       "prize": "Role",
@@ -1642,7 +1640,8 @@
           "channel": null
         }
       }
-    }
+    },
+    "deleted": {}
   },
   "all_settings_raw": {
     "aliases": {},
@@ -1790,190 +1789,7 @@
           }
         }
       },
-      "active": {
-        "1576753900680118315": {
-          "n": 6,
-          "gid": 1488690726870057165,
-          "ch": 1517397020049014926,
-          "msg": 1576753900680118315,
-          "host": 650534818517483526,
-          "start": 1795997824.1598134,
-          "end": 1796084224,
-          "cfg": {
-            "title": "GIVEAWAY",
-            "prize": "Role",
-            "description": "Click the button below to enter!",
-            "winners": 2,
-            "duration": 86400,
-            "color": 10181046,
-            "image": {
-              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
-              "ref": {
-                "c": 1572663742091632681,
-                "m": 1574622625496436830
-              }
-            },
-            "thumbnail": {
-              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&",
-              "ref": {
-                "c": 1572663742091632681,
-                "m": 1574622703137194117
-              }
-            },
-            "channel": 1517397020049014926,
-            "emojis": {
-              "title": "<a:spider_disc:1517500076782649477>",
-              "prize": "<a:giveaway:1571559456037277837>",
-              "winners": "<a:dancing_star:1572638621813440643>",
-              "host": "<a:Madira_yo:1570284031457890314>",
-              "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
-              "req": "<a:exo_announce:1565559608502657125>",
-              "entries": "<a:Spider_Hero:1517496670697422918>",
-              "todo": "<:LazyCafeDogesh:1570285024895434802>",
-              "done": "<:spider_mastiii:1573018958813208587>",
-              "ended": "<:53joker:1572657288915845301>"
-            },
-            "buttons": {
-              "join": {
-                "label": "Join Giveaway",
-                "emoji": "<a:Madira_dance:1570574375160385546>",
-                "style": "primary",
-                "ended_label": "Giveaway Ended"
-              },
-              "entries": {
-                "emoji": "<a:scrajj:1570284076609568919>",
-                "show": true
-              },
-              "progress": {
-                "label": "My Progress",
-                "emoji": "<a:Cat:1570284005067198464>",
-                "show": true
-              }
-            },
-            "prize_role": {
-              "role": 1488691203858890833,
-              "mode": "permanent",
-              "seconds": 604800
-            },
-            "points": 0,
-            "req": {
-              "roles": [],
-              "roles_mode": "any",
-              "messages": {
-                "count": 0,
-                "exclude": [
-                  1570386957056348251,
-                  1488691409744695417,
-                  1488691349212495892
-                ]
-              },
-              "invites": 0,
-              "task": {
-                "enabled": false,
-                "phrase": "happy birthday",
-                "target": 1262248731353546763,
-                "channel": null
-              }
-            }
-          },
-          "status": "active",
-          "entries": 0,
-          "users_with_counted_messages": 0,
-          "inviters": 0,
-          "task_done": 0
-        },
-        "1576754043102171309": {
-          "n": 7,
-          "gid": 1488690726870057165,
-          "ch": 1572381729233051669,
-          "msg": 1576754043102171309,
-          "host": 650534818517483526,
-          "start": 1795997857.269848,
-          "end": 1796084257,
-          "cfg": {
-            "title": "GIVEAWAY",
-            "prize": "Role",
-            "description": "Click the button below to enter!",
-            "winners": 2,
-            "duration": 86400,
-            "color": 10181046,
-            "image": {
-              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
-              "ref": {
-                "c": 1572663742091632681,
-                "m": 1574622625496436830
-              }
-            },
-            "thumbnail": {
-              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0d916b&is=6b0c3feb&hm=ffbe680347d14d9c13709f01c15163f4d179a09f9adce173a2179086f7dfed69&",
-              "ref": {
-                "c": 1572663742091632681,
-                "m": 1574622703137194117
-              }
-            },
-            "channel": 1517397020049014926,
-            "emojis": {
-              "title": "<a:spider_disc:1517500076782649477>",
-              "prize": "<a:giveaway:1571559456037277837>",
-              "winners": "<a:dancing_star:1572638621813440643>",
-              "host": "<a:Madira_yo:1570284031457890314>",
-              "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
-              "req": "<a:exo_announce:1565559608502657125>",
-              "entries": "<a:Spider_Hero:1517496670697422918>",
-              "todo": "<:LazyCafeDogesh:1570285024895434802>",
-              "done": "<:spider_mastiii:1573018958813208587>",
-              "ended": "<:53joker:1572657288915845301>"
-            },
-            "buttons": {
-              "join": {
-                "label": "Join Giveaway",
-                "emoji": "<a:Madira_dance:1570574375160385546>",
-                "style": "primary",
-                "ended_label": "Giveaway Ended"
-              },
-              "entries": {
-                "emoji": "<a:scrajj:1570284076609568919>",
-                "show": true
-              },
-              "progress": {
-                "label": "My Progress",
-                "emoji": "<a:Cat:1570284005067198464>",
-                "show": true
-              }
-            },
-            "prize_role": {
-              "role": 1488691203858890833,
-              "mode": "permanent",
-              "seconds": 604800
-            },
-            "points": 0,
-            "req": {
-              "roles": [],
-              "roles_mode": "any",
-              "messages": {
-                "count": 0,
-                "exclude": [
-                  1570386957056348251,
-                  1488691409744695417,
-                  1488691349212495892
-                ]
-              },
-              "invites": 0,
-              "task": {
-                "enabled": false,
-                "phrase": "happy birthday",
-                "target": 1262248731353546763,
-                "channel": null
-              }
-            }
-          },
-          "status": "active",
-          "entries": 1,
-          "users_with_counted_messages": 0,
-          "inviters": 0,
-          "task_done": 0
-        }
-      },
+      "active": {},
       "ended": {
         "1574623540207026270": {
           "n": 1,
@@ -2442,31 +2258,199 @@
           "users_with_counted_messages": 0,
           "inviters": 0,
           "task_done": 0
+        },
+        "1576753900680118315": {
+          "n": 6,
+          "gid": 1488690726870057165,
+          "ch": 1517397020049014926,
+          "msg": 1576753900680118315,
+          "host": 650534818517483526,
+          "start": 1795997824.1598134,
+          "end": 1796084224,
+          "cfg": {
+            "title": "GIVEAWAY",
+            "prize": "Role",
+            "description": "Click the button below to enter!",
+            "winners": 2,
+            "duration": 86400,
+            "color": 10181046,
+            "image": {
+              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
+              "ref": {
+                "c": 1572663742091632681,
+                "m": 1574622625496436830
+              }
+            },
+            "thumbnail": {
+              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0ee2eb&is=6b0d916b&hm=92c2cdc3604ebc38483f11018450e117154c5d206bc701617f4e5e2e0e1194df&",
+              "ref": {
+                "c": 1572663742091632681,
+                "m": 1574622703137194117
+              }
+            },
+            "channel": 1517397020049014926,
+            "emojis": {
+              "title": "<a:spider_disc:1517500076782649477>",
+              "prize": "<a:giveaway:1571559456037277837>",
+              "winners": "<a:dancing_star:1572638621813440643>",
+              "host": "<a:Madira_yo:1570284031457890314>",
+              "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
+              "req": "<a:exo_announce:1565559608502657125>",
+              "entries": "<a:Spider_Hero:1517496670697422918>",
+              "todo": "<:LazyCafeDogesh:1570285024895434802>",
+              "done": "<:spider_mastiii:1573018958813208587>",
+              "ended": "<:53joker:1572657288915845301>"
+            },
+            "buttons": {
+              "join": {
+                "label": "Join Giveaway",
+                "emoji": "<a:Madira_dance:1570574375160385546>",
+                "style": "primary",
+                "ended_label": "Giveaway Ended"
+              },
+              "entries": {
+                "emoji": "<a:scrajj:1570284076609568919>",
+                "show": true
+              },
+              "progress": {
+                "label": "My Progress",
+                "emoji": "<a:Cat:1570284005067198464>",
+                "show": true
+              }
+            },
+            "prize_role": {
+              "role": 1488691203858890833,
+              "mode": "permanent",
+              "seconds": 604800
+            },
+            "points": 0,
+            "req": {
+              "roles": [],
+              "roles_mode": "any",
+              "messages": {
+                "count": 0,
+                "exclude": [
+                  1570386957056348251,
+                  1488691409744695417,
+                  1488691349212495892
+                ]
+              },
+              "invites": 0,
+              "task": {
+                "enabled": false,
+                "phrase": "happy birthday",
+                "target": 1262248731353546763,
+                "channel": null
+              }
+            }
+          },
+          "status": "ended",
+          "valid": 0,
+          "ended": 1796084228.4833615,
+          "winners": [],
+          "entries": 0,
+          "users_with_counted_messages": 0,
+          "inviters": 0,
+          "task_done": 0
+        },
+        "1576754043102171309": {
+          "n": 7,
+          "gid": 1488690726870057165,
+          "ch": 1572381729233051669,
+          "msg": 1576754043102171309,
+          "host": 650534818517483526,
+          "start": 1795997857.269848,
+          "end": 1796084257,
+          "cfg": {
+            "title": "GIVEAWAY",
+            "prize": "Role",
+            "description": "Click the button below to enter!",
+            "winners": 2,
+            "duration": 86400,
+            "color": 10181046,
+            "image": {
+              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622624921682070/giveaway_image_1488690726870057165.gif?ex=6b065118&is=6b04ff98&hm=134879b7730e534cbcd2de86a710b198653e0f9543675425220ec767b056caec&",
+              "ref": {
+                "c": 1572663742091632681,
+                "m": 1574622625496436830
+              }
+            },
+            "thumbnail": {
+              "url": "https://cdn.discordapp.com/attachments/1572663742091632681/1574622702466113546/giveaway_thumbnail_1488690726870057165.gif?ex=6b0ee2eb&is=6b0d916b&hm=92c2cdc3604ebc38483f11018450e117154c5d206bc701617f4e5e2e0e1194df&",
+              "ref": {
+                "c": 1572663742091632681,
+                "m": 1574622703137194117
+              }
+            },
+            "channel": 1517397020049014926,
+            "emojis": {
+              "title": "<a:spider_disc:1517500076782649477>",
+              "prize": "<a:giveaway:1571559456037277837>",
+              "winners": "<a:dancing_star:1572638621813440643>",
+              "host": "<a:Madira_yo:1570284031457890314>",
+              "ends": "<a:Oliviaaa_nooooo:1570284034532188210>",
+              "req": "<a:exo_announce:1565559608502657125>",
+              "entries": "<a:Spider_Hero:1517496670697422918>",
+              "todo": "<:LazyCafeDogesh:1570285024895434802>",
+              "done": "<:spider_mastiii:1573018958813208587>",
+              "ended": "<:53joker:1572657288915845301>"
+            },
+            "buttons": {
+              "join": {
+                "label": "Join Giveaway",
+                "emoji": "<a:Madira_dance:1570574375160385546>",
+                "style": "primary",
+                "ended_label": "Giveaway Ended"
+              },
+              "entries": {
+                "emoji": "<a:scrajj:1570284076609568919>",
+                "show": true
+              },
+              "progress": {
+                "label": "My Progress",
+                "emoji": "<a:Cat:1570284005067198464>",
+                "show": true
+              }
+            },
+            "prize_role": {
+              "role": 1488691203858890833,
+              "mode": "permanent",
+              "seconds": 604800
+            },
+            "points": 0,
+            "req": {
+              "roles": [],
+              "roles_mode": "any",
+              "messages": {
+                "count": 0,
+                "exclude": [
+                  1570386957056348251,
+                  1488691409744695417,
+                  1488691349212495892
+                ]
+              },
+              "invites": 0,
+              "task": {
+                "enabled": false,
+                "phrase": "happy birthday",
+                "target": 1262248731353546763,
+                "channel": null
+              }
+            }
+          },
+          "status": "ended",
+          "valid": 1,
+          "ended": 1796084258.4836793,
+          "winners": [
+            650534818517483526
+          ],
+          "entries": 1,
+          "users_with_counted_messages": 0,
+          "inviters": 0,
+          "task_done": 0
         }
       },
-      "temp_roles": [
-        {
-          "u": 650534818517483526,
-          "r": 1488691203858890833,
-          "exp": 1796181109.687296,
-          "gw": 1,
-          "tries": 0
-        },
-        {
-          "u": 1414153115602518067,
-          "r": 1488691203858890833,
-          "exp": 1796181339.5284672,
-          "gw": 2,
-          "tries": 0
-        },
-        {
-          "u": 1262248731353546763,
-          "r": 1488691203858890833,
-          "exp": 1796181339.702228,
-          "gw": 2,
-          "tries": 0
-        }
-      ],
+      "temp_roles": [],
       "last": {
         "title": "GIVEAWAY",
         "prize": "Role",
@@ -2543,18 +2527,19 @@
             "channel": null
           }
         }
-      }
+      },
+      "deleted": {}
     },
     "guessanime": {
       "channel": 1575970396094599298
     },
     "guessanime_stats": {
       "650534818517483526": {
-        "games": 2,
+        "games": 3,
         "wins": 1,
-        "points": 209,
-        "correct": 1,
-        "best": 209
+        "points": 867,
+        "correct": 4,
+        "best": 658
       },
       "1520228971365666996": {
         "games": 2,
@@ -2562,6 +2547,13 @@
         "points": 0,
         "correct": 0,
         "best": 0
+      },
+      "1214800662102020107": {
+        "games": 1,
+        "wins": 1,
+        "points": 1042,
+        "correct": 5,
+        "best": 1042
       }
     },
     "guessemoji": {
@@ -2854,7 +2846,7 @@
           "opener_can_close": false
         }
       },
-      "counter": 18,
+      "counter": 22,
       "blacklist": [],
       "tickets": {
         "1573971039388434442": {
@@ -2920,32 +2912,32 @@
           "closing": false,
           "welcome_msg": 1574458192396689620
         },
-        "1575470287686996019": {
-          "num": 18,
-          "channel": 1575470287686996019,
-          "name": "ticket-whoknow_008",
+        "1577281341882368112": {
+          "num": 21,
+          "channel": 1577281341882368112,
+          "name": "ticket-pronikhilbro007",
           "panel": "main",
-          "category": "df8fd6b2",
-          "category_name": "Currency Loan",
-          "question": "Kindly mention the amount",
-          "opener": 743845224287043665,
-          "created": 1795691787.6163282,
-          "claimed_by": 650534818517483526,
-          "claimed_at": 1795723419.814148,
+          "category": "dsw-support",
+          "category_name": "General Support",
+          "question": "Kindly Mention your issue!",
+          "opener": 1214800662102020107,
+          "created": 1796123578.5289657,
+          "claimed_by": null,
+          "claimed_at": null,
           "first_reply_by": 1547837265961685072,
-          "first_reply_at": 1795691861.551,
-          "answer": "50m",
+          "first_reply_at": 1796124111.119,
+          "answer": ".",
           "log": [
             1570531039187566715,
-            1575470293210759279
+            1577281345187741720
           ],
           "closing": false,
-          "welcome_msg": 1575470291008618628
+          "welcome_msg": 1577281342977212585
         }
       },
       "stats": {
-        "opened": 18,
-        "closed": 14
+        "opened": 22,
+        "closed": 18
       }
     },
     "tictactoe": {
@@ -3033,5 +3025,5 @@
       }
     }
   },
-  "players_in_database": 179
+  "players_in_database": 186
 }

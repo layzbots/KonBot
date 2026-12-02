@@ -306,7 +306,7 @@ class Tickets(commands.Cog):
     # ------------------------------------------------------------ the V2 panel
     def build_panel(self, pc: dict, pid: str, banner_url: Optional[str] = None) -> discord.ui.LayoutView:
         p = pc["panel"]
-        items = [discord.ui.TextDisplay(f"## {p['title']}\n{p['description']}"[:3900])]
+        items = [discord.ui.TextDisplay(I.heal(f"## {p['title']}\n{p['description']}")[:3900])]
         if banner_url:                                   # the banner sits under the text, right above the dropdown
             items += [discord.ui.Separator(), discord.ui.MediaGallery(discord.MediaGalleryItem(banner_url))]
         items += [discord.ui.Separator(), discord.ui.TextDisplay("-# Pick a category from the menu below to open a ticket.")]
@@ -499,7 +499,7 @@ class Tickets(commands.Cog):
         w = pc["welcome"]
 
         def fill(s):
-            return (s.replace("{user}", member.mention).replace("{category}", cat["name"])
+            return I.heal(s.replace("{user}", member.mention).replace("{category}", cat["name"])
                     .replace("{ticket}", f"#{num:04d}").replace("{server}", guild.name))
         embeds = [discord.Embed(color=BRAND, title=fill(w["title"])[:256], description=fill(w["description"])[:4000])]
         embeds[0].add_field(name="Category", value=cat["name"], inline=True)

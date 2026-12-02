@@ -4,7 +4,7 @@
     "name": "! Pʜᴀɴᴛᴏᴍ's server",
     "bot_is_in_server": true,
     "owner_id": 1536636111722643457,
-    "members": 9
+    "members": 10
   },
   "custom_vc": {
     "join_to_create_channel": 1569527658491027588,
@@ -79,5 +79,5 @@
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
   "all_settings_raw": {},
-  "players_in_database": 2
+  "players_in_database": 3
 }

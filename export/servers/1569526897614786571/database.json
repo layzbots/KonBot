@@ -14,8 +14,17 @@
    "guild_id": 1569526897614786571,
    "user_id": 1418933578007580683,
    "points": 0,
-   "chat_total": 13,
-   "chat_progress": 13,
+   "chat_total": 15,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1569526897614786571,
+   "user_id": 1549450320487121070,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
    "vc_total": 0,
    "vc_progress": 0
   }

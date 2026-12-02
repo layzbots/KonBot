@@ -4,7 +4,7 @@
     "name": "The Blaze Nebula | Drag GW",
     "bot_is_in_server": true,
     "owner_id": 1519731963244580987,
-    "members": 1033
+    "members": 1047
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -98,6 +98,9 @@
       ],
       "1433650059043405959": [
         "<:Nebula_cutie:1563397790627795025>"
+      ],
+      "1556600326617042959": [
+        "<:nebula_sar_phodunga:1563397898589175878>"
       ]
     }
   },
@@ -246,6 +249,9 @@
         ],
         "1433650059043405959": [
           "<:Nebula_cutie:1563397790627795025>"
+        ],
+        "1556600326617042959": [
+          "<:nebula_sar_phodunga:1563397898589175878>"
         ]
       }
     },
@@ -361,5 +367,5 @@
       }
     }
   },
-  "players_in_database": 507
+  "players_in_database": 514
 }

@@ -4,7 +4,7 @@
     "name": "Amoxy's Nation",
     "bot_is_in_server": true,
     "owner_id": 1418933578007580683,
-    "members": 96
+    "members": 99
   },
   "custom_vc": {
     "join_to_create_channel": 1575128383052845156,
@@ -120,14 +120,7 @@
   "extra_owners": [],
   "afk": {
     "tag_enabled": true,
-    "users": {
-      "1418933578007580683": {
-        "reason": "Sleeping",
-        "since": 1795973249.3518677,
-        "old_nick": null,
-        "mentions_waiting": 2
-      }
-    }
+    "users": {}
   },
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
@@ -154,5 +147,5 @@
       }
     }
   },
-  "players_in_database": 28
+  "players_in_database": 33
 }

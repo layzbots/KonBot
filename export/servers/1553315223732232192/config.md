@@ -147,12 +147,7 @@
 ### AFK
 
 - **tag_enabled**: yes
-- **users**:
-  - **1418933578007580683** → ⸸ Sᴀᴛᴏʀᴜᴜ 🜲 (satoruu.exee):
-    - **reason**: Sleeping
-    - **since**: 1795973249 (2026-11-29 17:27 UTC)
-    - **old_nick**: *none*
-    - **mentions_waiting**: 2
+- **users**: *(empty)*
 
 ### EVERYTHING saved for this server (raw settings, nothing left out)
 
@@ -173,4 +168,4 @@
 
 ### Players
 
-- 28 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)
+- 33 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)

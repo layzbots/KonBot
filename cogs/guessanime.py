@@ -43,7 +43,9 @@ Q_CHARS = ("query($id:Int){Media(id:$id){characters(sort:FAVOURITES_DESC,perPage
            "{nodes{name{full} image{large}}}}}")
 JIKAN = "https://api.jikan.moe/v4"                    # backup source (MyAnimeList) when AniList is blocked / down
 # which characters (rank by popularity inside the show) each mode shows: easy = the faces of the show, hard = deep cuts
-TIERS = {"easy": (0, 4), "medium": (3, 12), "hard": (10, 30)}
+TIERS = {"easy": (0, 8), "medium": (4, 18), "hard": (10, 30)}      # wider than before -> many more different faces per show
+RECENT_FILE = DATA_DIR / "anime_recent.json"                         # characters shown lately (survives restarts)
+RECENT_KEEP = 60
 LETTERS = "ABCD"
 GOLDEN = 0xFFB832
 GOOD, BAD = 0x57F287, 0xED4245
@@ -56,6 +58,12 @@ def load_questions() -> dict:
         return {k: [x for x in data.get(k, []) if x.get("q") and x.get("a")] for k in LEVELS}
     except (OSError, ValueError):
         return {k: [] for k in LEVELS}
+
+
+def group_of(q: dict) -> str:
+    """Franchise key: 'Dragon Ball' / 'Dragon Ball Z' / 'Dragon Ball Super' share one key so they never appear together
+    (same round options, same game) - the characters are the same faces and the answer would be ambiguous."""
+    return q.get("g") or re.sub(r"[^a-z0-9]", "", str(q.get("a", "")).lower())
 
 
 class AnswerView(discord.ui.View):
@@ -137,30 +145,43 @@ class AnimeGame(Party):
                 pass
 
     def pick_question(self, used: set) -> dict:
+        """`used` holds franchise keys already shown in this game."""
         pool = self.cog.questions.get(self.difficulty) or []
-        fresh = [q for q in pool if q["a"] not in used]
-        if len(fresh) < 1:                                           # pool too small: allow repeats from other levels
-            fresh = [q for lv in LEVELS for q in self.cog.questions.get(lv, []) if q["a"] not in used] or pool
+        fresh = [q for q in pool if group_of(q) not in used]
+        if len(fresh) < 1:                                           # pool too small: allow shows from other levels
+            fresh = [q for lv in LEVELS for q in self.cog.questions.get(lv, []) if group_of(q) not in used] or pool
         return random.choice(fresh)
 
     def make_options(self, q: dict) -> list:
-        same = [x["a"] for x in self.cog.questions.get(self.difficulty, []) if x["a"] != q["a"]]
-        other = [x["a"] for lv in LEVELS if lv != self.difficulty for x in self.cog.questions.get(lv, []) if x["a"] != q["a"]]
+        g = group_of(q)
+        same = [x["a"] for x in self.cog.questions.get(self.difficulty, []) if group_of(x) != g]
+        other = [x["a"] for lv in LEVELS if lv != self.difficulty for x in self.cog.questions.get(lv, []) if group_of(x) != g]
         random.shuffle(same), random.shuffle(other)
-        wrong = (same + other)[:3]
+        wrong, seen = [], set()
+        for name in same + other:                                    # 3 wrong answers, never two of the same franchise
+            k = next((group_of(x) for lv in LEVELS for x in self.cog.questions.get(lv, []) if x["a"] == name), name)
+            if k not in seen:
+                seen.add(k)
+                wrong.append(name)
+            if len(wrong) == 3:
+                break
         opts = wrong + [q["a"]]
         random.shuffle(opts)
         return opts
 
     async def prepare(self, used: set) -> dict:
         """Pick the next anime + one of its characters (runs in the background during the previous round)."""
-        pool = self.cog.questions.get(self.difficulty) or []
-        cached = [q for q in pool if q["a"] not in used and q["a"] in self.cog.chars]
-        q = dict(random.choice(cached) if cached else self.pick_question(used))       # a cached anime = instant, no download
+        # FIX: it used to pick ONLY from the few already-downloaded shows -> the same 3-4 shows / faces came again and again.
+        # Now any unused show can come up (downloaded on the spot, the next round loads in the background); a downloaded
+        # one is only the fallback when the download fails.
+        q = dict(self.pick_question(used))
         char = await self.cog.character(q["a"], self.difficulty)
-        if not char and not cached:                                                  # one more try with another anime
-            q = dict(self.pick_question(used | {q["a"]}))
-            char = await self.cog.character(q["a"], self.difficulty)
+        if not char:
+            pool = self.cog.questions.get(self.difficulty) or []
+            cached = [x for x in pool if group_of(x) not in used and x["a"] in self.cog.chars and x["a"] != q["a"]]
+            if cached:
+                q = dict(random.choice(cached))
+                char = await self.cog.character(q["a"], self.difficulty)
         q["img"], q["who"] = (char["i"], char["n"]) if char else (None, None)        # still nothing -> the old text clue
         return q
 
@@ -172,7 +193,7 @@ class AnimeGame(Party):
             for n in range(1, self.rounds + 1):
                 self.round_no = n
                 self.question = cur
-                used.add(cur["a"])
+                used.add(group_of(cur))
                 nxt = asyncio.create_task(self.prepare(used)) if n < self.rounds else None   # next picture loads while this round runs
                 self.options = self.make_options(cur)
                 self.answers, self.open = {}, True
@@ -233,6 +254,7 @@ class GuessAnime(PartyCog, commands.Cog):
         self.questions = load_questions()
         if not any(self.questions.values()):
             log.warning("assets/guess_anime.json is missing or empty - Guess the Anime has no questions")
+        self.recent: list = self._load_recent()          # names of the last characters shown (any game, any server)
         self.chars: dict = self._load_chars()          # anime title -> [{"n": name, "i": image url}, ...] best known first
         self._session: Optional[aiohttp.ClientSession] = None
         self._gate = asyncio.Semaphore(2)              # at most 2 AniList requests at once
@@ -251,6 +273,25 @@ class GuessAnime(PartyCog, commands.Cog):
             return data if isinstance(data, dict) else {}
         except (OSError, ValueError):
             return {}
+
+    @staticmethod
+    def _load_recent() -> list:
+        try:
+            with open(RECENT_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            return [str(x) for x in data][-RECENT_KEEP:] if isinstance(data, list) else []
+        except (OSError, ValueError):
+            return []
+
+    def _remember(self, name: str):
+        self.recent.append(name)
+        del self.recent[:-RECENT_KEEP]
+        try:
+            tmp = RECENT_FILE.with_suffix(".tmp")
+            tmp.write_text(json.dumps(self.recent, ensure_ascii=False), encoding="utf-8")
+            tmp.replace(RECENT_FILE)
+        except OSError:
+            pass
 
     def _save_chars(self):
         try:
@@ -364,14 +405,21 @@ class GuessAnime(PartyCog, commands.Cog):
             await asyncio.to_thread(self._save_chars)
         lo, hi = TIERS.get(level, TIERS["medium"])
         pool = chars[lo:hi] or chars[-4:]
-        return random.choice(pool)
+        fresh = [c for c in pool if c["n"] not in self.recent]            # never the face you just saw
+        if not fresh:                                                     # tier used up -> any other face of the show
+            fresh = [c for c in chars if c["n"] not in self.recent] or pool
+        pick = random.choice(fresh)
+        self._remember(pick["n"])
+        return pick
 
     async def _warm(self):
         """Quietly download the characters of every anime in the background, so rounds start instantly."""
         try:
             await self.bot.wait_until_ready()
             titles = [q["a"] for lv in LEVELS for q in self.questions.get(lv, []) if q["a"] not in self.chars]
-            for t in dict.fromkeys(titles):
+            titles = list(dict.fromkeys(titles))
+            random.shuffle(titles)
+            for t in titles:
                 if t in self.chars:
                     continue
                 chars = await self._fetch(t)

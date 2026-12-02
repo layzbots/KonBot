@@ -104,4 +104,4 @@
 
 ### Players
 
-- 2 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
+- 5 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)

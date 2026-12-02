@@ -1,0 +1,124 @@
+{
+ "server_id": 1566468143516221550,
+ "users": [
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1514498444201431040,
+   "points": 0,
+   "chat_total": 23,
+   "chat_progress": 23,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1556662987862052956,
+   "points": 0,
+   "chat_total": 36,
+   "chat_progress": 36,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1560640093822390455,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1553300540916629616,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1454247620599091393,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1323217854295834727,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1538665567756750990,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1559061510012010569,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1556245317207334922,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  }
+ ],
+ "channel_progress": [],
+ "badges": [],
+ "shop_items": [],
+ "purchases": [],
+ "settings": [],
+ "point_log": [],
+ "left_members": [
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1493494591876239393,
+   "name": "🐦‍🔥Mice4343🐦‍🔥lf invite rew (@_mice4343)",
+   "roles": "[1566811187319021670]",
+   "left_ts": 1796066505.83618
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1488441202482221178,
+   "name": "AzOAsAlways | SELLING SERVER (@truly.cosm1c)",
+   "roles": "[1566811187319021670]",
+   "left_ts": 1796117110.3818386
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1364154904318443561,
+   "name": "@Twaweb (@twaweb_79552)",
+   "roles": "[1566811187319021670]",
+   "left_ts": 1796126012.7041974
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1574486742944194615,
+   "name": "Coolhubhai (@coolhubhaii)",
+   "roles": "[1566811187319021670]",
+   "left_ts": 1796208841.197615
+  }
+ ],
+ "aura_log": [],
+ "transfer_log": []
+}

@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## Soul of Nebula  (`1556044009661530124`)
+## Brainrot Hub  (`1556044009661530124`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Kartik (mexzon_0205)
+  - `1554945105981603880` → mexzon_0205
 
 ### Aliases
 
@@ -105,8 +105,8 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Kartik (mexzon_0205)
+    - `1554945105981603880` → mexzon_0205
 
 ### Players
 
-- 76 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)
+- 82 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)

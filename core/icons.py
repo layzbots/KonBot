@@ -9,6 +9,7 @@ Set the env var SERVER_EMOJIS=0 to switch off the USE_SERVER swaps (the plain IC
 """
 import logging
 import os
+import re
 
 import discord
 
@@ -161,6 +162,34 @@ class Icons:
         """icon as text (for embeds / messages)"""
         em = self._usable(name)
         return str(em) if em is not None else FALLBACK.get(name) or EXTRA.get(name, "\u25AB\ufe0f")
+
+    _CUSTOM = re.compile(r"<(a?):([A-Za-z0-9_~]{2,32}):(\d{15,25})>")
+    _LEGACY = re.compile(r"^kon_(.+?)_[0-9a-f]{6}$")
+
+    def heal(self, text):
+        """Fix saved text (ticket welcome, panel...) that holds custom emojis the bot can't use any more.
+
+        Old configs keep strings like <:kon_headset_1cf1da:1573...> of emojis that were deleted / re-uploaded, so Discord
+        shows the bare text ':kon_headset_1cf1da:'.  Every custom emoji in `text` that the bot can't reach is swapped for the
+        matching Kon icon (legacy name kon_<icon>_<hash>) or its unicode stand-in; emojis that work stay untouched."""
+        if not text or "<" not in text:
+            return text
+        bot = self.bot
+
+        def swap(m):
+            animated, name, eid = m.group(1), m.group(2), int(m.group(3))
+            if bot is not None and bot.is_ready() and bot.emojis:
+                em = bot.get_emoji(eid)
+                if em is not None and getattr(em, "available", True):
+                    return m.group(0)                                   # reachable -> keep it
+            else:
+                return m.group(0)                                       # can't tell yet -> leave as it is
+            lg = self._LEGACY.match(name)
+            key = lg.group(1) if lg else name
+            if key in FALLBACK or key in EXTRA or key in ICON_IDS or key in SERVER:
+                return self.s(key)
+            return ""                                                   # unknown dead emoji: show nothing, not ':name:'
+        return self._CUSTOM.sub(swap, text)
 
     def e(self, name: str):
         """icon for buttons / selects"""

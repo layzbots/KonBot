@@ -20,7 +20,7 @@
 
 ### Self roles ($setsr / $editsr)
 
-- **channel**: `1568343826425323692` → #⚒️〢staff-chat
+- **channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
 - **message**: *none*
 - **title**: Self Roles :
 - **title_emoji**: 🍃
@@ -66,8 +66,8 @@
   - `1562817118641062029` → growup.buddyy
   - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
   - `1519731963244580987` → Blaze zzz (btwkartikxz)
-  - `1340198074387267634` → ADMIN | TacticalShower (.mlx_rinn)
-  - `1537639385879683212` → MOOD | hell Ruler (hellruler08457)
+  - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
+  - `1537639385879683212` → hell Ruler (hellruler08457)
   - `1554280108632842295` → .arnav.gg
   - `1423371939556233247` → 1 April 2027 (whitebeardxz)
   - `1543476735469691002` → Batak Sir (ryomentheog.)
@@ -85,7 +85,7 @@
 
 ### Tickets ($ticket)
 
-- **panel_channel**: `1568343826425323692` → #⚒️〢staff-chat
+- **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
 - **panel_message**: `1573917007349289031`
 - **panel**:
   - **title**: Support Center
@@ -193,6 +193,8 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `<:Cute_Cry:1549341301282185329>`
   - **1433650059043405959** → billu2368:
     - `<:Nebula_cutie:1563397790627795025>`
+  - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
+    - `<:nebula_sar_phodunga:1563397898589175878>`
 
 ### Aura ($aura config)
 
@@ -207,7 +209,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **tictactoe**: *none*
 - **blacktea**: *none*
 - **timetap**: *none*
-- **handfight**: `1568343826425323692` → #⚒️〢staff-chat
+- **handfight**: `1568343826425323692`
 - **guessanime**: *none*
 - **guessemoji**: *none*
 - **simonsays**: *none*
@@ -281,8 +283,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
       - `<:Cute_Cry:1549341301282185329>`
     - **1433650059043405959** → billu2368:
       - `<:Nebula_cutie:1563397790627795025>`
+    - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
+      - `<:nebula_sar_phodunga:1563397898589175878>`
 - **handfight**:
-  - **channel**: `1568343826425323692` → #⚒️〢staff-chat
+  - **channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
 - **handfight_stats**:
   - **650534818517483526** → Lazy (whysolayz):
     - **games**: 1
@@ -315,8 +319,8 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `1562817118641062029` → growup.buddyy
     - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
     - `1519731963244580987` → Blaze zzz (btwkartikxz)
-    - `1340198074387267634` → ADMIN | TacticalShower (.mlx_rinn)
-    - `1537639385879683212` → MOOD | hell Ruler (hellruler08457)
+    - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
+    - `1537639385879683212` → hell Ruler (hellruler08457)
     - `1554280108632842295` → .arnav.gg
     - `1423371939556233247` → 1 April 2027 (whitebeardxz)
     - `1543476735469691002` → Batak Sir (ryomentheog.)
@@ -324,7 +328,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `829689719633215498` → !Lol Vortex (_vortextheog)
     - `650534818517483526` → Lazy (whysolayz)
 - **tickets**:
-  - **panel_channel**: `1568343826425323692` → #⚒️〢staff-chat
+  - **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
   - **panel_message**: `1573917007349289031`
   - **panel**:
     - **title**: Support Center
@@ -412,4 +416,4 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 507 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 514 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

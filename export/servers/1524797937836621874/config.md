@@ -99,7 +99,12 @@
 ### AFK
 
 - **tag_enabled**: yes
-- **users**: *(empty)*
+- **users**:
+  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
+    - **reason**: AFK
+    - **since**: 1796141672 (2026-12-01 16:14 UTC)
+    - **old_nick**: *none*
+    - **mentions_waiting**: 1
 
 ### EVERYTHING saved for this server (raw settings, nothing left out)
 
@@ -111,4 +116,4 @@
 
 ### Players
 
-- 41 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)
+- 47 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)

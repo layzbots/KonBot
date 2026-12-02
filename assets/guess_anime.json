@@ -111,6 +111,98 @@
   {
    "q": "Humanity is turned to stone for thousands of years, and a science genius rebuilds civilization.",
    "a": "Dr. Stone"
+  },
+  {
+   "q": "Goku and the Z Fighters defend Earth from Saiyans, Frieza, Cell and Majin Buu.",
+   "a": "Dragon Ball Z",
+   "g": "dragonball"
+  },
+  {
+   "q": "Goku and Vegeta chase gods of destruction and the Tournament of Power.",
+   "a": "Dragon Ball Super",
+   "g": "dragonball"
+  },
+  {
+   "q": "Naruto's son Boruto grows up as a ninja in a more peaceful Hidden Leaf.",
+   "a": "Boruto: Naruto Next Generations",
+   "g": "naruto"
+  },
+  {
+   "q": "Ichigo and the Soul Reapers fight the Quincy army of Yhwach.",
+   "a": "Bleach: Thousand-Year Blood War",
+   "g": "bleach"
+  },
+  {
+   "q": "The Joestar family fights across generations using spirit powers called Stands.",
+   "a": "JoJo's Bizarre Adventure"
+  },
+  {
+   "q": "A disgraced band of knights returns to save Britannia from the Holy Knights.",
+   "a": "The Seven Deadly Sins"
+  },
+  {
+   "q": "A rookie fire soldier with flaming feet fights people who burst into fire-demons.",
+   "a": "Fire Force"
+  },
+  {
+   "q": "A pale 'phantom' sixth man and a fiery ace chase the Generation of Miracles.",
+   "a": "Kuroko's Basketball"
+  },
+  {
+   "q": "A delinquent with red hair joins his high school basketball team.",
+   "a": "Slam Dunk"
+  },
+  {
+   "q": "A boy solves a golden puzzle and duels with a card game for his friends.",
+   "a": "Yu-Gi-Oh!"
+  },
+  {
+   "q": "Kids are pulled into the Digital World and partner with monsters that digivolve.",
+   "a": "Digimon Adventure"
+  },
+  {
+   "q": "A modern schoolgirl falls into a well and meets a half-demon dog boy in feudal Japan.",
+   "a": "Inuyasha"
+  },
+  {
+   "q": "A wandering swordsman with a cross scar swears never to kill again.",
+   "a": "Rurouni Kenshin"
+  },
+  {
+   "q": "A delinquent dies saving a child and returns as a Spirit Detective.",
+   "a": "Yu Yu Hakusho"
+  },
+  {
+   "q": "A part-timer travels back in time to save his girlfriend from a gang.",
+   "a": "Tokyo Revengers"
+  },
+  {
+   "q": "The weakest hunter gains a system that lets him level up alone.",
+   "a": "Solo Leveling"
+  },
+  {
+   "q": "A girl who believes in ghosts and a boy who believes in aliens end up in supernatural fights.",
+   "a": "Dandadan"
+  },
+  {
+   "q": "A man cleans up monster remains until he gains the power to become one.",
+   "a": "Kaiju No. 8"
+  },
+  {
+   "q": "A boy with no magic in a magic world uses brute-force muscles.",
+   "a": "Mashle: Magic and Muscles"
+  },
+  {
+   "q": "A class of students trains to kill their octopus-like teacher before he destroys the Earth.",
+   "a": "Assassination Classroom"
+  },
+  {
+   "q": "The son of Satan trains to become an exorcist to defeat his father.",
+   "a": "Blue Exorcist"
+  },
+  {
+   "q": "Young knights wearing bronze cloth armor fight for the goddess Athena.",
+   "a": "Saint Seiya"
   }
  ],
  "medium": [
@@ -201,6 +293,102 @@
   {
    "q": "A boy from a family diner enrolls in an elite cooking academy and battles rivals in intense food duels.",
    "a": "Food Wars!"
+  },
+  {
+   "q": "Kids battle with spinning tops in tournaments.",
+   "a": "Beyblade"
+  },
+  {
+   "q": "A shut-in is reborn in a fantasy world with a useless goddess and a very odd party.",
+   "a": "KonoSuba"
+  },
+  {
+   "q": "A gamer stuck in his game as a skeleton lord rules a guild of NPCs.",
+   "a": "Overlord"
+  },
+  {
+   "q": "A man reborn as a slime builds a nation of monsters.",
+   "a": "That Time I Got Reincarnated as a Slime"
+  },
+  {
+   "q": "A jobless man is reborn in a sword-and-magic world and tries to live without regrets.",
+   "a": "Mushoku Tensei: Jobless Reincarnation"
+  },
+  {
+   "q": "A summoned hero gets only a shield and is falsely accused.",
+   "a": "The Rising of the Shield Hero"
+  },
+  {
+   "q": "A calm student enters a school where only skill decides everything.",
+   "a": "Classroom of the Elite"
+  },
+  {
+   "q": "A painfully shy girl joins a band as the guitarist.",
+   "a": "Bocchi the Rock!"
+  },
+  {
+   "q": "A street kid in Night City becomes a cyber mercenary.",
+   "a": "Cyberpunk: Edgerunners"
+  },
+  {
+   "q": "A condemned ninja goes to a mysterious island to find the elixir of life.",
+   "a": "Hell's Paradise"
+  },
+  {
+   "q": "A party cooks and eats the monsters of the dungeon they explore.",
+   "a": "Delicious in Dungeon"
+  },
+  {
+   "q": "A legendary hitman retires, opens a convenience store and keeps getting dragged into fights.",
+   "a": "Sakamoto Days"
+  },
+  {
+   "q": "A boy with a flute and a magic-lamp djinn explore dungeons.",
+   "a": "Magi: The Labyrinth of Magic"
+  },
+  {
+   "q": "A young exorcist with a cursed left arm fights akuma.",
+   "a": "D.Gray-man"
+  },
+  {
+   "q": "A gourmet hunter travels the world to capture rare, huge ingredients.",
+   "a": "Toriko"
+  },
+  {
+   "q": "A martial artist with a deadly pressure-point art roams a post-apocalyptic wasteland.",
+   "a": "Fist of the North Star"
+  },
+  {
+   "q": "An orphaned girl lives with a family cursed by the animals of the zodiac.",
+   "a": "Fruits Basket"
+  },
+  {
+   "q": "Two high schoolers discover each other's hidden sides.",
+   "a": "Horimiya"
+  },
+  {
+   "q": "A pianist who can no longer hear his music meets a free-spirited violinist.",
+   "a": "Your Lie in April"
+  },
+  {
+   "q": "Teenagers fight an afterlife school's student council to defy fate.",
+   "a": "Angel Beats!"
+  },
+  {
+   "q": "Four high school girls join the light music club.",
+   "a": "K-On!"
+  },
+  {
+   "q": "A schoolgirl collects magical cards she released by accident.",
+   "a": "Cardcaptor Sakura"
+  },
+  {
+   "q": "A martial artist who turns into a girl with cold water goes through chaotic fights.",
+   "a": "Ranma 1/2"
+  },
+  {
+   "q": "A tofu delivery boy is secretly a mountain-pass drift racer.",
+   "a": "Initial D"
   }
  ],
  "hard": [
@@ -279,6 +467,26 @@
   {
    "q": "Winged beings with halos live in a walled town and care for newcomers who hatch from cocoons.",
    "a": "Haibane Renmei"
+  },
+  {
+   "q": "A bullied boy takes up boxing and rises through the Japanese featherweight ranks.",
+   "a": "Hajime no Ippo"
+  },
+  {
+   "q": "A boy meets a mysterious girl and her mech and surfs the sky on a board.",
+   "a": "Eureka Seven"
+  },
+  {
+   "q": "A girl with a giant scissor blade fights an academy ruled by living uniforms.",
+   "a": "Kill la Kill"
+  },
+  {
+   "q": "A boy attends a school of monsters in a high school where humans aren't allowed.",
+   "a": "Rosario + Vampire"
+  },
+  {
+   "q": "A delinquent is made the foster parent of the Demon Lord's baby son.",
+   "a": "Beelzebub"
   }
  ]
 }

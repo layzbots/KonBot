@@ -111,4 +111,4 @@
 
 ### Players
 
-- 21 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
+- 114 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)

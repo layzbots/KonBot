@@ -175,44 +175,191 @@
     "CAT",
     "FISH"
    ]
+  },
+  {
+   "clue": "☀️ + 👓",
+   "a": "sunglasses",
+   "parts": [
+    "SUN",
+    "GLASSES"
+   ],
+   "alt": [
+    "sunglass"
+   ]
+  },
+  {
+   "clue": "⭐ + 💡",
+   "a": "starlight",
+   "parts": [
+    "STAR",
+    "LIGHT"
+   ]
+  },
+  {
+   "clue": "🐄 + 👦",
+   "a": "cowboy",
+   "parts": [
+    "COW",
+    "BOY"
+   ],
+   "alt": [
+    "cowboys"
+   ]
+  },
+  {
+   "clue": "👩 + 🐛",
+   "a": "ladybug",
+   "parts": [
+    "LADY",
+    "BUG"
+   ],
+   "alt": [
+    "ladybird",
+    "ladybugs"
+   ]
+  },
+  {
+   "clue": "🔵 + 🐦",
+   "a": "bluebird",
+   "parts": [
+    "BLUE",
+    "BIRD"
+   ]
+  },
+  {
+   "clue": "🏖️ + 📦",
+   "a": "sandbox",
+   "parts": [
+    "SAND",
+    "BOX"
+   ]
+  },
+  {
+   "clue": "🥇 + 🐟",
+   "a": "goldfish",
+   "parts": [
+    "GOLD",
+    "FISH"
+   ]
+  },
+  {
+   "clue": "🌲 + 🍎",
+   "a": "pineapple",
+   "parts": [
+    "PINE",
+    "APPLE"
+   ]
+  },
+  {
+   "clue": "💧 + 🍉",
+   "a": "watermelon",
+   "parts": [
+    "WATER",
+    "MELON"
+   ]
+  },
+  {
+   "clue": "✉️ + 📦",
+   "a": "mailbox",
+   "parts": [
+    "MAIL",
+    "BOX"
+   ]
+  },
+  {
+   "clue": "📮 + 💳",
+   "a": "postcard",
+   "parts": [
+    "POST",
+    "CARD"
+   ],
+   "alt": [
+    "postcards"
+   ]
+  },
+  {
+   "clue": "⭐ + 🚢",
+   "a": "starship",
+   "parts": [
+    "STAR",
+    "SHIP"
+   ]
+  },
+  {
+   "clue": "💡 + 🏠",
+   "a": "lighthouse",
+   "parts": [
+    "LIGHT",
+    "HOUSE"
+   ]
+  },
+  {
+   "clue": "👁️ + ⚽",
+   "a": "eyeball",
+   "parts": [
+    "EYE",
+    "BALL"
+   ],
+   "alt": [
+    "eyeballs"
+   ]
+  },
+  {
+   "clue": "☝️ + 💅",
+   "a": "fingernail",
+   "parts": [
+    "FINGER",
+    "NAIL"
+   ],
+   "alt": [
+    "fingernails"
+   ]
+  },
+  {
+   "clue": "🐦 + 🏠",
+   "a": "birdhouse",
+   "parts": [
+    "BIRD",
+    "HOUSE"
+   ]
+  },
+  {
+   "clue": "💧 + 🍂",
+   "a": "waterfall",
+   "parts": [
+    "WATER",
+    "FALL"
+   ],
+   "alt": [
+    "waterfalls"
+   ]
+  },
+  {
+   "clue": "🛏️ + ⏰",
+   "a": "bedtime",
+   "parts": [
+    "BED",
+    "TIME"
+   ]
+  },
+  {
+   "clue": "🌙 + 🚶",
+   "a": "moonwalk",
+   "parts": [
+    "MOON",
+    "WALK"
+   ]
+  },
+  {
+   "clue": "☀️ + 🔥",
+   "a": "sunburn",
+   "parts": [
+    "SUN",
+    "BURN"
+   ]
   }
  ],
  "medium": [
-  {
-   "clue": "🍳 + 🎂 + 🥞",
-   "a": "pancake",
-   "parts": [
-    "PAN",
-    "CAKE"
-   ],
-   "alt": [
-    "pancakes"
-   ]
-  },
-  {
-   "clue": "🌧️ + 🏹 + 🌈",
-   "a": "rainbow",
-   "parts": [
-    "RAIN",
-    "BOW"
-   ]
-  },
-  {
-   "clue": "🧈 + 🪰 + 🦋",
-   "a": "butterfly",
-   "parts": [
-    "BUTTER",
-    "FLY"
-   ]
-  },
-  {
-   "clue": "☀️ + 🌸 + 🌻",
-   "a": "sunflower",
-   "parts": [
-    "SUN",
-    "FLOWER"
-   ]
-  },
   {
    "clue": "💥 + 🌽 + 🍿",
    "a": "popcorn",
@@ -362,11 +509,127 @@
    ]
   },
   {
-   "clue": "🦷 + 🖌️ + 🪥",
-   "a": "toothbrush",
+   "clue": "📝 + 📖 + 📓",
+   "a": "notebook",
    "parts": [
-    "TOOTH",
-    "BRUSH"
+    "NOTE",
+    "BOOK"
+   ],
+   "alt": [
+    "notebooks"
+   ]
+  },
+  {
+   "clue": "🏖️ + 🏰 + 🏝️",
+   "a": "sandcastle",
+   "parts": [
+    "SAND",
+    "CASTLE"
+   ],
+   "alt": [
+    "sandcastles"
+   ]
+  },
+  {
+   "clue": "🌊 + 🌿 + 🌱",
+   "a": "seaweed",
+   "parts": [
+    "SEA",
+    "WEED"
+   ]
+  },
+  {
+   "clue": "🧀 + 🍰 + 🎂",
+   "a": "cheesecake",
+   "parts": [
+    "CHEESE",
+    "CAKE"
+   ]
+  },
+  {
+   "clue": "🌾 + 🫐 + 🍓",
+   "a": "strawberry",
+   "parts": [
+    "STRAW",
+    "BERRY"
+   ],
+   "alt": [
+    "strawberries"
+   ]
+  },
+  {
+   "clue": "👨‍🍳 + 📖 + 📕",
+   "a": "cookbook",
+   "parts": [
+    "COOK",
+    "BOOK"
+   ]
+  },
+  {
+   "clue": "🛞 + 🪑 + ♿",
+   "a": "wheelchair",
+   "parts": [
+    "WHEEL",
+    "CHAIR"
+   ]
+  },
+  {
+   "clue": "🌶️ + 🌿 + 🍬",
+   "a": "peppermint",
+   "parts": [
+    "PEPPER",
+    "MINT"
+   ]
+  },
+  {
+   "clue": "😱 + 🐦‍⬛ + 🧑‍🌾",
+   "a": "scarecrow",
+   "parts": [
+    "SCARE",
+    "CROW"
+   ]
+  },
+  {
+   "clue": "🍇 + 🐟 + 🪼",
+   "a": "jellyfish",
+   "parts": [
+    "JELLY",
+    "FISH"
+   ]
+  },
+  {
+   "clue": "❄️ + ⛈️ + 🌨️",
+   "a": "snowstorm",
+   "parts": [
+    "SNOW",
+    "STORM"
+   ]
+  },
+  {
+   "clue": "⚡ + ⛈️ + 🌩️",
+   "a": "thunderstorm",
+   "parts": [
+    "THUNDER",
+    "STORM"
+   ]
+  },
+  {
+   "clue": "🛑 + ⌚ + ⏱️",
+   "a": "stopwatch",
+   "parts": [
+    "STOP",
+    "WATCH"
+   ]
+  },
+  {
+   "clue": "🌌 + 🚢 + 🚀",
+   "a": "spaceship",
+   "parts": [
+    "SPACE",
+    "SHIP"
+   ],
+   "alt": [
+    "spaceships"
    ]
   }
  ],
@@ -550,6 +813,164 @@
    ],
    "alt": [
     "honeybees"
+   ]
+  },
+  {
+   "clue": "⚽ + 🅿️",
+   "a": "ballpark",
+   "parts": [
+    "BALL",
+    "PARK"
+   ]
+  },
+  {
+   "clue": "🌧️ + 🌳",
+   "a": "rainforest",
+   "parts": [
+    "RAIN",
+    "FOREST"
+   ],
+   "alt": [
+    "rainforests"
+   ]
+  },
+  {
+   "clue": "🌊 + 🍤",
+   "a": "seafood",
+   "parts": [
+    "SEA",
+    "FOOD"
+   ]
+  },
+  {
+   "clue": "🍲 + 🕳️",
+   "a": "pothole",
+   "parts": [
+    "POT",
+    "HOLE"
+   ],
+   "alt": [
+    "potholes"
+   ]
+  },
+  {
+   "clue": "🏖️ + 📄",
+   "a": "sandpaper",
+   "parts": [
+    "SAND",
+    "PAPER"
+   ]
+  },
+  {
+   "clue": "🐝 + 🏠",
+   "a": "beehive",
+   "parts": [
+    "BEE",
+    "HIVE"
+   ],
+   "alt": [
+    "beehives"
+   ]
+  },
+  {
+   "clue": "💪 + 🪑",
+   "a": "armchair",
+   "parts": [
+    "ARM",
+    "CHAIR"
+   ],
+   "alt": [
+    "armchairs"
+   ]
+  },
+  {
+   "clue": "🐂 + 🐶",
+   "a": "bulldog",
+   "parts": [
+    "BULL",
+    "DOG"
+   ],
+   "alt": [
+    "bulldogs"
+   ]
+  },
+  {
+   "clue": "🐭 + 🪤",
+   "a": "mousetrap",
+   "parts": [
+    "MOUSE",
+    "TRAP"
+   ],
+   "alt": [
+    "mousetraps"
+   ]
+  },
+  {
+   "clue": "🐱 + 🚶",
+   "a": "catwalk",
+   "parts": [
+    "CAT",
+    "WALK"
+   ]
+  },
+  {
+   "clue": "🥚 + 🐚",
+   "a": "eggshell",
+   "parts": [
+    "EGG",
+    "SHELL"
+   ],
+   "alt": [
+    "eggshells"
+   ]
+  },
+  {
+   "clue": "🐴 + 🔙",
+   "a": "horseback",
+   "parts": [
+    "HORSE",
+    "BACK"
+   ]
+  },
+  {
+   "clue": "🌲 + 🍦",
+   "a": "pinecone",
+   "parts": [
+    "PINE",
+    "CONE"
+   ],
+   "alt": [
+    "pinecones"
+   ]
+  },
+  {
+   "clue": "🧠 + ⛈️",
+   "a": "brainstorm",
+   "parts": [
+    "BRAIN",
+    "STORM"
+   ]
+  },
+  {
+   "clue": "🧀 + 🍔",
+   "a": "cheeseburger",
+   "parts": [
+    "CHEESE",
+    "BURGER"
+   ],
+   "alt": [
+    "cheeseburgers"
+   ]
+  },
+  {
+   "clue": "📖 + 💼",
+   "a": "bookcase",
+   "parts": [
+    "BOOK",
+    "CASE"
+   ],
+   "alt": [
+    "bookcases"
    ]
   }
  ]
