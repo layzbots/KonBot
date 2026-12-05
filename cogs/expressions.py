@@ -55,6 +55,68 @@ async def download(url: str) -> bytes | None:
         return None
 
 
+def _is_image(data) -> bool:
+    if not data or data[:1] in (b"{", b"["):
+        return False
+    try:
+        from PIL import Image
+        Image.open(io.BytesIO(data)).verify()
+        return True
+    except Exception:
+        return False
+
+
+def _lottie_to_gif(raw: bytes) -> bytes | None:
+    """Render a Lottie json to an animated GIF (needs `rlottie-python`, optional)."""
+    try:
+        from rlottie_python import LottieAnimation
+    except Exception:
+        return None
+    try:
+        anim = LottieAnimation.from_data(raw.decode("utf-8", "ignore"))
+        total = anim.lottie_animation_get_totalframe()
+        fps = anim.lottie_animation_get_framerate() or 30
+        step = max(1, total // 40)
+        frames = [anim.render_pillow_frame(frame_num=i, width=128, height=128).convert("RGBA")
+                  for i in range(0, total, step)]
+        if not frames:
+            return None
+        buf = io.BytesIO()
+        frames[0].save(buf, format="GIF", save_all=True, append_images=frames[1:],
+                       duration=int(1000 / fps * step), loop=0, disposal=2, transparency=0)
+        return buf.getvalue()
+    except Exception:
+        return None
+
+
+async def sticker_image(st) -> bytes | None:
+    """Image bytes of any sticker (png / apng / gif / lottie). Tries several Discord URLs."""
+    sid = st.id
+    urls = [
+        f"https://media.discordapp.net/stickers/{sid}.png?size=320&passthrough=false",
+        f"https://media.discordapp.net/stickers/{sid}.png?size=320",
+        f"https://media.discordapp.net/stickers/{sid}.webp?size=320&animated=true",
+        f"https://cdn.discordapp.com/stickers/{sid}.png?size=320",
+        f"https://cdn.discordapp.com/stickers/{sid}.gif",
+        f"https://media.discordapp.net/stickers/{sid}.gif",
+    ]
+    try:
+        urls.insert(0, st.url)
+    except Exception:
+        pass
+    for u in urls:
+        if u.split("?")[0].endswith(".json"):
+            continue
+        data = await download(u)
+        if _is_image(data):
+            return data
+    # lottie: render the json ourselves if the library is installed
+    raw = await download(f"https://cdn.discordapp.com/stickers/{sid}.json")
+    if raw:
+        return await asyncio.to_thread(_lottie_to_gif, raw)
+    return None
+
+
 def safe_name(name: str, lo: int, hi: int) -> str:
     name = re.sub(r"\W", "_", name)[:hi]
     return name if len(name) >= lo else (name + "_" * lo)[:lo]
@@ -596,11 +658,7 @@ class Expressions(commands.Cog):
             async with ctx.typing():
                 for n, st in enumerate(stickers[:MAX_EMOJIS]):
                     label = sbase[0] if (sbase and len(stickers) == 1) else st.name
-                    raw = None
-                    if st.format is discord.StickerFormatType.lottie:
-                        raw = await download(f"https://media.discordapp.net/stickers/{st.id}.png?size=160")
-                    else:
-                        raw = await download(st.url)
+                    raw = await sticker_image(st)
                     if not raw:
                         failed.append(f"`{st.name}` - couldn't get this sticker")
                         continue
