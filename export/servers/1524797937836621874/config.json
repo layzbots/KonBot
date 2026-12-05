@@ -58,14 +58,7 @@
   "extra_owners": [],
   "afk": {
     "tag_enabled": true,
-    "users": {
-      "1262248731353546763": {
-        "reason": "AFK",
-        "since": 1796141672.4387584,
-        "old_nick": null,
-        "mentions_waiting": 1
-      }
-    }
+    "users": {}
   },
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
@@ -78,5 +71,5 @@
       ]
     }
   },
-  "players_in_database": 47
+  "players_in_database": 49
 }

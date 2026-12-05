@@ -4,7 +4,7 @@
     "name": "Dark ︲ Spider's Web",
     "bot_is_in_server": true,
     "owner_id": 1400039022855852113,
-    "members": 231
+    "members": 233
   },
   "custom_vc": {
     "join_to_create_channel": 1488691385266864208,
@@ -98,11 +98,11 @@
       }
     },
     "active_custom_vcs": {
-      "1577632897534263378": {
-        "owner": 1262248731353546763,
+      "1578722299870187605": {
+        "owner": 1418875905085935637,
         "banned": [],
         "block_drags": false,
-        "created": 1796207398.2996962
+        "created": 1796467133.7587094
       }
     }
   },
@@ -546,6 +546,20 @@
         "points": 1042,
         "correct": 5,
         "best": 1042
+      },
+      "1409148182944022699": {
+        "games": 1,
+        "wins": 0,
+        "points": 491,
+        "correct": 3,
+        "best": 491
+      },
+      "1418875905085935637": {
+        "games": 1,
+        "wins": 1,
+        "points": 959,
+        "correct": 6,
+        "best": 959
       }
     },
     "guessemoji": {
@@ -607,12 +621,12 @@
   "extra_owners": [
     {
       "id": 1262248731353546763,
-      "name": "Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)",
+      "name": "Kαli Liηυx (anshumanfr_)",
       "found": true
     },
     {
       "id": 1154489620499800127,
-      "name": "Dark Ojas (darkojas)",
+      "name": "lzyooo",
       "found": true
     }
   ],
@@ -730,27 +744,6 @@
     "counter": 22,
     "blacklist": [],
     "tickets": {
-      "1573971039388434442": {
-        "num": 5,
-        "channel": 1573971039388434442,
-        "name": "ticket-nontastic_player",
-        "category": "df8fd6b2",
-        "category_name": "Currency Loan",
-        "question": "Kindly mention the amount",
-        "opener": 1028298097664733215,
-        "created": 1795334338.8660107,
-        "claimed_by": 650534818517483526,
-        "claimed_at": 1795334344.579034,
-        "first_reply_by": 650534818517483526,
-        "first_reply_at": 1795334343.942,
-        "answer": "Jitna bhi mil jaye",
-        "log": [
-          1570531039187566715,
-          1573971041728991373
-        ],
-        "closing": false,
-        "welcome_msg": 1573971040185356310
-      },
       "1573974490554044548": {
         "num": 6,
         "channel": 1573974490554044548,
@@ -818,7 +811,7 @@
     },
     "stats": {
       "opened": 22,
-      "closed": 18
+      "closed": 19
     }
   },
   "giveaways (templates, running, ended)": {
@@ -2554,6 +2547,20 @@
         "points": 1042,
         "correct": 5,
         "best": 1042
+      },
+      "1409148182944022699": {
+        "games": 1,
+        "wins": 0,
+        "points": 491,
+        "correct": 3,
+        "best": 491
+      },
+      "1418875905085935637": {
+        "games": 1,
+        "wins": 1,
+        "points": 959,
+        "correct": 6,
+        "best": 959
       }
     },
     "guessemoji": {
@@ -2849,27 +2856,6 @@
       "counter": 22,
       "blacklist": [],
       "tickets": {
-        "1573971039388434442": {
-          "num": 5,
-          "channel": 1573971039388434442,
-          "name": "ticket-nontastic_player",
-          "category": "df8fd6b2",
-          "category_name": "Currency Loan",
-          "question": "Kindly mention the amount",
-          "opener": 1028298097664733215,
-          "created": 1795334338.8660107,
-          "claimed_by": 650534818517483526,
-          "claimed_at": 1795334344.579034,
-          "first_reply_by": 650534818517483526,
-          "first_reply_at": 1795334343.942,
-          "answer": "Jitna bhi mil jaye",
-          "log": [
-            1570531039187566715,
-            1573971041728991373
-          ],
-          "closing": false,
-          "welcome_msg": 1573971040185356310
-        },
         "1573974490554044548": {
           "num": 6,
           "channel": 1573974490554044548,
@@ -2937,7 +2923,7 @@
       },
       "stats": {
         "opened": 22,
-        "closed": 18
+        "closed": 19
       }
     },
     "tictactoe": {
@@ -3025,5 +3011,5 @@
       }
     }
   },
-  "players_in_database": 186
+  "players_in_database": 188
 }

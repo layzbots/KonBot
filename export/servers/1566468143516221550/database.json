@@ -5,8 +5,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1514498444201431040,
    "points": 0,
-   "chat_total": 23,
-   "chat_progress": 23,
+   "chat_total": 27,
+   "chat_progress": 27,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -14,8 +14,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556662987862052956,
    "points": 0,
-   "chat_total": 36,
-   "chat_progress": 36,
+   "chat_total": 45,
+   "chat_progress": 45,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -77,8 +77,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556245317207334922,
    "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
+   "chat_total": 2,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   }
@@ -92,31 +92,24 @@
  "left_members": [
   {
    "guild_id": 1566468143516221550,
-   "user_id": 1493494591876239393,
-   "name": "🐦‍🔥Mice4343🐦‍🔥lf invite rew (@_mice4343)",
+   "user_id": 1335708405226147851,
+   "name": "LegendKatana | Comeback time (@legendkatana.)",
    "roles": "[1566811187319021670]",
-   "left_ts": 1796066505.83618
+   "left_ts": 1796216379.0005417
   },
   {
    "guild_id": 1566468143516221550,
-   "user_id": 1488441202482221178,
-   "name": "AzOAsAlways | SELLING SERVER (@truly.cosm1c)",
+   "user_id": 896115305678503946,
+   "name": "Yazeed_farah OFFICIALLY QUITED (@yazeedfarah13)",
    "roles": "[1566811187319021670]",
-   "left_ts": 1796117110.3818386
+   "left_ts": 1796233541.826116
   },
   {
    "guild_id": 1566468143516221550,
-   "user_id": 1364154904318443561,
-   "name": "@Twaweb (@twaweb_79552)",
+   "user_id": 1545578137134301184,
+   "name": "Duky (@luckyduky)",
    "roles": "[1566811187319021670]",
-   "left_ts": 1796126012.7041974
-  },
-  {
-   "guild_id": 1566468143516221550,
-   "user_id": 1574486742944194615,
-   "name": "Coolhubhai (@coolhubhaii)",
-   "roles": "[1566811187319021670]",
-   "left_ts": 1796208841.197615
+   "left_ts": 1796236239.2459342
   }
  ],
  "aura_log": [],

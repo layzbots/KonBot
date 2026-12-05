@@ -4,7 +4,7 @@
     "name": "𖹭.ִ𓂃 NorthHaven™ | Chill • Gaming • Events • Giveaways",
     "bot_is_in_server": true,
     "owner_id": 1502683350316351549,
-    "members": 58
+    "members": 59
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -57,5 +57,5 @@
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
   "all_settings_raw": {},
-  "players_in_database": 10
+  "players_in_database": 12
 }

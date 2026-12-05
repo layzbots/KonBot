@@ -4,7 +4,7 @@
     "name": "The Blaze Nebula | Drag GW",
     "bot_is_in_server": true,
     "owner_id": 1519731963244580987,
-    "members": 1047
+    "members": 1057
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -153,7 +153,7 @@
   "extra_owners": [
     {
       "id": 1554945105981603880,
-      "name": "Mexzon | Blaze (mexzon_0205)",
+      "name": "Hmm? (mexzon_0205)",
       "found": true
     }
   ],
@@ -367,5 +367,5 @@
       }
     }
   },
-  "players_in_database": 514
+  "players_in_database": 530
 }

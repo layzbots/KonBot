@@ -4,7 +4,7 @@
     "name": "Blaze Paradox",
     "bot_is_in_server": true,
     "owner_id": 1354322876962177045,
-    "members": 335
+    "members": 462
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -71,5 +71,5 @@
       ]
     }
   },
-  "players_in_database": 114
+  "players_in_database": 160
 }

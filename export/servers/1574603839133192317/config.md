@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Kartik (mexzon_0205)
+  - `1554945105981603880` → ;-; (mexzon_0205)
   - `1433650059043405959` → rIZZLER (billu2368)
 
 ### Aliases
@@ -106,9 +106,9 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Kartik (mexzon_0205)
+    - `1554945105981603880` → ;-; (mexzon_0205)
     - `1433650059043405959` → rIZZLER (billu2368)
 
 ### Players
 
-- 114 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
+- 160 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)

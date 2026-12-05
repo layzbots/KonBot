@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Kartik (mexzon_0205)
+  - `1554945105981603880` → ;-; (mexzon_0205)
   - `829689719633215498` → !Lol Vortex (_vortextheog)
 
 ### Aliases
@@ -106,7 +106,7 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Kartik (mexzon_0205)
+    - `1554945105981603880` → ;-; (mexzon_0205)
     - `829689719633215498` → !Lol Vortex (_vortextheog)
 
 ### Players

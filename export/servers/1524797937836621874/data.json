@@ -6,21 +6,6 @@
   "vc_data.mutes": {},
   "vc_data.guild_owners": [],
   "vc_data.vc_setup": {},
-  "afk_data.afk": {
-    "1524797937836621874:1262248731353546763": {
-      "reason": "AFK",
-      "since": 1796141672.4387584,
-      "guild_id": 1524797937836621874,
-      "old_nick": null,
-      "mentions": [
-        {
-          "author": "cosplay_zz",
-          "channel_id": 1526981496462901399,
-          "url": "https://discord.com/channels/1524797937836621874/1526981496462901399/1577357414657695918",
-          "content": "<@1262248731353546763>"
-        }
-      ]
-    }
-  },
+  "afk_data.afk": {},
   "afk_data.tag": true
 }

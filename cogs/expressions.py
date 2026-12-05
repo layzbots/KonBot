@@ -1,7 +1,7 @@
 """$ae ($addemoji) and $as ($addsticker) - steal emojis / stickers from any message.
 
     reply to a message that has custom emojis  ->  $ae       (adds them to this server)
-    reply to a message that has a sticker      ->  $as [new name]
+    reply to a message that has a sticker      ->  $as [new name]   (or $ae -> adds the sticker as an emoji)
 
     NEW - images work too:
     $ae name  + attach an image / GIF          ->  that image becomes an emoji
@@ -461,12 +461,12 @@ class Expressions(commands.Cog):
             files += got
             skipped += sk
         if not files and not failed:
-            failed.append("No images found inside the zip (png / jpg / gif / webp).")
+            failed.append("No images in the zip.")
         if len(files) > MAX_ZIP_FILES:
-            info.append(f"Zip has **{len(files)}** images - only the first **{MAX_ZIP_FILES}** are used. Run `$ae` again with the rest.")
+            info.append(f"Only the first **{MAX_ZIP_FILES}** of **{len(files)}** images used.")
             files = files[:MAX_ZIP_FILES]
         if skipped:
-            info.append(f"Skipped **{skipped}** unreadable / too-large file{'s' if skipped != 1 else ''} in the zip.")
+            info.append(f"Skipped **{skipped}** bad file{'s' if skipped != 1 else ''}.")
         if not files:
             return info
 
@@ -519,9 +519,9 @@ class Expressions(commands.Cog):
             pass
         if dupes:
             shown = ", ".join(f"`{d}`" for d in dupes[:10]) + (f" +{len(dupes) - 10} more" if len(dupes) > 10 else "")
-            info.append(f"Skipped **{len(dupes)}** look-alike emoji{'s' if len(dupes) != 1 else ''} (duplicate in zip or already in this server): {shown}")
+            info.append(f"Skipped **{len(dupes)}** duplicate{'s' if len(dupes) != 1 else ''}: {shown}")
         if full:
-            info.append(f"No free emoji slots - **{len(full)}** not added (limit **{guild.emoji_limit}** static + **{guild.emoji_limit}** animated).")
+            info.append(f"No free slots - **{len(full)}** not added.")
         return info
 
     @staticmethod
@@ -557,8 +557,10 @@ class Expressions(commands.Cog):
                 found.setdefault(int(eid), (name, bool(anim)))
         images = await gather_images(ctx, msg)
         zips = await gather_zips(ctx, msg)
-        if not found and not images and not zips:
-            raise VCError("No emoji or image found. Reply to a message with emojis / an image, or attach an image / a .zip: `$ae name`.")
+        stickers = list(msg.stickers) if msg is not None else []
+        stickers = stickers or list(ctx.message.stickers)
+        if not found and not images and not zips and not stickers:
+            raise VCError("Nothing to add.")
         todo = list(found.items())[:MAX_EMOJIS]
 
         added, failed, added_obj = [], [], []
@@ -584,9 +586,38 @@ class Expressions(commands.Cog):
                 except discord.HTTPException as e:
                     failed.append(f"`{name}` - {e.text or 'failed'}")
                     if e.code == 30008:                       # no free emoji slots left
-                        failed.append("This server has no free emoji slots left.")
+                        failed.append("No emoji slots left.")
                         break
                 await asyncio.sleep(0.4)
+
+        # ---- stickers -> emoji (any sticker can be added in emoji form) ----
+        if stickers:
+            sbase = [w for w in text.split() if not CUSTOM.fullmatch(w)]
+            async with ctx.typing():
+                for n, st in enumerate(stickers[:MAX_EMOJIS]):
+                    label = sbase[0] if (sbase and len(stickers) == 1) else st.name
+                    raw = None
+                    if st.format is discord.StickerFormatType.lottie:
+                        raw = await download(f"https://media.discordapp.net/stickers/{st.id}.png?size=160")
+                    else:
+                        raw = await download(st.url)
+                    if not raw:
+                        failed.append(f"`{st.name}` - couldn't get this sticker")
+                        continue
+                    try:
+                        data, _ext = await asyncio.to_thread(fit_image, raw, EMOJI_LIMIT, (128, 96, 64), False)
+                        emoji = await ctx.guild.create_custom_emoji(
+                            name=safe_name(label, 2, 32), image=data,
+                            reason=f"$ae sticker by {ctx.author} ({ctx.author.id})")
+                        added.append(str(emoji))
+                        added_obj.append(emoji)
+                    except VCError as e:
+                        failed.append(f"`{st.name}` - {e}")
+                    except discord.HTTPException as e:
+                        failed.append(f"`{st.name}` - {e.text or 'failed'}")
+                        if e.code == 30008:
+                            break
+                    await asyncio.sleep(0.4)
 
         # ---- images (attached to the command or in the message you replied to) ----
         words = [w for w in text.split() if not CUSTOM.fullmatch(w)]
@@ -605,7 +636,7 @@ class Expressions(commands.Cog):
                 except discord.HTTPException as e:
                     failed.append(f"`{label}` - {e.text or 'failed'}")
                     if e.code == 30008:
-                        failed.append("This server has no free emoji slots left.")
+                        failed.append("No emoji slots left.")
                         break
                 await asyncio.sleep(0.4)
 
@@ -630,7 +661,7 @@ class Expressions(commands.Cog):
         lines += info
         if failed:
             shown = failed[:12] + ([f"...and {len(failed) - 12} more"] if len(failed) > 12 else [])
-            lines.append(err("Couldn't add:\n" + "\n".join(f"· {f}" for f in shown)))
+            lines.append(err("\n".join(shown)))
         text_out = "\n".join(lines)[:2000]
         if added_obj:
             self.last[(ctx.guild.id, "emoji")] = added_obj
@@ -658,14 +689,14 @@ class Expressions(commands.Cog):
         stickers = stickers or list(ctx.message.stickers)
         images = [] if stickers else await gather_images(ctx, msg)
         if not stickers and not images:
-            raise VCError("No sticker or image found. Reply to a sticker / image, or attach an image: `$as name`.")
+            raise VCError("Nothing to add.")
 
         added, failed = [], []
         async with ctx.typing():
             for st in stickers[:3]:
                 label = st.name
                 if st.format is discord.StickerFormatType.lottie:
-                    failed.append(f"`{label}` - Lottie stickers can't be added (Discord only allows this for partnered servers)")
+                    failed.append(f"`{label}` - animated lottie sticker can't be added")
                     continue
                 data = await download(st.url)
                 if data is None:
@@ -716,7 +747,7 @@ class Expressions(commands.Cog):
         if added:
             lines.append(ok("Added sticker " + ", ".join(f"**{s.name}**" for s in added) + "."))
         if failed:
-            lines.append(err("Couldn't add:\n" + "\n".join(f"· {f}" for f in failed)))
+            lines.append(err("\n".join(failed)))
         text_out = "\n".join(lines)
         if added:
             self.last[(ctx.guild.id, "sticker")] = list(added)

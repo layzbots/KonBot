@@ -79,11 +79,11 @@
       - **vc_need_muted**: no
       - **vc_disabled_channels**: *(empty)*
 - **active_custom_vcs**:
-  - **1577632897534263378** → #anshumanfr_:
-    - **owner**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+  - **1578722299870187605** → #Larki ki kaathi , kaathi par senvator:
+    - **owner**: `1418875905085935637` → 🜲 SeNvaTor 'メD | 神 (senvator.)
     - **banned**: *(empty)*
     - **block_drags**: no
-    - **created**: 1796207398 (2026-12-02 10:29 UTC)
+    - **created**: 1796467134 (2026-12-05 10:38 UTC)
 
 ### Custom VC protection ($customvc config)
 
@@ -330,25 +330,6 @@ __select category from the dropdown menu to contact us__`
 - **counter**: 22
 - **blacklist**: *(empty)*
 - **tickets**:
-  - **1573971039388434442** → #ticket-nontastic_player:
-    - **num**: 5
-    - **channel**: `1573971039388434442` → #ticket-nontastic_player
-    - **name**: ticket-nontastic_player
-    - **category**: df8fd6b2
-    - **category_name**: Currency Loan
-    - **question**: Kindly mention the amount
-    - **opener**: `1028298097664733215` → Nope {>.<} (nontastic_player)
-    - **created**: 1795334339 (2026-11-22 07:58 UTC)
-    - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
-    - **claimed_at**: 1795334345 (2026-11-22 07:59 UTC)
-    - **first_reply_by**: `650534818517483526` → Lazy (whysolayz)
-    - **first_reply_at**: 1795334344 (2026-11-22 07:59 UTC)
-    - **answer**: Jitna bhi mil jaye
-    - **log**:
-      - `1570531039187566715` → #︲🛠・opened」
-      - `1573971041728991373`
-    - **closing**: no
-    - **welcome_msg**: `1573971040185356310`
   - **1573974490554044548** → #ticket-luffy_07_09:
     - **num**: 6
     - **channel**: `1573974490554044548` → #ticket-luffy_07_09
@@ -399,7 +380,7 @@ __select category from the dropdown menu to contact us__`
     - **created**: 1796123579 (2026-12-01 11:12 UTC)
     - **claimed_by**: *none*
     - **claimed_at**: *none*
-    - **first_reply_by**: `1547837265961685072` → MOD | Lynx (lynx._.96)
+    - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
     - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
     - **answer**: .
     - **log**:
@@ -409,7 +390,7 @@ __select category from the dropdown menu to contact us__`
     - **welcome_msg**: `1577281342977212585`
 - **stats**:
   - **opened**: 22
-  - **closed**: 18
+  - **closed**: 19
 
 ### Giveaways ($giveaway)
 
@@ -623,7 +604,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+      - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -698,7 +679,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -776,7 +757,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -855,7 +836,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
@@ -935,7 +916,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -1013,7 +994,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -1085,7 +1066,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+      - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
       - **channel**: *none*
 - **deleted**: *(empty)*
 
@@ -1220,7 +1201,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 8
     - **scissors**: 14
-  - **1154489620499800127** → Dark Ojas (darkojas):
+  - **1154489620499800127** → lzyooo:
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -1297,7 +1278,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
+  - **1262248731353546763** → Kαli Liηυx (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -1338,6 +1319,18 @@ __select category from the dropdown menu to contact us__`
     - **points**: 1042
     - **correct**: 5
     - **best**: 1042
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
+    - **games**: 1
+    - **wins**: 0
+    - **points**: 491
+    - **correct**: 3
+    - **best**: 491
+  - **1418875905085935637** → 🜲 SeNvaTor 'メD | 神 (senvator.):
+    - **games**: 1
+    - **wins**: 1
+    - **points**: 959
+    - **correct**: 6
+    - **best**: 959
 - **guessemoji**:
   - **650534818517483526** → Lazy (whysolayz):
     - **games**: 1
@@ -1392,12 +1385,12 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
-  - **name**: Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+  - **id**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
+  - **name**: Kαli Liηυx (anshumanfr_)
   - **found**: yes
 - #2
-  - **id**: `1154489620499800127` → Dark Ojas (darkojas)
-  - **name**: Dark Ojas (darkojas)
+  - **id**: `1154489620499800127` → lzyooo
+  - **name**: lzyooo
   - **found**: yes
 
 ### AFK
@@ -1693,7 +1686,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+        - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -1768,7 +1761,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -1846,7 +1839,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -1925,7 +1918,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
@@ -2005,7 +1998,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -2083,7 +2076,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -2155,7 +2148,7 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+        - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
         - **channel**: *none*
   - **deleted**: *(empty)*
 - **guessanime**:
@@ -2179,6 +2172,18 @@ __select category from the dropdown menu to contact us__`
     - **points**: 1042
     - **correct**: 5
     - **best**: 1042
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
+    - **games**: 1
+    - **wins**: 0
+    - **points**: 491
+    - **correct**: 3
+    - **best**: 491
+  - **1418875905085935637** → 🜲 SeNvaTor 'メD | 神 (senvator.):
+    - **games**: 1
+    - **wins**: 1
+    - **points**: 959
+    - **correct**: 6
+    - **best**: 959
 - **guessemoji**:
   - **channel**: `1575970446325846046` → #🎄︲guessemojie⌝
 - **guessemoji_stats**:
@@ -2208,7 +2213,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 8
     - **scissors**: 14
-  - **1154489620499800127** → Dark Ojas (darkojas):
+  - **1154489620499800127** → lzyooo:
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2285,7 +2290,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
+  - **1262248731353546763** → Kαli Liηυx (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2450,25 +2455,6 @@ __select category from the dropdown menu to contact us__`
   - **counter**: 22
   - **blacklist**: *(empty)*
   - **tickets**:
-    - **1573971039388434442** → #ticket-nontastic_player:
-      - **num**: 5
-      - **channel**: `1573971039388434442` → #ticket-nontastic_player
-      - **name**: ticket-nontastic_player
-      - **category**: df8fd6b2
-      - **category_name**: Currency Loan
-      - **question**: Kindly mention the amount
-      - **opener**: `1028298097664733215` → Nope {>.<} (nontastic_player)
-      - **created**: 1795334339 (2026-11-22 07:58 UTC)
-      - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
-      - **claimed_at**: 1795334345 (2026-11-22 07:59 UTC)
-      - **first_reply_by**: `650534818517483526` → Lazy (whysolayz)
-      - **first_reply_at**: 1795334344 (2026-11-22 07:59 UTC)
-      - **answer**: Jitna bhi mil jaye
-      - **log**:
-        - `1570531039187566715` → #︲🛠・opened」
-        - `1573971041728991373`
-      - **closing**: no
-      - **welcome_msg**: `1573971040185356310`
     - **1573974490554044548** → #ticket-luffy_07_09:
       - **num**: 6
       - **channel**: `1573974490554044548` → #ticket-luffy_07_09
@@ -2519,7 +2505,7 @@ __select category from the dropdown menu to contact us__`
       - **created**: 1796123579 (2026-12-01 11:12 UTC)
       - **claimed_by**: *none*
       - **claimed_at**: *none*
-      - **first_reply_by**: `1547837265961685072` → MOD | Lynx (lynx._.96)
+      - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
       - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
       - **answer**: .
       - **log**:
@@ -2529,7 +2515,7 @@ __select category from the dropdown menu to contact us__`
       - **welcome_msg**: `1577281342977212585`
   - **stats**:
     - **opened**: 22
-    - **closed**: 18
+    - **closed**: 19
 - **tictactoe**:
   - **channel**: `1572117193712209960` → #🎄︲tic_tac_toe⌝
 - **timetap**:
@@ -2608,4 +2594,4 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 186 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)
+- 188 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)

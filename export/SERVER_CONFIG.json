@@ -74,13 +74,203 @@
       },
       "players_in_database": 0
     },
+    "333949691962195969": {
+      "server": {
+        "id": 333949691962195969,
+        "name": null,
+        "bot_is_in_server": false,
+        "owner_id": null,
+        "members": null
+      },
+      "custom_vc": {
+        "join_to_create_channel": 1578190796304162917,
+        "interface_channel": null,
+        "interface_message_id": null,
+        "saved_setup (last known, survives channel deletion)": {
+          "join_to_create": {
+            "id": 1578190796304162917,
+            "name": "➕ Join to Create",
+            "type": "voice",
+            "category_id": 1574712717401661461,
+            "category": "Extra Channels",
+            "position": 7,
+            "bitrate": 64000,
+            "user_limit": 0,
+            "currently_set": true,
+            "exists_now": false
+          },
+          "interface": null,
+          "panel_message_id": null
+        },
+        "other_keys": {},
+        "active_custom_vcs": {}
+      },
+      "self_roles": null,
+      "points_settings": null,
+      "shop": {
+        "settings": null,
+        "items": []
+      },
+      "no_prefix": null,
+      "aliases": null,
+      "role_commands": null,
+      "autoreact": null,
+      "aura": null,
+      "custom_vc_rules": null,
+      "tictactoe": null,
+      "game_channels": {
+        "tictactoe": null,
+        "blacktea": null,
+        "timetap": null,
+        "handfight": null,
+        "guessanime": null,
+        "guessemoji": null,
+        "simonsays": null
+      },
+      "game_stats": {
+        "timetap": null,
+        "handfight": null,
+        "guessanime": null,
+        "guessemoji": null,
+        "simonsays": null
+      },
+      "saved_images ($tolink names -> links)": null,
+      "command_disable ($disablecommand)": null,
+      "extra_owners": [],
+      "afk": {
+        "tag_enabled": true,
+        "users": {}
+      },
+      "tickets (panels, categories, open tickets)": {
+        "panels": {
+          "main": {
+            "name": "Main panel",
+            "panel_channel": 1438564331464818860,
+            "panel_message": 1578189468811399393,
+            "panel": {
+              "title": "Support Center",
+              "color": 16758834,
+              "placeholder": "Choose a category...",
+              "banner": null,
+              "description": "Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.\n\n• One ticket per problem - keep it clear and add screenshots if they help\n• Be patient, staff replies as soon as they can\n• Tickets opened for fun get you blacklisted",
+              "_url": null
+            },
+            "welcome": {
+              "title": "Welcome to your ticket",
+              "description": "Hey {user}, thanks for reaching out about **{category}**!\nTell us what is going on in as much detail as you can - a staff member will be with you shortly."
+            },
+            "support_roles": [],
+            "admin_roles": [],
+            "open_category": null,
+            "logs": {
+              "opened": null,
+              "closed": null,
+              "transcript": null
+            },
+            "categories": [
+              {
+                "id": "47248bff",
+                "name": "Support",
+                "emoji": null,
+                "description": null,
+                "question": null,
+                "parent": 1574712717401661461,
+                "ping_roles": []
+              },
+              {
+                "id": "cb51fc50",
+                "name": "Bugs",
+                "emoji": null,
+                "description": null,
+                "question": null,
+                "parent": 1574712717401661461,
+                "ping_roles": []
+              }
+            ],
+            "max_open": 1,
+            "name_format": "ticket-{user}",
+            "opener_can_close": true
+          }
+        },
+        "counter": 1,
+        "blacklist": [],
+        "tickets": {},
+        "stats": {
+          "opened": 1,
+          "closed": 1
+        }
+      },
+      "giveaways (templates, running, ended)": null,
+      "all_settings_raw": {
+        "tickets": {
+          "panels": {
+            "main": {
+              "name": "Main panel",
+              "panel_channel": 1438564331464818860,
+              "panel_message": 1578189468811399393,
+              "panel": {
+                "title": "Support Center",
+                "color": 16758834,
+                "placeholder": "Choose a category...",
+                "banner": null,
+                "description": "Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.\n\n• One ticket per problem - keep it clear and add screenshots if they help\n• Be patient, staff replies as soon as they can\n• Tickets opened for fun get you blacklisted",
+                "_url": null
+              },
+              "welcome": {
+                "title": "Welcome to your ticket",
+                "description": "Hey {user}, thanks for reaching out about **{category}**!\nTell us what is going on in as much detail as you can - a staff member will be with you shortly."
+              },
+              "support_roles": [],
+              "admin_roles": [],
+              "open_category": null,
+              "logs": {
+                "opened": null,
+                "closed": null,
+                "transcript": null
+              },
+              "categories": [
+                {
+                  "id": "47248bff",
+                  "name": "Support",
+                  "emoji": null,
+                  "description": null,
+                  "question": null,
+                  "parent": 1574712717401661461,
+                  "ping_roles": []
+                },
+                {
+                  "id": "cb51fc50",
+                  "name": "Bugs",
+                  "emoji": null,
+                  "description": null,
+                  "question": null,
+                  "parent": 1574712717401661461,
+                  "ping_roles": []
+                }
+              ],
+              "max_open": 1,
+              "name_format": "ticket-{user}",
+              "opener_can_close": true
+            }
+          },
+          "counter": 1,
+          "blacklist": [],
+          "tickets": {},
+          "stats": {
+            "opened": 1,
+            "closed": 1
+          }
+        }
+      },
+      "players_in_database": 0
+    },
     "1154838258027606117": {
       "server": {
         "id": 1154838258027606117,
         "name": "Lazy",
         "bot_is_in_server": true,
         "owner_id": 650534818517483526,
-        "members": 7
+        "members": 8
       },
       "custom_vc": {
         "join_to_create_channel": 1575604636428140661,
@@ -929,7 +1119,7 @@
           ]
         }
       },
-      "players_in_database": 2
+      "players_in_database": 3
     },
     "1469352773509189699": {
       "server": {
@@ -998,7 +1188,7 @@
         "name": "Dark ︲ Spider's Web",
         "bot_is_in_server": true,
         "owner_id": 1400039022855852113,
-        "members": 231
+        "members": 233
       },
       "custom_vc": {
         "join_to_create_channel": 1488691385266864208,
@@ -1092,11 +1282,11 @@
           }
         },
         "active_custom_vcs": {
-          "1577632897534263378": {
-            "owner": 1262248731353546763,
+          "1578722299870187605": {
+            "owner": 1418875905085935637,
             "banned": [],
             "block_drags": false,
-            "created": 1796207398.2996962
+            "created": 1796467133.7587094
           }
         }
       },
@@ -1540,6 +1730,20 @@
             "points": 1042,
             "correct": 5,
             "best": 1042
+          },
+          "1409148182944022699": {
+            "games": 1,
+            "wins": 0,
+            "points": 491,
+            "correct": 3,
+            "best": 491
+          },
+          "1418875905085935637": {
+            "games": 1,
+            "wins": 1,
+            "points": 959,
+            "correct": 6,
+            "best": 959
           }
         },
         "guessemoji": {
@@ -1601,12 +1805,12 @@
       "extra_owners": [
         {
           "id": 1262248731353546763,
-          "name": "Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)",
+          "name": "Kαli Liηυx (anshumanfr_)",
           "found": true
         },
         {
           "id": 1154489620499800127,
-          "name": "Dark Ojas (darkojas)",
+          "name": "lzyooo",
           "found": true
         }
       ],
@@ -1724,27 +1928,6 @@
         "counter": 22,
         "blacklist": [],
         "tickets": {
-          "1573971039388434442": {
-            "num": 5,
-            "channel": 1573971039388434442,
-            "name": "ticket-nontastic_player",
-            "category": "df8fd6b2",
-            "category_name": "Currency Loan",
-            "question": "Kindly mention the amount",
-            "opener": 1028298097664733215,
-            "created": 1795334338.8660107,
-            "claimed_by": 650534818517483526,
-            "claimed_at": 1795334344.579034,
-            "first_reply_by": 650534818517483526,
-            "first_reply_at": 1795334343.942,
-            "answer": "Jitna bhi mil jaye",
-            "log": [
-              1570531039187566715,
-              1573971041728991373
-            ],
-            "closing": false,
-            "welcome_msg": 1573971040185356310
-          },
           "1573974490554044548": {
             "num": 6,
             "channel": 1573974490554044548,
@@ -1812,7 +1995,7 @@
         },
         "stats": {
           "opened": 22,
-          "closed": 18
+          "closed": 19
         }
       },
       "giveaways (templates, running, ended)": {
@@ -3548,6 +3731,20 @@
             "points": 1042,
             "correct": 5,
             "best": 1042
+          },
+          "1409148182944022699": {
+            "games": 1,
+            "wins": 0,
+            "points": 491,
+            "correct": 3,
+            "best": 491
+          },
+          "1418875905085935637": {
+            "games": 1,
+            "wins": 1,
+            "points": 959,
+            "correct": 6,
+            "best": 959
           }
         },
         "guessemoji": {
@@ -3843,27 +4040,6 @@
           "counter": 22,
           "blacklist": [],
           "tickets": {
-            "1573971039388434442": {
-              "num": 5,
-              "channel": 1573971039388434442,
-              "name": "ticket-nontastic_player",
-              "category": "df8fd6b2",
-              "category_name": "Currency Loan",
-              "question": "Kindly mention the amount",
-              "opener": 1028298097664733215,
-              "created": 1795334338.8660107,
-              "claimed_by": 650534818517483526,
-              "claimed_at": 1795334344.579034,
-              "first_reply_by": 650534818517483526,
-              "first_reply_at": 1795334343.942,
-              "answer": "Jitna bhi mil jaye",
-              "log": [
-                1570531039187566715,
-                1573971041728991373
-              ],
-              "closing": false,
-              "welcome_msg": 1573971040185356310
-            },
             "1573974490554044548": {
               "num": 6,
               "channel": 1573974490554044548,
@@ -3931,7 +4107,7 @@
           },
           "stats": {
             "opened": 22,
-            "closed": 18
+            "closed": 19
           }
         },
         "tictactoe": {
@@ -4019,7 +4195,7 @@
           }
         }
       },
-      "players_in_database": 186
+      "players_in_database": 188
     },
     "1506692944604823696": {
       "server": {
@@ -4203,14 +4379,7 @@
       "extra_owners": [],
       "afk": {
         "tag_enabled": true,
-        "users": {
-          "1262248731353546763": {
-            "reason": "AFK",
-            "since": 1796141672.4387584,
-            "old_nick": null,
-            "mentions_waiting": 1
-          }
-        }
+        "users": {}
       },
       "tickets (panels, categories, open tickets)": null,
       "giveaways (templates, running, ended)": null,
@@ -4223,7 +4392,7 @@
           ]
         }
       },
-      "players_in_database": 47
+      "players_in_database": 49
     },
     "1528097634273984807": {
       "server": {
@@ -4231,7 +4400,7 @@
         "name": "𖹭.ִ𓂃 NorthHaven™ | Chill • Gaming • Events • Giveaways",
         "bot_is_in_server": true,
         "owner_id": 1502683350316351549,
-        "members": 58
+        "members": 59
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -4284,7 +4453,7 @@
       "tickets (panels, categories, open tickets)": null,
       "giveaways (templates, running, ended)": null,
       "all_settings_raw": {},
-      "players_in_database": 10
+      "players_in_database": 12
     },
     "1539934209530134618": {
       "server": {
@@ -4292,7 +4461,7 @@
         "name": "Blox District | DAILY INVITE REWARDS!",
         "bot_is_in_server": true,
         "owner_id": 1556600326617042959,
-        "members": 1711
+        "members": 1699
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -4367,7 +4536,7 @@
           }
         }
       },
-      "players_in_database": 69
+      "players_in_database": 105
     },
     "1543872217920573493": {
       "server": {
@@ -4450,7 +4619,7 @@
         "name": "The Blaze Nebula | Drag GW",
         "bot_is_in_server": true,
         "owner_id": 1519731963244580987,
-        "members": 1047
+        "members": 1057
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -4599,7 +4768,7 @@
       "extra_owners": [
         {
           "id": 1554945105981603880,
-          "name": "Mexzon | Blaze (mexzon_0205)",
+          "name": "Hmm? (mexzon_0205)",
           "found": true
         }
       ],
@@ -4813,14 +4982,14 @@
           }
         }
       },
-      "players_in_database": 514
+      "players_in_database": 530
     },
     "1553315223732232192": {
       "server": {
         "id": 1553315223732232192,
         "name": "Amoxy's Nation",
         "bot_is_in_server": true,
-        "owner_id": 1418933578007580683,
+        "owner_id": 676593273506103300,
         "members": 99
       },
       "custom_vc": {
@@ -4894,8 +5063,7 @@
       "no_prefix": {
         "role": null,
         "users": [
-          1536636111722643457,
-          1517493672931758162
+          1536636111722643457
         ]
       },
       "aliases": null,
@@ -4953,8 +5121,7 @@
         "noprefix": {
           "role": null,
           "users": [
-            1536636111722643457,
-            1517493672931758162
+            1536636111722643457
           ]
         },
         "rolecmds": {
@@ -4964,7 +5131,7 @@
           }
         }
       },
-      "players_in_database": 33
+      "players_in_database": 40
     },
     "1556044009661530124": {
       "server": {
@@ -4972,7 +5139,7 @@
         "name": "Brainrot Hub",
         "bot_is_in_server": true,
         "owner_id": 1577302237091209247,
-        "members": 362
+        "members": 351
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5037,15 +5204,15 @@
           ]
         }
       },
-      "players_in_database": 82
+      "players_in_database": 88
     },
     "1559521164194353232": {
       "server": {
         "id": 1559521164194353232,
-        "name": "BladeCloud",
+        "name": "Diamond GiveWay",
         "bot_is_in_server": true,
         "owner_id": 883620221112434718,
-        "members": 125
+        "members": 120
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5098,7 +5265,7 @@
       "tickets (panels, categories, open tickets)": null,
       "giveaways (templates, running, ended)": null,
       "all_settings_raw": {},
-      "players_in_database": 5
+      "players_in_database": 16
     },
     "1561595482604703805": {
       "server": {
@@ -5106,7 +5273,7 @@
         "name": "Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ",
         "bot_is_in_server": true,
         "owner_id": 1418933578007580683,
-        "members": 67
+        "members": 65
       },
       "custom_vc": {
         "join_to_create_channel": 1571375173926654022,
@@ -5208,7 +5375,7 @@
           ]
         }
       },
-      "players_in_database": 7
+      "players_in_database": 11
     },
     "1562735431051903090": {
       "server": {
@@ -5216,7 +5383,7 @@
         "name": "Dr4k3n Hangout",
         "bot_is_in_server": true,
         "owner_id": 1556600326617042959,
-        "members": 173
+        "members": 170
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5432,7 +5599,7 @@
         "name": "KorbloxFund studio",
         "bot_is_in_server": true,
         "owner_id": 1556662987862052956,
-        "members": 62
+        "members": 60
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5634,10 +5801,10 @@
     "1570937514917630063": {
       "server": {
         "id": 1570937514917630063,
-        "name": "Testing",
+        "name": "Kizo",
         "bot_is_in_server": true,
         "owner_id": 1205259055635898431,
-        "members": 9
+        "members": 10
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5690,7 +5857,7 @@
       "tickets (panels, categories, open tickets)": null,
       "giveaways (templates, running, ended)": null,
       "all_settings_raw": {},
-      "players_in_database": 3
+      "players_in_database": 6
     },
     "1573601753965011035": {
       "server": {
@@ -5759,7 +5926,7 @@
         "name": "Blaze Paradox",
         "bot_is_in_server": true,
         "owner_id": 1354322876962177045,
-        "members": 335
+        "members": 462
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5826,7 +5993,7 @@
           ]
         }
       },
-      "players_in_database": 114
+      "players_in_database": 160
     },
     "1576383968163536979": {
       "server": {

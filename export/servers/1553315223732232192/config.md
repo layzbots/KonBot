@@ -79,7 +79,6 @@
 - **role**: *none*
 - **users**:
   - `1536636111722643457` → Phantom (ng_phantom)
-  - `1517493672931758162` → Bokura (b9kura)
 
 ### Aliases
 
@@ -160,7 +159,6 @@
   - **role**: *none*
   - **users**:
     - `1536636111722643457` → Phantom (ng_phantom)
-    - `1517493672931758162` → Bokura (b9kura)
 - **rolecmds**:
   - **chat**:
     - **role**: `1555184281465262111` → @︲Chat Department 」
@@ -168,4 +166,4 @@
 
 ### Players
 
-- 33 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)
+- 40 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)

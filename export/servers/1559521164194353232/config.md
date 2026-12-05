@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## BladeCloud  (`1559521164194353232`)
+## Diamond GiveWay  (`1559521164194353232`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -104,4 +104,4 @@
 
 ### Players
 
-- 5 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
+- 16 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)

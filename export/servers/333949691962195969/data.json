@@ -1,0 +1,24 @@
+{
+  "server_id": 333949691962195969,
+  "vc_data.guilds": {
+    "create": 1578190796304162917
+  },
+  "vc_data.selfroles": {},
+  "vc_data.vcs": {},
+  "vc_data.mutes": {},
+  "vc_data.guild_owners": [],
+  "vc_data.vc_setup": {
+    "create": {
+      "id": 1578190796304162917,
+      "name": "➕ Join to Create",
+      "type": "voice",
+      "category_id": 1574712717401661461,
+      "category": "Extra Channels",
+      "position": 7,
+      "bitrate": 64000,
+      "user_limit": 0
+    }
+  },
+  "afk_data.afk": {},
+  "afk_data.tag": true
+}

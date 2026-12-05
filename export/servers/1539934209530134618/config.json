@@ -4,7 +4,7 @@
     "name": "Blox District | DAILY INVITE REWARDS!",
     "bot_is_in_server": true,
     "owner_id": 1556600326617042959,
-    "members": 1711
+    "members": 1699
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -79,5 +79,5 @@
       }
     }
   },
-  "players_in_database": 69
+  "players_in_database": 105
 }

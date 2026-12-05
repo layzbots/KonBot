@@ -1,10 +1,10 @@
 {
   "server": {
     "id": 1559521164194353232,
-    "name": "BladeCloud",
+    "name": "Diamond GiveWay",
     "bot_is_in_server": true,
     "owner_id": 883620221112434718,
-    "members": 125
+    "members": 120
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -57,5 +57,5 @@
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
   "all_settings_raw": {},
-  "players_in_database": 5
+  "players_in_database": 16
 }

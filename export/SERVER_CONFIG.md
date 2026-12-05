@@ -118,6 +118,227 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
 
 - 0 players stored in `data/kon.db` (full list: `export/players_0.csv`)
 
+## (server 333949691962195969 - bot not in it)  (`333949691962195969`)
+
+### Custom VC (join-to-create + control panel + live VCs)
+
+- **join_to_create_channel**: `1578190796304162917` → *not found (deleted / bot not in server)*
+- **interface_channel**: *none*
+- **interface_message_id**: *none*
+- **saved_setup (last known, survives channel deletion)**:
+  - **join_to_create**:
+    - **id**: `1578190796304162917`
+    - **name**: ➕ Join to Create
+    - **type**: voice
+    - **category_id**: `1574712717401661461`
+    - **category**: Extra Channels
+    - **position**: 7
+    - **bitrate**: 64000
+    - **user_limit**: 0
+    - **currently_set**: yes
+    - **exists_now**: no
+  - **interface**: *none*
+  - **panel_message_id**: *none*
+- **other_keys**: *(empty)*
+- **active_custom_vcs**: *(empty)*
+
+### Custom VC protection ($customvc config)
+
+- *not configured*
+
+### Self roles ($setsr / $editsr)
+
+- *not configured*
+
+### Souls ($souls config)
+
+- *not configured*
+
+### Soul shop
+
+- **settings**: *none*
+- **items**: *(empty)*
+
+### No-prefix
+
+- *not configured*
+
+### Aliases
+
+- *not configured*
+
+### Role commands ($setrole)
+
+- *not configured*
+
+### Tickets ($ticket)
+
+- **panels**:
+  - **main**:
+    - **name**: Main panel
+    - **panel_channel**: `1438564331464818860` → *not found (deleted / bot not in server)*
+    - **panel_message**: `1578189468811399393`
+    - **panel**:
+      - **title**: Support Center
+      - **color**: 16758834
+      - **placeholder**: Choose a category...
+      - **banner**: *none*
+      - **description**: Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.
+
+• One ticket per problem - keep it clear and add screenshots if they help
+• Be patient, staff replies as soon as they can
+• Tickets opened for fun get you blacklisted
+      - **_url**: *none*
+    - **welcome**:
+      - **title**: Welcome to your ticket
+      - **description**: Hey {user}, thanks for reaching out about **{category}**!
+Tell us what is going on in as much detail as you can - a staff member will be with you shortly.
+    - **support_roles**: *(empty)*
+    - **admin_roles**: *(empty)*
+    - **open_category**: *none*
+    - **logs**:
+      - **opened**: *none*
+      - **closed**: *none*
+      - **transcript**: *none*
+    - **categories**:
+      - #1
+        - **id**: 47248bff
+        - **name**: Support
+        - **emoji**: *none*
+        - **description**: *none*
+        - **question**: *none*
+        - **parent**: `1574712717401661461`
+        - **ping_roles**: *(empty)*
+      - #2
+        - **id**: cb51fc50
+        - **name**: Bugs
+        - **emoji**: *none*
+        - **description**: *none*
+        - **question**: *none*
+        - **parent**: `1574712717401661461`
+        - **ping_roles**: *(empty)*
+    - **max_open**: 1
+    - **name_format**: ticket-{user}
+    - **opener_can_close**: yes
+- **counter**: 1
+- **blacklist**: *(empty)*
+- **tickets**: *(empty)*
+- **stats**:
+  - **opened**: 1
+  - **closed**: 1
+
+### Giveaways ($giveaway)
+
+- *not configured*
+
+### Autoreact
+
+- *not configured*
+
+### Aura ($aura config)
+
+- *not configured*
+
+### Tic Tac Toe channel
+
+- *not configured*
+
+### Game channels
+
+- **tictactoe**: *none*
+- **blacktea**: *none*
+- **timetap**: *none*
+- **handfight**: *none*
+- **guessanime**: *none*
+- **guessemoji**: *none*
+- **simonsays**: *none*
+
+### Game stats
+
+- **timetap**: *none*
+- **handfight**: *none*
+- **guessanime**: *none*
+- **guessemoji**: *none*
+- **simonsays**: *none*
+
+### Saved images ($tolink)
+
+- *not configured*
+
+### Disabled commands
+
+- *not configured*
+
+### Extra owners ($konextra - this server only)
+
+- *(empty)*
+
+### AFK
+
+- **tag_enabled**: yes
+- **users**: *(empty)*
+
+### EVERYTHING saved for this server (raw settings, nothing left out)
+
+- **tickets**:
+  - **panels**:
+    - **main**:
+      - **name**: Main panel
+      - **panel_channel**: `1438564331464818860` → *not found (deleted / bot not in server)*
+      - **panel_message**: `1578189468811399393`
+      - **panel**:
+        - **title**: Support Center
+        - **color**: 16758834
+        - **placeholder**: Choose a category...
+        - **banner**: *none*
+        - **description**: Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.
+
+• One ticket per problem - keep it clear and add screenshots if they help
+• Be patient, staff replies as soon as they can
+• Tickets opened for fun get you blacklisted
+        - **_url**: *none*
+      - **welcome**:
+        - **title**: Welcome to your ticket
+        - **description**: Hey {user}, thanks for reaching out about **{category}**!
+Tell us what is going on in as much detail as you can - a staff member will be with you shortly.
+      - **support_roles**: *(empty)*
+      - **admin_roles**: *(empty)*
+      - **open_category**: *none*
+      - **logs**:
+        - **opened**: *none*
+        - **closed**: *none*
+        - **transcript**: *none*
+      - **categories**:
+        - #1
+          - **id**: 47248bff
+          - **name**: Support
+          - **emoji**: *none*
+          - **description**: *none*
+          - **question**: *none*
+          - **parent**: `1574712717401661461`
+          - **ping_roles**: *(empty)*
+        - #2
+          - **id**: cb51fc50
+          - **name**: Bugs
+          - **emoji**: *none*
+          - **description**: *none*
+          - **question**: *none*
+          - **parent**: `1574712717401661461`
+          - **ping_roles**: *(empty)*
+      - **max_open**: 1
+      - **name_format**: ticket-{user}
+      - **opener_can_close**: yes
+  - **counter**: 1
+  - **blacklist**: *(empty)*
+  - **tickets**: *(empty)*
+  - **stats**:
+    - **opened**: 1
+    - **closed**: 1
+
+### Players
+
+- 0 players stored in `data/kon.db` (full list: `export/players_333949691962195969.csv`)
+
 ## Lazy  (`1154838258027606117`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
@@ -866,7 +1087,7 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
 
 ### Players
 
-- 2 players stored in `data/kon.db` (full list: `export/players_1154838258027606117.csv`)
+- 3 players stored in `data/kon.db` (full list: `export/players_1154838258027606117.csv`)
 
 ## SENVOTOR PLAYZ  (`1469352773509189699`)
 
@@ -1053,11 +1274,11 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
       - **vc_need_muted**: no
       - **vc_disabled_channels**: *(empty)*
 - **active_custom_vcs**:
-  - **1577632897534263378** → #anshumanfr_:
-    - **owner**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+  - **1578722299870187605** → #Larki ki kaathi , kaathi par senvator:
+    - **owner**: `1418875905085935637` → 🜲 SeNvaTor 'メD | 神 (senvator.)
     - **banned**: *(empty)*
     - **block_drags**: no
-    - **created**: 1796207398 (2026-12-02 10:29 UTC)
+    - **created**: 1796467134 (2026-12-05 10:38 UTC)
 
 ### Custom VC protection ($customvc config)
 
@@ -1304,25 +1525,6 @@ __select category from the dropdown menu to contact us__`
 - **counter**: 22
 - **blacklist**: *(empty)*
 - **tickets**:
-  - **1573971039388434442** → #ticket-nontastic_player:
-    - **num**: 5
-    - **channel**: `1573971039388434442` → #ticket-nontastic_player
-    - **name**: ticket-nontastic_player
-    - **category**: df8fd6b2
-    - **category_name**: Currency Loan
-    - **question**: Kindly mention the amount
-    - **opener**: `1028298097664733215` → Nope {>.<} (nontastic_player)
-    - **created**: 1795334339 (2026-11-22 07:58 UTC)
-    - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
-    - **claimed_at**: 1795334345 (2026-11-22 07:59 UTC)
-    - **first_reply_by**: `650534818517483526` → Lazy (whysolayz)
-    - **first_reply_at**: 1795334344 (2026-11-22 07:59 UTC)
-    - **answer**: Jitna bhi mil jaye
-    - **log**:
-      - `1570531039187566715` → #︲🛠・opened」
-      - `1573971041728991373`
-    - **closing**: no
-    - **welcome_msg**: `1573971040185356310`
   - **1573974490554044548** → #ticket-luffy_07_09:
     - **num**: 6
     - **channel**: `1573974490554044548` → #ticket-luffy_07_09
@@ -1373,7 +1575,7 @@ __select category from the dropdown menu to contact us__`
     - **created**: 1796123579 (2026-12-01 11:12 UTC)
     - **claimed_by**: *none*
     - **claimed_at**: *none*
-    - **first_reply_by**: `1547837265961685072` → MOD | Lynx (lynx._.96)
+    - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
     - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
     - **answer**: .
     - **log**:
@@ -1383,7 +1585,7 @@ __select category from the dropdown menu to contact us__`
     - **welcome_msg**: `1577281342977212585`
 - **stats**:
   - **opened**: 22
-  - **closed**: 18
+  - **closed**: 19
 
 ### Giveaways ($giveaway)
 
@@ -1597,7 +1799,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+      - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -1672,7 +1874,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -1750,7 +1952,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -1829,7 +2031,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
@@ -1909,7 +2111,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -1987,7 +2189,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+          - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -2059,7 +2261,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+      - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
       - **channel**: *none*
 - **deleted**: *(empty)*
 
@@ -2194,7 +2396,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 8
     - **scissors**: 14
-  - **1154489620499800127** → Dark Ojas (darkojas):
+  - **1154489620499800127** → lzyooo:
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2271,7 +2473,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
+  - **1262248731353546763** → Kαli Liηυx (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2312,6 +2514,18 @@ __select category from the dropdown menu to contact us__`
     - **points**: 1042
     - **correct**: 5
     - **best**: 1042
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
+    - **games**: 1
+    - **wins**: 0
+    - **points**: 491
+    - **correct**: 3
+    - **best**: 491
+  - **1418875905085935637** → 🜲 SeNvaTor 'メD | 神 (senvator.):
+    - **games**: 1
+    - **wins**: 1
+    - **points**: 959
+    - **correct**: 6
+    - **best**: 959
 - **guessemoji**:
   - **650534818517483526** → Lazy (whysolayz):
     - **games**: 1
@@ -2366,12 +2580,12 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
-  - **name**: Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+  - **id**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
+  - **name**: Kαli Liηυx (anshumanfr_)
   - **found**: yes
 - #2
-  - **id**: `1154489620499800127` → Dark Ojas (darkojas)
-  - **name**: Dark Ojas (darkojas)
+  - **id**: `1154489620499800127` → lzyooo
+  - **name**: lzyooo
   - **found**: yes
 
 ### AFK
@@ -2667,7 +2881,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+        - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -2742,7 +2956,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -2820,7 +3034,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -2899,7 +3113,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
@@ -2979,7 +3193,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -3057,7 +3271,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+            - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -3129,7 +3343,7 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+        - **target**: `1262248731353546763` → Kαli Liηυx (anshumanfr_)
         - **channel**: *none*
   - **deleted**: *(empty)*
 - **guessanime**:
@@ -3153,6 +3367,18 @@ __select category from the dropdown menu to contact us__`
     - **points**: 1042
     - **correct**: 5
     - **best**: 1042
+  - **1409148182944022699** → [T MOD] BRAVY (bravyrz):
+    - **games**: 1
+    - **wins**: 0
+    - **points**: 491
+    - **correct**: 3
+    - **best**: 491
+  - **1418875905085935637** → 🜲 SeNvaTor 'メD | 神 (senvator.):
+    - **games**: 1
+    - **wins**: 1
+    - **points**: 959
+    - **correct**: 6
+    - **best**: 959
 - **guessemoji**:
   - **channel**: `1575970446325846046` → #🎄︲guessemojie⌝
 - **guessemoji_stats**:
@@ -3182,7 +3408,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 8
     - **scissors**: 14
-  - **1154489620499800127** → Dark Ojas (darkojas):
+  - **1154489620499800127** → lzyooo:
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -3259,7 +3485,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
+  - **1262248731353546763** → Kαli Liηυx (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -3424,25 +3650,6 @@ __select category from the dropdown menu to contact us__`
   - **counter**: 22
   - **blacklist**: *(empty)*
   - **tickets**:
-    - **1573971039388434442** → #ticket-nontastic_player:
-      - **num**: 5
-      - **channel**: `1573971039388434442` → #ticket-nontastic_player
-      - **name**: ticket-nontastic_player
-      - **category**: df8fd6b2
-      - **category_name**: Currency Loan
-      - **question**: Kindly mention the amount
-      - **opener**: `1028298097664733215` → Nope {>.<} (nontastic_player)
-      - **created**: 1795334339 (2026-11-22 07:58 UTC)
-      - **claimed_by**: `650534818517483526` → Lazy (whysolayz)
-      - **claimed_at**: 1795334345 (2026-11-22 07:59 UTC)
-      - **first_reply_by**: `650534818517483526` → Lazy (whysolayz)
-      - **first_reply_at**: 1795334344 (2026-11-22 07:59 UTC)
-      - **answer**: Jitna bhi mil jaye
-      - **log**:
-        - `1570531039187566715` → #︲🛠・opened」
-        - `1573971041728991373`
-      - **closing**: no
-      - **welcome_msg**: `1573971040185356310`
     - **1573974490554044548** → #ticket-luffy_07_09:
       - **num**: 6
       - **channel**: `1573974490554044548` → #ticket-luffy_07_09
@@ -3493,7 +3700,7 @@ __select category from the dropdown menu to contact us__`
       - **created**: 1796123579 (2026-12-01 11:12 UTC)
       - **claimed_by**: *none*
       - **claimed_at**: *none*
-      - **first_reply_by**: `1547837265961685072` → MOD | Lynx (lynx._.96)
+      - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
       - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
       - **answer**: .
       - **log**:
@@ -3503,7 +3710,7 @@ __select category from the dropdown menu to contact us__`
       - **welcome_msg**: `1577281342977212585`
   - **stats**:
     - **opened**: 22
-    - **closed**: 18
+    - **closed**: 19
 - **tictactoe**:
   - **channel**: `1572117193712209960` → #🎄︲tic_tac_toe⌝
 - **timetap**:
@@ -3582,7 +3789,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 186 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)
+- 188 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)
 
 ## OG-Bunny  (testing server)  (`1506692944604823696`)
 
@@ -3831,7 +4038,7 @@ __select category from the dropdown menu to contact us__`
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+  - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -3895,24 +4102,19 @@ __select category from the dropdown menu to contact us__`
 ### AFK
 
 - **tag_enabled**: yes
-- **users**:
-  - **1262248731353546763** → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_):
-    - **reason**: AFK
-    - **since**: 1796141672 (2026-12-01 16:14 UTC)
-    - **old_nick**: *none*
-    - **mentions_waiting**: 1
+- **users**: *(empty)*
 
 ### EVERYTHING saved for this server (raw settings, nothing left out)
 
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → Kαli Liηυx ⏱ | Left Until Boards (anshumanfr_)
+    - `1262248731353546763` → Kαli Liηυx (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players
 
-- 47 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)
+- 49 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)
 
 ## 𖹭.ִ𓂃 NorthHaven™ | Chill • Gaming • Events • Giveaways  (`1528097634273984807`)
 
@@ -4018,7 +4220,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 10 players stored in `data/kon.db` (full list: `export/players_1528097634273984807.csv`)
+- 12 players stored in `data/kon.db` (full list: `export/players_1528097634273984807.csv`)
 
 ## Blox District | DAILY INVITE REWARDS!  (`1539934209530134618`)
 
@@ -4135,7 +4337,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 69 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
+- 105 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
 
 ## Vortex's Empire | FREE REWARDS  (`1543872217920573493`)
 
@@ -4172,7 +4374,7 @@ __select category from the dropdown menu to contact us__`
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Kartik (mexzon_0205)
+  - `1554945105981603880` → ;-; (mexzon_0205)
   - `829689719633215498` → !Lol Vortex (_vortextheog)
 
 ### Aliases
@@ -4243,7 +4445,7 @@ __select category from the dropdown menu to contact us__`
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Kartik (mexzon_0205)
+    - `1554945105981603880` → ;-; (mexzon_0205)
     - `829689719633215498` → !Lol Vortex (_vortextheog)
 
 ### Players
@@ -4310,7 +4512,7 @@ __select category from the dropdown menu to contact us__`
 
 - **role**: *none*
 - **users**:
-  - `1385099857781329961` → Alonefox (d3adb9y1113)
+  - `1385099857781329961` → MutedCry (d3adb9y1113)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
   - `1504536783898021908` → T-Mod | om pandey (om61006)
   - `1562817118641062029` → growup.buddyy
@@ -4437,11 +4639,11 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `<:nebula_hawww:1563397980332105730>`
   - **560591477500018725** → !     Meow (meowtheog.):
     - `<a:disco:1572571259601031259>`
-  - **1554945105981603880** → Mexzon | Blaze (mexzon_0205):
+  - **1554945105981603880** → Hmm? (mexzon_0205):
     - `<:nebula_hawww:1563397980332105730>`
-  - **1385099857781329961** → Alonefox (d3adb9y1113):
+  - **1385099857781329961** → MutedCry (d3adb9y1113):
     - `<:Cute_Cry:1549341301282185329>`
-  - **1433650059043405959** → billu2368:
+  - **1433650059043405959** → rIZZLER (billu2368):
     - `<:Nebula_cutie:1563397790627795025>`
   - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
     - `<:nebula_sar_phodunga:1563397898589175878>`
@@ -4505,8 +4707,8 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1554945105981603880` → Mexzon | Blaze (mexzon_0205)
-  - **name**: Mexzon | Blaze (mexzon_0205)
+  - **id**: `1554945105981603880` → Hmm? (mexzon_0205)
+  - **name**: Hmm? (mexzon_0205)
   - **found**: yes
 
 ### AFK
@@ -4527,11 +4729,11 @@ Tell us what is going on in as much detail as you can - a staff member will be w
       - `<:nebula_hawww:1563397980332105730>`
     - **560591477500018725** → !     Meow (meowtheog.):
       - `<a:disco:1572571259601031259>`
-    - **1554945105981603880** → Mexzon | Blaze (mexzon_0205):
+    - **1554945105981603880** → Hmm? (mexzon_0205):
       - `<:nebula_hawww:1563397980332105730>`
-    - **1385099857781329961** → Alonefox (d3adb9y1113):
+    - **1385099857781329961** → MutedCry (d3adb9y1113):
       - `<:Cute_Cry:1549341301282185329>`
-    - **1433650059043405959** → billu2368:
+    - **1433650059043405959** → rIZZLER (billu2368):
       - `<:Nebula_cutie:1563397790627795025>`
     - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
       - `<:nebula_sar_phodunga:1563397898589175878>`
@@ -4563,7 +4765,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1385099857781329961` → Alonefox (d3adb9y1113)
+    - `1385099857781329961` → MutedCry (d3adb9y1113)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
     - `1504536783898021908` → T-Mod | om pandey (om61006)
     - `1562817118641062029` → growup.buddyy
@@ -4666,7 +4868,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 514 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 530 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
 
 ## Amoxy's Nation  (`1553315223732232192`)
 
@@ -4747,7 +4949,6 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **role**: *none*
 - **users**:
   - `1536636111722643457` → Phantom (ng_phantom)
-  - `1517493672931758162` → Bokura (b9kura)
 
 ### Aliases
 
@@ -4828,7 +5029,6 @@ Tell us what is going on in as much detail as you can - a staff member will be w
   - **role**: *none*
   - **users**:
     - `1536636111722643457` → Phantom (ng_phantom)
-    - `1517493672931758162` → Bokura (b9kura)
 - **rolecmds**:
   - **chat**:
     - **role**: `1555184281465262111` → @︲Chat Department 」
@@ -4836,7 +5036,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 33 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)
+- 40 players stored in `data/kon.db` (full list: `export/players_1553315223732232192.csv`)
 
 ## Brainrot Hub  (`1556044009661530124`)
 
@@ -4873,7 +5073,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → mexzon_0205
+  - `1554945105981603880` → ;-; (mexzon_0205)
 
 ### Aliases
 
@@ -4943,13 +5143,13 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → mexzon_0205
+    - `1554945105981603880` → ;-; (mexzon_0205)
 
 ### Players
 
-- 82 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)
+- 88 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)
 
-## BladeCloud  (`1559521164194353232`)
+## Diamond GiveWay  (`1559521164194353232`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -5053,7 +5253,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 5 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
+- 16 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
 
 ## Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ  (`1561595482604703805`)
 
@@ -5191,7 +5391,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 7 players stored in `data/kon.db` (full list: `export/players_1561595482604703805.csv`)
+- 11 players stored in `data/kon.db` (full list: `export/players_1561595482604703805.csv`)
 
 ## Dr4k3n Hangout  (`1562735431051903090`)
 
@@ -5338,7 +5538,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - **no_prefix**:
       - **role**: 
       - **users**:
-        - `1502683350316351549` → ♡˖✦ Night Berry ✦˖♡ (lovebird_1)
+        - `1502683350316351549` → ♡˖✦  Sweet !! ✦˖♡ (lovebird_1)
 - **active_custom_vcs**: *(empty)*
 
 ### Custom VC protection ($customvc config)
@@ -5384,7 +5584,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - **role**: *none*
 - **users**:
-  - `1502683350316351549` → ♡˖✦ Night Berry ✦˖♡ (lovebird_1)
+  - `1502683350316351549` → ♡˖✦  Sweet !! ✦˖♡ (lovebird_1)
 
 ### Aliases
 
@@ -5454,7 +5654,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1502683350316351549` → ♡˖✦ Night Berry ✦˖♡ (lovebird_1)
+    - `1502683350316351549` → ♡˖✦  Sweet !! ✦˖♡ (lovebird_1)
 - **points**:
   - **chat_enabled**: yes
   - **chat_msgs**: 1
@@ -5814,7 +6014,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - 3 players stored in `data/kon.db` (full list: `export/players_1569526897614786571.csv`)
 
-## Testing  (`1570937514917630063`)
+## Kizo  (`1570937514917630063`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -5918,7 +6118,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 3 players stored in `data/kon.db` (full list: `export/players_1570937514917630063.csv`)
+- 6 players stored in `data/kon.db` (full list: `export/players_1570937514917630063.csv`)
 
 ## duffer's server  (`1573601753965011035`)
 
@@ -6061,7 +6261,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Kartik (mexzon_0205)
+  - `1554945105981603880` → ;-; (mexzon_0205)
   - `1433650059043405959` → rIZZLER (billu2368)
 
 ### Aliases
@@ -6132,12 +6332,12 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Kartik (mexzon_0205)
+    - `1554945105981603880` → ;-; (mexzon_0205)
     - `1433650059043405959` → rIZZLER (billu2368)
 
 ### Players
 
-- 114 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
+- 160 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
 
 ## Lastrokuhira's  (`1576383968163536979`)
 

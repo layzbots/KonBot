@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## Testing  (`1570937514917630063`)
+## Kizo  (`1570937514917630063`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -104,4 +104,4 @@
 
 ### Players
 
-- 3 players stored in `data/kon.db` (full list: `export/players_1570937514917630063.csv`)
+- 6 players stored in `data/kon.db` (full list: `export/players_1570937514917630063.csv`)

@@ -60,7 +60,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1385099857781329961` → Alonefox (d3adb9y1113)
+  - `1385099857781329961` → MutedCry (d3adb9y1113)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
   - `1504536783898021908` → T-Mod | om pandey (om61006)
   - `1562817118641062029` → growup.buddyy
@@ -187,11 +187,11 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `<:nebula_hawww:1563397980332105730>`
   - **560591477500018725** → !     Meow (meowtheog.):
     - `<a:disco:1572571259601031259>`
-  - **1554945105981603880** → Mexzon | Blaze (mexzon_0205):
+  - **1554945105981603880** → Hmm? (mexzon_0205):
     - `<:nebula_hawww:1563397980332105730>`
-  - **1385099857781329961** → Alonefox (d3adb9y1113):
+  - **1385099857781329961** → MutedCry (d3adb9y1113):
     - `<:Cute_Cry:1549341301282185329>`
-  - **1433650059043405959** → billu2368:
+  - **1433650059043405959** → rIZZLER (billu2368):
     - `<:Nebula_cutie:1563397790627795025>`
   - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
     - `<:nebula_sar_phodunga:1563397898589175878>`
@@ -255,8 +255,8 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1554945105981603880` → Mexzon | Blaze (mexzon_0205)
-  - **name**: Mexzon | Blaze (mexzon_0205)
+  - **id**: `1554945105981603880` → Hmm? (mexzon_0205)
+  - **name**: Hmm? (mexzon_0205)
   - **found**: yes
 
 ### AFK
@@ -277,11 +277,11 @@ Tell us what is going on in as much detail as you can - a staff member will be w
       - `<:nebula_hawww:1563397980332105730>`
     - **560591477500018725** → !     Meow (meowtheog.):
       - `<a:disco:1572571259601031259>`
-    - **1554945105981603880** → Mexzon | Blaze (mexzon_0205):
+    - **1554945105981603880** → Hmm? (mexzon_0205):
       - `<:nebula_hawww:1563397980332105730>`
-    - **1385099857781329961** → Alonefox (d3adb9y1113):
+    - **1385099857781329961** → MutedCry (d3adb9y1113):
       - `<:Cute_Cry:1549341301282185329>`
-    - **1433650059043405959** → billu2368:
+    - **1433650059043405959** → rIZZLER (billu2368):
       - `<:Nebula_cutie:1563397790627795025>`
     - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
       - `<:nebula_sar_phodunga:1563397898589175878>`
@@ -313,7 +313,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1385099857781329961` → Alonefox (d3adb9y1113)
+    - `1385099857781329961` → MutedCry (d3adb9y1113)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
     - `1504536783898021908` → T-Mod | om pandey (om61006)
     - `1562817118641062029` → growup.buddyy
@@ -416,4 +416,4 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 514 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 530 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

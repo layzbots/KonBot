@@ -4,7 +4,7 @@
     "name": "Brainrot Hub",
     "bot_is_in_server": true,
     "owner_id": 1577302237091209247,
-    "members": 362
+    "members": 351
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -69,5 +69,5 @@
       ]
     }
   },
-  "players_in_database": 82
+  "players_in_database": 88
 }
