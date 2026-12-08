@@ -1,0 +1,104 @@
+{
+ "server_id": 1566468143516221550,
+ "users": [
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1514498444201431040,
+   "points": 0,
+   "chat_total": 33,
+   "chat_progress": 33,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1556662987862052956,
+   "points": 1,
+   "chat_total": 50,
+   "chat_progress": 0,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1560640093822390455,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1553300540916629616,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1454247620599091393,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1323217854295834727,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1538665567756750990,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1559061510012010569,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1556245317207334922,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  }
+ ],
+ "channel_progress": [],
+ "badges": [],
+ "shop_items": [],
+ "purchases": [],
+ "settings": [],
+ "point_log": [
+  {
+   "id": 36195,
+   "guild_id": 1566468143516221550,
+   "user_id": 1556662987862052956,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796657313.556966
+  }
+ ],
+ "left_members": [],
+ "aura_log": [],
+ "transfer_log": []
+}

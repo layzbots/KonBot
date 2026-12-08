@@ -1,0 +1,141 @@
+{
+ "server_id": 1321508509354823750,
+ "users": [
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1418933578007580683,
+   "points": 0,
+   "chat_total": 25,
+   "chat_progress": 25,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1267658571722784820,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 30,
+   "vc_progress": 30
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1557625328124436483,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 676593273506103300,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1572222130483896426,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1321469633823244321,
+   "points": 0,
+   "chat_total": 10,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1243929251846033490,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1507334721699582204,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1507949863239684248,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1536636111722643457,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1347117266936004648,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1127887764390690896,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  }
+ ],
+ "channel_progress": [],
+ "badges": [],
+ "shop_items": [],
+ "purchases": [],
+ "settings": [
+  {
+   "guild_id": 1321508509354823750,
+   "key": "noprefix",
+   "value": {
+    "role": 1518090550811562155,
+    "users": [
+     1321469633823244321
+    ]
+   }
+  }
+ ],
+ "point_log": [],
+ "left_members": [
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1188490260745818113,
+   "name": "NotFiree (@notfire9)",
+   "roles": "[1482384347473641623]",
+   "left_ts": 1796663358.756083
+  }
+ ],
+ "aura_log": [],
+ "transfer_log": []
+}

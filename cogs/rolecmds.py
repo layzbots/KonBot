@@ -86,8 +86,6 @@ class RoleCmds(commands.Cog):
         if author.id != ctx.guild.owner_id and not via_allowed:
             if not author.guild_permissions.manage_roles:
                 raise commands.CheckFailure("not allowed")        # no rights = no reply
-            if role >= author.top_role:
-                raise VCError(f"Your top role must be above {role.mention}.")
 
         me = ctx.guild.me
         if not me.guild_permissions.manage_roles:
@@ -153,8 +151,6 @@ class RoleCmds(commands.Cog):
             raise VCError(f"`{PREFIX}{full}` is taken. Pick another name.")
         if role.is_default() or role.managed:
             raise VCError("Pick a normal role.")
-        if ctx.author.id != ctx.guild.owner_id and role >= ctx.author.top_role:
-            raise VCError("Pick a role **below your top role**.")
         if role >= ctx.guild.me.top_role:
             raise VCError(f"{role.mention} is above my role. Move mine up first.")
         if allowed is not None and allowed.is_default():

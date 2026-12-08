@@ -14,7 +14,7 @@ from core.ui import OwnedView
 
 
 class CustomVCConfig(OwnedView):
-    """$customvc config - members who can't be vc-banned / kicked / muted."""
+    """$vc config (= $customvc config) - staff roles that normal members can't vc-ban / kick / mute."""
 
     def __init__(self, svc, invoker: discord.Member):
         super().__init__(invoker.id, timeout=600)
@@ -29,11 +29,11 @@ class CustomVCConfig(OwnedView):
         c = self.cfg
         roles = " ".join(f"<@&{r}>" for r in c["roles"][:20]) or "*none*"
         return discord.Embed(title=f"{I.s('shield_check')} Custom VC protection", color=BRAND, description=(
-            f"These can't be **banned, kicked or muted** in a custom VC:\n"
+            f"These can't be **banned, kicked, muted or deafened** in a custom VC:\n"
             f"{I.s('crown')} Server owner and Kon owners (always)\n"
             f"{I.s('shield_check')} Admins: **{'protected' if c['admins'] else 'not protected'}**\n"
             f"{I.s('tag')} Roles: {roles}\n"
-            f"-# Kon owners can use every VC command in any custom VC."))
+            f"-# Add your staff roles here: nobody can VC-ban them. · Kon owners can use every VC command in any custom VC."))
 
     def render(self):
         self.clear_items()
@@ -134,6 +134,14 @@ class Admin(commands.Cog):
     @commands.guild_only()
     async def customvc_config(self, ctx: commands.Context):
         """Choose who can't be vc-banned, kicked or muted."""
+        view = CustomVCConfig(self.bot.vc_service, ctx.author)
+        view.message = await ctx.reply(embed=view.embed(), view=view, mention_author=False)
+
+    @commands.command(name="vcconfig")
+    @commands.has_permissions(manage_guild=True)
+    @commands.guild_only()
+    async def vcconfig(self, ctx: commands.Context):
+        """$vc config - pick the staff roles (and admins) that normal members can't vc-ban, kick, mute or deafen."""
         view = CustomVCConfig(self.bot.vc_service, ctx.author)
         view.message = await ctx.reply(embed=view.embed(), view=view, mention_author=False)
 

@@ -22,24 +22,35 @@
 
 - *not configured*
 
-### Points ($point config)
+### Souls ($souls config)
 
 - *not configured*
 
-### Point shop
+### Soul shop
 
 - **settings**: *none*
 - **items**: *(empty)*
 
 ### No-prefix
 
-- *not configured*
+- **role**: *none*
+- **users**:
+  - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+  - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
 
 - *not configured*
 
 ### Role commands ($setrole)
+
+- *not configured*
+
+### Tickets ($ticket)
+
+- *not configured*
+
+### Giveaways ($giveaway)
 
 - *not configured*
 
@@ -55,21 +66,23 @@
 
 - *not configured*
 
-### Game channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)
+### Game channels
 
 - **tictactoe**: *none*
 - **blacktea**: *none*
 - **timetap**: *none*
 - **handfight**: *none*
+- **guessanime**: *none*
+- **guessemoji**: *none*
+- **simonsays**: *none*
 
-### Game stats (TimeTap, Handfight)
+### Game stats
 
 - **timetap**: *none*
 - **handfight**: *none*
-
-### Webhook sender (name, avatar, embed, images)
-
-- *not configured*
+- **guessanime**: *none*
+- **guessemoji**: *none*
+- **simonsays**: *none*
 
 ### Saved images ($tolink)
 
@@ -90,8 +103,12 @@
 
 ### EVERYTHING saved for this server (raw settings, nothing left out)
 
-- *not configured*
+- **noprefix**:
+  - **role**: *none*
+  - **users**:
+    - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+    - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players
 
-- 29 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)
+- 51 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)

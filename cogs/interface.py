@@ -140,7 +140,7 @@ def _to_int(v: str, what: str) -> int:
 
 def panel_embed() -> discord.Embed:
     e = discord.Embed(title="Voice Channel Control Panel", color=BRAND)
-    e.set_image(url="attachment://panel.png")
+    e.set_image(url="attachment://panel.gif")
     return e
 
 
@@ -152,13 +152,13 @@ class Interface(commands.Cog):
 
     @staticmethod
     def panel_version() -> str:
-        """Fingerprint of the panel image + the uploaded icon set (changes when the colours/icons change)."""
+        """Fingerprint of the panel image + the icon set (changes when the colours/icons change)."""
         h = hashlib.sha1()
         try:
             h.update(PANEL_IMAGE.read_bytes())
         except OSError:
             pass
-        h.update(",".join(f"{k}:{e.id}" for k, e in sorted(I.map.items())).encode())    # emoji IDs change when icons are re-uploaded
+        h.update(",".join(f"{k}:{e.id}" for k, e in sorted(I.map.items())).encode())    # the emoji set the panel buttons use
         return h.hexdigest()[:16]
 
     @commands.Cog.listener()
@@ -177,7 +177,7 @@ class Interface(commands.Cog):
                 continue
             try:
                 await ch.get_partial_message(msg_id).edit(
-                    embed=panel_embed(), attachments=[discord.File(PANEL_IMAGE, filename="panel.png")],
+                    embed=panel_embed(), attachments=[discord.File(PANEL_IMAGE, filename="panel.gif")],
                     view=PanelView(self.bot.vc_service))
                 g["panel_ver"] = ver
                 self.store.save_soon()
@@ -198,7 +198,7 @@ class Interface(commands.Cog):
                 except discord.HTTPException:
                     pass
         msg = await channel.send(
-            embed=panel_embed(), file=discord.File(PANEL_IMAGE, filename="panel.png"), view=PanelView(self.bot.vc_service))
+            embed=panel_embed(), file=discord.File(PANEL_IMAGE, filename="panel.gif"), view=PanelView(self.bot.vc_service))
         g["interface"], g["panel_msg"], g["panel_ver"] = channel.id, msg.id, self.panel_version()
         self.store.save_soon()
         return msg

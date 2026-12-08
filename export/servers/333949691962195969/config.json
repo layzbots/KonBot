@@ -1,0 +1,190 @@
+{
+  "server": {
+    "id": 333949691962195969,
+    "name": null,
+    "bot_is_in_server": false,
+    "owner_id": null,
+    "members": null
+  },
+  "custom_vc": {
+    "join_to_create_channel": 1578190796304162917,
+    "interface_channel": null,
+    "interface_message_id": null,
+    "saved_setup (last known, survives channel deletion)": {
+      "join_to_create": {
+        "id": 1578190796304162917,
+        "name": "➕ Join to Create",
+        "type": "voice",
+        "category_id": 1574712717401661461,
+        "category": "Extra Channels",
+        "position": 7,
+        "bitrate": 64000,
+        "user_limit": 0,
+        "currently_set": true,
+        "exists_now": false
+      },
+      "interface": null,
+      "panel_message_id": null
+    },
+    "other_keys": {},
+    "active_custom_vcs": {}
+  },
+  "self_roles": null,
+  "points_settings": null,
+  "shop": {
+    "settings": null,
+    "items": []
+  },
+  "no_prefix": null,
+  "aliases": null,
+  "role_commands": null,
+  "autoreact": null,
+  "aura": null,
+  "custom_vc_rules": null,
+  "tictactoe": null,
+  "game_channels": {
+    "tictactoe": null,
+    "blacktea": null,
+    "timetap": null,
+    "handfight": null,
+    "guessanime": null,
+    "guessemoji": null,
+    "simonsays": null
+  },
+  "game_stats": {
+    "timetap": null,
+    "handfight": null,
+    "guessanime": null,
+    "guessemoji": null,
+    "simonsays": null
+  },
+  "saved_images ($tolink names -> links)": null,
+  "command_disable ($disablecommand)": null,
+  "extra_owners": [],
+  "afk": {
+    "tag_enabled": true,
+    "users": {}
+  },
+  "tickets (panels, categories, open tickets)": {
+    "panels": {
+      "main": {
+        "name": "Main panel",
+        "panel_channel": 1438564331464818860,
+        "panel_message": 1578189468811399393,
+        "panel": {
+          "title": "Support Center",
+          "color": 16758834,
+          "placeholder": "Choose a category...",
+          "banner": null,
+          "description": "Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.\n\n• One ticket per problem - keep it clear and add screenshots if they help\n• Be patient, staff replies as soon as they can\n• Tickets opened for fun get you blacklisted",
+          "_url": null
+        },
+        "welcome": {
+          "title": "Welcome to your ticket",
+          "description": "Hey {user}, thanks for reaching out about **{category}**!\nTell us what is going on in as much detail as you can - a staff member will be with you shortly."
+        },
+        "support_roles": [],
+        "admin_roles": [],
+        "open_category": null,
+        "logs": {
+          "opened": null,
+          "closed": null,
+          "transcript": null
+        },
+        "categories": [
+          {
+            "id": "47248bff",
+            "name": "Support",
+            "emoji": null,
+            "description": null,
+            "question": null,
+            "parent": 1574712717401661461,
+            "ping_roles": []
+          },
+          {
+            "id": "cb51fc50",
+            "name": "Bugs",
+            "emoji": null,
+            "description": null,
+            "question": null,
+            "parent": 1574712717401661461,
+            "ping_roles": []
+          }
+        ],
+        "max_open": 1,
+        "name_format": "ticket-{user}",
+        "opener_can_close": true
+      }
+    },
+    "counter": 1,
+    "blacklist": [],
+    "tickets": {},
+    "stats": {
+      "opened": 1,
+      "closed": 1
+    }
+  },
+  "giveaways (templates, running, ended)": null,
+  "all_settings_raw": {
+    "tickets": {
+      "panels": {
+        "main": {
+          "name": "Main panel",
+          "panel_channel": 1438564331464818860,
+          "panel_message": 1578189468811399393,
+          "panel": {
+            "title": "Support Center",
+            "color": 16758834,
+            "placeholder": "Choose a category...",
+            "banner": null,
+            "description": "Need a hand? Pick the category that fits your problem from the menu below and a private channel opens just for you and our staff.\n\n• One ticket per problem - keep it clear and add screenshots if they help\n• Be patient, staff replies as soon as they can\n• Tickets opened for fun get you blacklisted",
+            "_url": null
+          },
+          "welcome": {
+            "title": "Welcome to your ticket",
+            "description": "Hey {user}, thanks for reaching out about **{category}**!\nTell us what is going on in as much detail as you can - a staff member will be with you shortly."
+          },
+          "support_roles": [],
+          "admin_roles": [],
+          "open_category": null,
+          "logs": {
+            "opened": null,
+            "closed": null,
+            "transcript": null
+          },
+          "categories": [
+            {
+              "id": "47248bff",
+              "name": "Support",
+              "emoji": null,
+              "description": null,
+              "question": null,
+              "parent": 1574712717401661461,
+              "ping_roles": []
+            },
+            {
+              "id": "cb51fc50",
+              "name": "Bugs",
+              "emoji": null,
+              "description": null,
+              "question": null,
+              "parent": 1574712717401661461,
+              "ping_roles": []
+            }
+          ],
+          "max_open": 1,
+          "name_format": "ticket-{user}",
+          "opener_can_close": true
+        }
+      },
+      "counter": 1,
+      "blacklist": [],
+      "tickets": {},
+      "stats": {
+        "opened": 1,
+        "closed": 1
+      }
+    }
+  },
+  "players_in_database": 0
+}

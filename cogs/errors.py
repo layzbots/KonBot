@@ -58,7 +58,9 @@ class Errors(commands.Cog):
         error = unwrap(error)
         name = ctx.command.name if ctx.command else ""
 
-        if isinstance(error, (commands.CommandNotFound, commands.NotOwner, commands.MissingPermissions,
+        if isinstance(error, commands.CommandNotFound):
+            return                                             # unknown command = no reply at all (no "did you mean")
+        if isinstance(error, (commands.NotOwner, commands.MissingPermissions,
                               commands.MissingRole, commands.MissingAnyRole)):
             return          # owner / admin commands used by someone without the rights: no reply at all
         if ctx.interaction is None and ctx.prefix == "":   # no-prefix user typed a normal word -> don't spam errors
@@ -96,7 +98,7 @@ class Errors(commands.Cog):
 
         log.error("Unhandled error in %s:\n%s", name,
                   "".join(traceback.format_exception(type(error), error, error.__traceback__)))
-        await self.send(ctx, err("Something broke. Try again."))
+        await self.send(ctx, err("Something went wrong."))
 
     @staticmethod
     async def send(ctx: commands.Context, text: str, delete_after: float = None):

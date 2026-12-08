@@ -31,7 +31,6 @@ from core.ui import OwnedView
 log = logging.getLogger("kon.tempcmd")
 
 TAGS_FILE = DATA_DIR / "tags.json"
-OLD_KEY = "tags"                                     # the first version kept tags in the database (settings key "tags")
 MAX_TAGS = 100
 RESERVED = {"create", "new", "add", "setup", "edit", "delete", "remove", "del", "list", "show"}
 NO_PING = discord.AllowedMentions.none()
@@ -85,27 +84,6 @@ class Tags(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
         self.data = load_tags()
-        self.migrate_from_db()
-
-    def migrate_from_db(self):
-        """Tags made with the first version (stored in kon.db) move into data/tags.json once."""
-        try:
-            rows = self.bot.db.conn.execute("SELECT guild_id, value FROM settings WHERE key=?", (OLD_KEY,)).fetchall()
-        except Exception:
-            return
-        if not rows:
-            return
-        for gid, val in rows:
-            try:
-                items = json.loads(val).get("items", {})
-            except ValueError:
-                continue
-            if items:
-                self.data["tags"].setdefault(str(gid), {}).update({k: v for k, v in items.items() if k not in self.data["tags"].get(str(gid), {})})
-        save_tags(self.data)
-        with self.bot.db.conn:
-            self.bot.db.conn.execute("DELETE FROM settings WHERE key=?", (OLD_KEY,))
-        log.info("tags moved from the database to data/tags.json")
 
     # ---------- storage (per server) ----------
     def items(self, gid: int) -> dict:

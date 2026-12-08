@@ -1,0 +1,3885 @@
+{
+ "server_id": 1574603839133192317,
+ "users": [
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "points": 38,
+   "chat_total": 1937,
+   "chat_progress": 37,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1433650059043405959,
+   "points": 4,
+   "chat_total": 216,
+   "chat_progress": 16,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 829689719633215498,
+   "points": 0,
+   "chat_total": 41,
+   "chat_progress": 41,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1490368451469119698,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1556600326617042959,
+   "points": 3,
+   "chat_total": 180,
+   "chat_progress": 30,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1167780321706655767,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1537639385879683212,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1490758066440896665,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "points": 5,
+   "chat_total": 272,
+   "chat_progress": 22,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1340198074387267634,
+   "points": 2,
+   "chat_total": 127,
+   "chat_progress": 27,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1538573910839140575,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1039155760749355019,
+   "points": 1,
+   "chat_total": 87,
+   "chat_progress": 37,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1520772239262351360,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 750644305101586453,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1069653985725780109,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1418455730498834562,
+   "points": 2,
+   "chat_total": 141,
+   "chat_progress": 41,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1571069507915747330,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1472999560237547633,
+   "points": 0,
+   "chat_total": 15,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1487135923983614113,
+   "points": 0,
+   "chat_total": 29,
+   "chat_progress": 29,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1538330463897387149,
+   "points": 2,
+   "chat_total": 111,
+   "chat_progress": 11,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1335708405226147851,
+   "points": 1,
+   "chat_total": 61,
+   "chat_progress": 11,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1461962383072432159,
+   "points": 4,
+   "chat_total": 214,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1532561566271017009,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1263575739714899998,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1306128596431142922,
+   "points": 4,
+   "chat_total": 210,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1561057679391195283,
+   "points": 1,
+   "chat_total": 55,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1531576964815654963,
+   "points": 2,
+   "chat_total": 146,
+   "chat_progress": 46,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1515756414562205818,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1520263916629000284,
+   "points": 0,
+   "chat_total": 35,
+   "chat_progress": 35,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1498337260469354649,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1424378685204463766,
+   "points": 1,
+   "chat_total": 75,
+   "chat_progress": 25,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1413866846918283394,
+   "points": 0,
+   "chat_total": 16,
+   "chat_progress": 16,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "points": 7,
+   "chat_total": 356,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1106139248446423071,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1500431518370103377,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1544660205952962616,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1515752922921832611,
+   "points": 1,
+   "chat_total": 70,
+   "chat_progress": 20,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1518938549079244832,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1521451311550169152,
+   "points": 1,
+   "chat_total": 78,
+   "chat_progress": 28,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1490903859856412844,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1514498444201431040,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1427699111594819769,
+   "points": 1,
+   "chat_total": 56,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1446451445711896617,
+   "points": 2,
+   "chat_total": 115,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1368592187138248857,
+   "points": 0,
+   "chat_total": 48,
+   "chat_progress": 48,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1550760197088092300,
+   "points": 1,
+   "chat_total": 78,
+   "chat_progress": 28,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1534160780369592352,
+   "points": 0,
+   "chat_total": 49,
+   "chat_progress": 49,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1465318157303677010,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1551944485196402734,
+   "points": 0,
+   "chat_total": 29,
+   "chat_progress": 29,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1476765600339464372,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1475839292998680650,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1463845923196244031,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "points": 5,
+   "chat_total": 265,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1454291867968471123,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 981586953541664798,
+   "points": 0,
+   "chat_total": 38,
+   "chat_progress": 38,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1575060818825846808,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1523804932891738164,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1510196640177455227,
+   "points": 1,
+   "chat_total": 56,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 747773209666912266,
+   "points": 1,
+   "chat_total": 78,
+   "chat_progress": 28,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1369600721854398524,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1469888141057069179,
+   "points": 1,
+   "chat_total": 96,
+   "chat_progress": 46,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 894864654730403871,
+   "points": 0,
+   "chat_total": 32,
+   "chat_progress": 32,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1534711719295979680,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1447749026840580208,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1382162828454268929,
+   "points": 0,
+   "chat_total": 10,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1394544813248086036,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1556310531047035016,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1510598935188869130,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1568256656888954990,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1568832495808684113,
+   "points": 2,
+   "chat_total": 100,
+   "chat_progress": 0,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1564324975878607085,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1457855613752316111,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1475448769624543323,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1511058287951614053,
+   "points": 0,
+   "chat_total": 16,
+   "chat_progress": 16,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 499338389523529731,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1290239742415474770,
+   "points": 0,
+   "chat_total": 13,
+   "chat_progress": 13,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1390614770486345771,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1436769035831349410,
+   "points": 1,
+   "chat_total": 56,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1418530272437080104,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1059350218967093271,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1529481154657255606,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1255180591234547794,
+   "points": 0,
+   "chat_total": 12,
+   "chat_progress": 12,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1569282809624010763,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1374948611846176873,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1561281701639102538,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1482798264779669637,
+   "points": 0,
+   "chat_total": 12,
+   "chat_progress": 12,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1566815333447372985,
+   "points": 1,
+   "chat_total": 73,
+   "chat_progress": 23,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1209707547028750386,
+   "points": 1,
+   "chat_total": 60,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1351966427728318525,
+   "points": 0,
+   "chat_total": 24,
+   "chat_progress": 24,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1565930229740871812,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1527006935365189770,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1220333254478135439,
+   "points": 1,
+   "chat_total": 84,
+   "chat_progress": 34,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1201455995365359647,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1401882977713262682,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1469431599887159389,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1222152335279788123,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1488131911976095765,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1235147555021520927,
+   "points": 0,
+   "chat_total": 18,
+   "chat_progress": 18,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1398583973185064981,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1373450895660159066,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1376954961421930537,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1446452051734171740,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554394382176878667,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1515755292405665936,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1508811755675979866,
+   "points": 2,
+   "chat_total": 127,
+   "chat_progress": 27,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1564626625998364866,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1316076443863617630,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1509156976527933500,
+   "points": 0,
+   "chat_total": 11,
+   "chat_progress": 11,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1439590294159884410,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1384932187194921081,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1414634943367348275,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1571638021642649671,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1561057513770717197,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1409793910011596851,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1532058549830811729,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1528173194161291424,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1506995850931601480,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554022976104431699,
+   "points": 0,
+   "chat_total": 32,
+   "chat_progress": 32,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "points": 5,
+   "chat_total": 285,
+   "chat_progress": 35,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1429510703995289712,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1542950046511923382,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1433103824138141758,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1391781583509520484,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1517931786750001334,
+   "points": 0,
+   "chat_total": 42,
+   "chat_progress": 42,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1566353305720848384,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1373967077865553921,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1468111630880608419,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1105989095206948866,
+   "points": 0,
+   "chat_total": 35,
+   "chat_progress": 35,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1530943170802614344,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 927993414979575910,
+   "points": 0,
+   "chat_total": 35,
+   "chat_progress": 35,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1512011776923799637,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1524292405807808613,
+   "points": 1,
+   "chat_total": 55,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1431925909191135322,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1395132970578477257,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1464653777511514194,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554679855571017841,
+   "points": 1,
+   "chat_total": 61,
+   "chat_progress": 11,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1472100187827732725,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1530570736131899525,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1544652046689370162,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1297201865213218816,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1507701408584040580,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 958385969571172383,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554104265356615733,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1526163210321793134,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1374423175680495728,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1535989017970213015,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1517531174120194068,
+   "points": 0,
+   "chat_total": 21,
+   "chat_progress": 21,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1522479418294009957,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1519379670909321411,
+   "points": 0,
+   "chat_total": 17,
+   "chat_progress": 17,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1373635870430728276,
+   "points": 0,
+   "chat_total": 16,
+   "chat_progress": 16,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1558145813450858587,
+   "points": 0,
+   "chat_total": 43,
+   "chat_progress": 43,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1270994349462913097,
+   "points": 0,
+   "chat_total": 22,
+   "chat_progress": 22,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1525063931503050902,
+   "points": 0,
+   "chat_total": 44,
+   "chat_progress": 44,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1416093085888286740,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1509613646647525446,
+   "points": 0,
+   "chat_total": 10,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1571114672231551057,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1420381619222478868,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1183342266111234080,
+   "points": 0,
+   "chat_total": 25,
+   "chat_progress": 25,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1528461122863370488,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1484118861602357258,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1445418350594494486,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1469660720504508450,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1553369793388748877,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1482299540299186257,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1567185100851126322,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1331622408125419681,
+   "points": 0,
+   "chat_total": 11,
+   "chat_progress": 11,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1491986887181861075,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1521567759639511220,
+   "points": 0,
+   "chat_total": 17,
+   "chat_progress": 17,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1569362727091048458,
+   "points": 0,
+   "chat_total": 20,
+   "chat_progress": 20,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1413884619786555583,
+   "points": 0,
+   "chat_total": 8,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1361140368791572490,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1267018689958379520,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1523693478247272480,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1385099857781329961,
+   "points": 0,
+   "chat_total": 18,
+   "chat_progress": 18,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1480561396231049257,
+   "points": 2,
+   "chat_total": 106,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1455143941765599345,
+   "points": 3,
+   "chat_total": 158,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1530241770472996947,
+   "points": 0,
+   "chat_total": 15,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1025289856097718272,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1427006196618887240,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1388226846377644064,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1250501528297406478,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1417410245470195774,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1371463399225032704,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1332284614454280266,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1250434980509777991,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1449333478784110668,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1451858699294609459,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1083318196859314256,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1342529792993656916,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1458764946966970437,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1394079546671763508,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1545437058208632854,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1558434982790172825,
+   "points": 0,
+   "chat_total": 20,
+   "chat_progress": 20,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1489000470705082621,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1485972514529218611,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1397133301910736918,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1575447336891715706,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1527887143723204708,
+   "points": 0,
+   "chat_total": 33,
+   "chat_progress": 33,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1322570693346332867,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1512847196536439076,
+   "points": 0,
+   "chat_total": 19,
+   "chat_progress": 19,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1397504612449128478,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1571193339577897018,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1492483491408121946,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1539024551122313287,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1500243139959722235,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1505521988033318975,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1379383522166308876,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1520540856409395343,
+   "points": 0,
+   "chat_total": 38,
+   "chat_progress": 38,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1578349142651048088,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1179933986567499940,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1325192724176965819,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1578813458848284672,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1570850981540012033,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1511955780545548359,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1442160629753581642,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1543882856760082507,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1574486742944194615,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1524070713605099521,
+   "points": 0,
+   "chat_total": 10,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1545050737699070013,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1563471943762444331,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1459842241735557182,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1380912099525656666,
+   "points": 0,
+   "chat_total": 10,
+   "chat_progress": 10,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1544201545178939411,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1395369734891110562,
+   "points": 1,
+   "chat_total": 68,
+   "chat_progress": 18,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1105804964426694726,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1483496512121081991,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1034463186801414164,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1546911624638632037,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 917049675582931036,
+   "points": 0,
+   "chat_total": 23,
+   "chat_progress": 23,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1508227716695068796,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1541107543357784084,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1099204185762844794,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1435312953464197121,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1561362748863160420,
+   "points": 0,
+   "chat_total": 12,
+   "chat_progress": 12,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1534885025609416744,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1574814744588714025,
+   "points": 1,
+   "chat_total": 58,
+   "chat_progress": 8,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1487153988007886901,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1572930668143321192,
+   "points": 0,
+   "chat_total": 14,
+   "chat_progress": 14,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1531231027534500010,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1544360469253460048,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1333376913259106389,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1493494591876239393,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1576831503583940673,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1512772564974309436,
+   "points": 0,
+   "chat_total": 33,
+   "chat_progress": 33,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1537034992071217233,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1464862019973943501,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1552267079393218590,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1386264852980568105,
+   "points": 0,
+   "chat_total": 25,
+   "chat_progress": 25,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1576677479911923976,
+   "points": 0,
+   "chat_total": 5,
+   "chat_progress": 5,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1192147702243397712,
+   "points": 0,
+   "chat_total": 4,
+   "chat_progress": 4,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1049636919799197726,
+   "points": 0,
+   "chat_total": 12,
+   "chat_progress": 12,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1463240647304806527,
+   "points": 0,
+   "chat_total": 20,
+   "chat_progress": 20,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1354322876962177045,
+   "points": 0,
+   "chat_total": 31,
+   "chat_progress": 31,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1464916871403929733,
+   "points": 0,
+   "chat_total": 6,
+   "chat_progress": 6,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1088072862071537715,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1408099797767815221,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1565229758634131557,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 965047261283360888,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1517067250161549416,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1492390499007598764,
+   "points": 0,
+   "chat_total": 3,
+   "chat_progress": 3,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1336459320933748818,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1564759041484529749,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1300367235726184479,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  }
+ ],
+ "channel_progress": [],
+ "badges": [],
+ "shop_items": [],
+ "purchases": [],
+ "settings": [
+  {
+   "guild_id": 1574603839133192317,
+   "key": "noprefix",
+   "value": {
+    "role": null,
+    "users": [
+     1554945105981603880,
+     1433650059043405959
+    ]
+   }
+  }
+ ],
+ "point_log": [
+  {
+   "id": 20748,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795492843.1147254
+  },
+  {
+   "id": 21131,
+   "guild_id": 1574603839133192317,
+   "user_id": 1433650059043405959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795503878.3436985
+  },
+  {
+   "id": 21920,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795557875.778521
+  },
+  {
+   "id": 25984,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795781510.5864859
+  },
+  {
+   "id": 26014,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795786038.5997043
+  },
+  {
+   "id": 27285,
+   "guild_id": 1574603839133192317,
+   "user_id": 1433650059043405959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1795857087.9274714
+  },
+  {
+   "id": 29868,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796026707.4762635
+  },
+  {
+   "id": 29875,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796029833.6147044
+  },
+  {
+   "id": 29880,
+   "guild_id": 1574603839133192317,
+   "user_id": 1306128596431142922,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796030355.6239314
+  },
+  {
+   "id": 29882,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796030798.5851471
+  },
+  {
+   "id": 29883,
+   "guild_id": 1574603839133192317,
+   "user_id": 1461962383072432159,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796031164.351868
+  },
+  {
+   "id": 29884,
+   "guild_id": 1574603839133192317,
+   "user_id": 1556600326617042959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796031438.626317
+  },
+  {
+   "id": 29885,
+   "guild_id": 1574603839133192317,
+   "user_id": 1531576964815654963,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796031464.8405402
+  },
+  {
+   "id": 29886,
+   "guild_id": 1574603839133192317,
+   "user_id": 1306128596431142922,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796031872.0864007
+  },
+  {
+   "id": 29887,
+   "guild_id": 1574603839133192317,
+   "user_id": 1515752922921832611,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796032012.5836196
+  },
+  {
+   "id": 29997,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796037724.1883678
+  },
+  {
+   "id": 30011,
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796044569.497765
+  },
+  {
+   "id": 30013,
+   "guild_id": 1574603839133192317,
+   "user_id": 1418455730498834562,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796045234.432192
+  },
+  {
+   "id": 30015,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796045644.4782934
+  },
+  {
+   "id": 30016,
+   "guild_id": 1574603839133192317,
+   "user_id": 1550760197088092300,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796045651.6013505
+  },
+  {
+   "id": 30018,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796045816.2219267
+  },
+  {
+   "id": 30019,
+   "guild_id": 1574603839133192317,
+   "user_id": 1461962383072432159,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046094.4028535
+  },
+  {
+   "id": 30020,
+   "guild_id": 1574603839133192317,
+   "user_id": 1521451311550169152,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046102.6397798
+  },
+  {
+   "id": 30021,
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046157.513127
+  },
+  {
+   "id": 30022,
+   "guild_id": 1574603839133192317,
+   "user_id": 747773209666912266,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046897.7165036
+  },
+  {
+   "id": 30023,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046941.7795575
+  },
+  {
+   "id": 30024,
+   "guild_id": 1574603839133192317,
+   "user_id": 1039155760749355019,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796046967.1389248
+  },
+  {
+   "id": 30026,
+   "guild_id": 1574603839133192317,
+   "user_id": 1418455730498834562,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796047379.9224048
+  },
+  {
+   "id": 30028,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796047424.782726
+  },
+  {
+   "id": 30029,
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796047435.4388576
+  },
+  {
+   "id": 30030,
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796047517.1310618
+  },
+  {
+   "id": 30031,
+   "guild_id": 1574603839133192317,
+   "user_id": 1436769035831349410,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796048260.7608447
+  },
+  {
+   "id": 30032,
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796048458.6713028
+  },
+  {
+   "id": 30033,
+   "guild_id": 1574603839133192317,
+   "user_id": 1461962383072432159,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796048471.5154362
+  },
+  {
+   "id": 30034,
+   "guild_id": 1574603839133192317,
+   "user_id": 1306128596431142922,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796048478.4596782
+  },
+  {
+   "id": 30035,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796048710.8371012
+  },
+  {
+   "id": 30036,
+   "guild_id": 1574603839133192317,
+   "user_id": 1427699111594819769,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796049417.933593
+  },
+  {
+   "id": 30037,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796049507.260742
+  },
+  {
+   "id": 30038,
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796049585.387408
+  },
+  {
+   "id": 30039,
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796049846.068158
+  },
+  {
+   "id": 30040,
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796050337.5209477
+  },
+  {
+   "id": 30042,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796050550.7677517
+  },
+  {
+   "id": 30043,
+   "guild_id": 1574603839133192317,
+   "user_id": 1220333254478135439,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796050572.2077835
+  },
+  {
+   "id": 30046,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796051308.1217942
+  },
+  {
+   "id": 30047,
+   "guild_id": 1574603839133192317,
+   "user_id": 1506289248804798484,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796051714.4324439
+  },
+  {
+   "id": 30060,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796054283.3604703
+  },
+  {
+   "id": 30080,
+   "guild_id": 1574603839133192317,
+   "user_id": 1531576964815654963,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796057695.1047592
+  },
+  {
+   "id": 30083,
+   "guild_id": 1574603839133192317,
+   "user_id": 1209707547028750386,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796057880.9752645
+  },
+  {
+   "id": 30087,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796058035.0853343
+  },
+  {
+   "id": 30387,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796135629.1487486
+  },
+  {
+   "id": 31589,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796305989.4474204
+  },
+  {
+   "id": 31616,
+   "guild_id": 1574603839133192317,
+   "user_id": 1433650059043405959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796308686.3026125
+  },
+  {
+   "id": 31676,
+   "guild_id": 1574603839133192317,
+   "user_id": 1508811755675979866,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796316434.5106544
+  },
+  {
+   "id": 31690,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796318463.323653
+  },
+  {
+   "id": 32205,
+   "guild_id": 1574603839133192317,
+   "user_id": 1446451445711896617,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796390672.1657627
+  },
+  {
+   "id": 32207,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796390739.477207
+  },
+  {
+   "id": 32217,
+   "guild_id": 1574603839133192317,
+   "user_id": 1561057679391195283,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796391538.8178408
+  },
+  {
+   "id": 32222,
+   "guild_id": 1574603839133192317,
+   "user_id": 1469888141057069179,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796392110.3295841
+  },
+  {
+   "id": 32225,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796392485.8794627
+  },
+  {
+   "id": 32232,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796393353.3625402
+  },
+  {
+   "id": 32264,
+   "guild_id": 1574603839133192317,
+   "user_id": 1566815333447372985,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796395291.5719063
+  },
+  {
+   "id": 32265,
+   "guild_id": 1574603839133192317,
+   "user_id": 1538330463897387149,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796395354.548315
+  },
+  {
+   "id": 32275,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796395741.777163
+  },
+  {
+   "id": 32309,
+   "guild_id": 1574603839133192317,
+   "user_id": 1524292405807808613,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796398301.5439446
+  },
+  {
+   "id": 32312,
+   "guild_id": 1574603839133192317,
+   "user_id": 1446451445711896617,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796398479.6524563
+  },
+  {
+   "id": 32337,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796400506.243399
+  },
+  {
+   "id": 32894,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796465000.1092467
+  },
+  {
+   "id": 32936,
+   "guild_id": 1574603839133192317,
+   "user_id": 1538330463897387149,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796466383.7132137
+  },
+  {
+   "id": 32943,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796466621.2400672
+  },
+  {
+   "id": 33085,
+   "guild_id": 1574603839133192317,
+   "user_id": 1461962383072432159,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796469773.487648
+  },
+  {
+   "id": 33203,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796474782.4095094
+  },
+  {
+   "id": 34437,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796551159.6401215
+  },
+  {
+   "id": 34473,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796551905.7302785
+  },
+  {
+   "id": 34485,
+   "guild_id": 1574603839133192317,
+   "user_id": 1556600326617042959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796552206.3701727
+  },
+  {
+   "id": 34565,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796553909.0555584
+  },
+  {
+   "id": 34674,
+   "guild_id": 1574603839133192317,
+   "user_id": 1568832495808684113,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796556507.660948
+  },
+  {
+   "id": 34675,
+   "guild_id": 1574603839133192317,
+   "user_id": 1424378685204463766,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796556513.988407
+  },
+  {
+   "id": 34685,
+   "guild_id": 1574603839133192317,
+   "user_id": 1340198074387267634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796557384.6968172
+  },
+  {
+   "id": 34686,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796557454.4202833
+  },
+  {
+   "id": 34697,
+   "guild_id": 1574603839133192317,
+   "user_id": 1455143941765599345,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796558471.0911067
+  },
+  {
+   "id": 34700,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796558662.766866
+  },
+  {
+   "id": 34702,
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796558838.2651634
+  },
+  {
+   "id": 34708,
+   "guild_id": 1574603839133192317,
+   "user_id": 1455143941765599345,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796559221.589953
+  },
+  {
+   "id": 34737,
+   "guild_id": 1574603839133192317,
+   "user_id": 1508811755675979866,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796560639.519698
+  },
+  {
+   "id": 34741,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796560750.515619
+  },
+  {
+   "id": 34751,
+   "guild_id": 1574603839133192317,
+   "user_id": 1480561396231049257,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796561085.0265105
+  },
+  {
+   "id": 34764,
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796561541.692717
+  },
+  {
+   "id": 34767,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796561995.168177
+  },
+  {
+   "id": 34774,
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796563718.694628
+  },
+  {
+   "id": 35086,
+   "guild_id": 1574603839133192317,
+   "user_id": 1510196640177455227,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796576392.5818143
+  },
+  {
+   "id": 35095,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796576658.2519774
+  },
+  {
+   "id": 36038,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796650736.7183452
+  },
+  {
+   "id": 36187,
+   "guild_id": 1574603839133192317,
+   "user_id": 1480561396231049257,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796656860.9898937
+  },
+  {
+   "id": 36189,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796656930.0901425
+  },
+  {
+   "id": 36197,
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796657372.996575
+  },
+  {
+   "id": 36198,
+   "guild_id": 1574603839133192317,
+   "user_id": 1433650059043405959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796657429.4273355
+  },
+  {
+   "id": 36199,
+   "guild_id": 1574603839133192317,
+   "user_id": 1455143941765599345,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796657504.121948
+  },
+  {
+   "id": 36204,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796657870.4715064
+  },
+  {
+   "id": 36208,
+   "guild_id": 1574603839133192317,
+   "user_id": 1395369734891110562,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796658203.1617937
+  },
+  {
+   "id": 36221,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796659195.194114
+  },
+  {
+   "id": 36223,
+   "guild_id": 1574603839133192317,
+   "user_id": 1340198074387267634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796659358.191057
+  },
+  {
+   "id": 36226,
+   "guild_id": 1574603839133192317,
+   "user_id": 1306128596431142922,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796659635.206922
+  },
+  {
+   "id": 36228,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796659668.2780442
+  },
+  {
+   "id": 36235,
+   "guild_id": 1574603839133192317,
+   "user_id": 1335708405226147851,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660272.450183
+  },
+  {
+   "id": 36236,
+   "guild_id": 1574603839133192317,
+   "user_id": 1556600326617042959,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660322.6014745
+  },
+  {
+   "id": 36240,
+   "guild_id": 1574603839133192317,
+   "user_id": 1568832495808684113,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660422.588828
+  },
+  {
+   "id": 36242,
+   "guild_id": 1574603839133192317,
+   "user_id": 1421871623673348166,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660639.0605915
+  },
+  {
+   "id": 36245,
+   "guild_id": 1574603839133192317,
+   "user_id": 1574814744588714025,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660740.8797677
+  },
+  {
+   "id": 36246,
+   "guild_id": 1574603839133192317,
+   "user_id": 1500553516912218307,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660772.7688878
+  },
+  {
+   "id": 36248,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796660956.4439054
+  },
+  {
+   "id": 36276,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554679855571017841,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796663205.7565446
+  },
+  {
+   "id": 36294,
+   "guild_id": 1574603839133192317,
+   "user_id": 1525179370237333634,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796664760.192396
+  },
+  {
+   "id": 36338,
+   "guild_id": 1574603839133192317,
+   "user_id": 1554945105981603880,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796668696.841956
+  }
+ ],
+ "left_members": [
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1501125524142162020,
+   "name": "Hristogamer99alt (@hristogamer99alt)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796472365.5015867
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1429045231277309996,
+   "name": "shadownaruto",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796473317.71983
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1407634130799427614,
+   "name": "Sad_boy (@sad_boy06420)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796473654.6387706
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1433451073531547712,
+   "name": "R2 | HIMESHSAH艦 (@himeshsah1)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796475125.8085582
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1390582845524934707,
+   "name": "Kenchuzh (@kenchuzh_71361)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796475600.4929912
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1528461122863370488,
+   "name": "𝓣𝓱𝓮 𝓗𝓸𝓷𝓸𝓻𝓪𝓫𝓵𝓮 𝓞𝓷𝓮 (@gojo07719)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796476555.306862
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1484118861602357258,
+   "name": "𝓛𝓪𝔂𝓼_𝓬𝓱𝓲𝓹𝓼 (@sabtrades0714)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796477467.9213564
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1124333943836119050,
+   "name": "DANIEL (@dcfirefist)",
+   "roles": "[]",
+   "left_ts": 1796479279.460507
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1198666607996706926,
+   "name": "87 (@ministormz.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796486067.799858
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1517531174120194068,
+   "name": "FS_KING (@fsking123)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796489588.4132295
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1553963128964915243,
+   "name": "˙ᵕ˙ 𝙻𝚞𝚗𝚊 ♡ (@blexy0614)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498212.4501858
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1527006935365189770,
+   "name": "Buzzyy (@its.krisha382)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498217.8922281
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1574298164977205319,
+   "name": "Puxh (@puxh.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498227.9030635
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1531592823197929493,
+   "name": "Ofc (@ofc0627)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498241.9224098
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1574299065900994650,
+   "name": "Tussyythegoat (@tussyythegoat)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498253.7193847
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1551973264300056710,
+   "name": "Notanoob (@notanoob0710)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796498271.3262374
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1391635894045380619,
+   "name": "Geek (@f.w.st)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796499582.3649378
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1530870921748025346,
+   "name": "exuberant_hare_09800",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796535047.9189324
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1395061033260810425,
+   "name": "orange (@or_ange7)",
+   "roles": "[]",
+   "left_ts": 1796552361.3467066
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1540040229178572840,
+   "name": "Max (@lindii0486)",
+   "roles": "[]",
+   "left_ts": 1796553134.8426511
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1569005544088408084,
+   "name": "Cryto Adam (@.crytoadam)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796553753.2889013
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1523693478247272480,
+   "name": "𝚊𝚜𝚝𝚎𝚛𝚛! | dm for rebirths (@yoasternos.)",
+   "roles": "[]",
+   "left_ts": 1796554311.338321
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1446811055341834485,
+   "name": "𝐁𝐥𝐨𝐜𝐤𝐲𝐒𝐞𝐧𝐩𝐚𝐢 (@blockysenpai)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796555075.2494726
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1303380850599268383,
+   "name": "Shh.elenaa! (@ifeellikeasaprockyin2016)",
+   "roles": "[]",
+   "left_ts": 1796557055.7008355
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1388152291877457952,
+   "name": "Ṣ̌ČØŘPĮØ (@mxpingu.77)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796558230.8356316
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1390047546939801600,
+   "name": "Demon_slayer (@demon_slayer0942)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796558323.0774233
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1534711719295979680,
+   "name": "Sigma (@sigma_7877787)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796559291.8087165
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1554188839336153152,
+   "name": "Saadraza456_56 {limited} (@saadraza2alt)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796560239.2692778
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1551241205940097160,
+   "name": "V 0 1 D   ( 4.$ / 10$ ) (@v01d_unbeatable)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796560928.2324953
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1322570693346332867,
+   "name": "henu (@henu0475)",
+   "roles": "[]",
+   "left_ts": 1796562082.001212
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1508811755675979866,
+   "name": "NotJayz (@.notjayz.)",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796562160.447359
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1489972043616358426,
+   "name": "Idk man (@idkmanfrngl)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796562409.9191508
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1565930229740871812,
+   "name": "Knot (@knot04396)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796562418.7689397
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1420381619222478868,
+   "name": "Roger (@benson02602)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796565323.2601063
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1494824973204983898,
+   "name": "𓆩༺𝕭𝖑𝖚𝖊𝖇𝖎𝖗𝖉༻𓆪 (@skydelight.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796566704.9271705
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1472100187827732725,
+   "name": "! Hxdi (@exoticownee)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796569971.4452007
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1498021619031867614,
+   "name": "NYCUSA1912 (@nycusa1912_1)",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796570463.49859
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1552635357621657687,
+   "name": "Groot || CHECK BIO (@groot039783)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796571674.6695418
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1562052569738518569,
+   "name": "King (@good_trader1111111)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796577153.4977143
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1477465052356546613,
+   "name": "Tuff (@turtles1230321)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796583618.8260632
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1436769035831349410,
+   "name": "! dx (@egodx.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796610258.9376447
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1025289856097718272,
+   "name": "Elijahsto242 (@elijahsto242)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796630717.5095708
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1267018689958379520,
+   "name": "! draco (@hyypercubed_)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796641144.0024717
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1442160629753581642,
+   "name": "Flew (@isthatflew)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796643039.2809508
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1538194168575164427,
+   "name": "lost (@ironwolf_x1)",
+   "roles": "[]",
+   "left_ts": 1796646951.228244
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 932042489689423892,
+   "name": "KaydenPlayz (@kaydenplayz6)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796647481.527732
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1433103824138141758,
+   "name": "𝔻𝕒 𝕆𝔾 𝔹𝕦𝕣𝕞𝕦𝕜 (@burmuk_404)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796648040.7096171
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1540250746501730404,
+   "name": "KING H4R95 (@harshit031143)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796649650.4497278
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1388226846377644064,
+   "name": "mafioso Взлом Venus (@femibossi)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796651643.3334658
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1367440383142789182,
+   "name": "! ALONE LUFFY (@luffy014722)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796651978.2886674
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1270994349462913097,
+   "name": "𝓟𝓱𝓪𝓻𝓪𝓭𝓸𝔁 † (@m_xvoid)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796652280.1993682
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1533171184491958494,
+   "name": "Chinnadenh† (@chinnaden)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796654468.9383938
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1474849914063294711,
+   "name": "Goku (@nooblol980)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796654895.1894677
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1475893102588723385,
+   "name": "Kira (@kiradude890)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796657593.5606225
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1427152592454287422,
+   "name": "Mr_Dushman (@mrprasad001)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796657605.7062836
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1435312953464197121,
+   "name": "༶ Ⱬ₳ł₲₳₥ Ⱡ₳₭Ⱨ₳₦ł ༶ (@zaigamlakhani.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796657747.0989966
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1541107543357784084,
+   "name": "Iamaboy (@iamaboy108)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796657770.6412213
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1567886704738705578,
+   "name": "👾Known_Asdark👾 (@known_asdark.)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796658708.944434
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1547593887923708008,
+   "name": "Shan the first | lions (@shanjiv_raj)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796659472.4081357
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1432383610035376280,
+   "name": "Hardik (@hardik0100_)",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796659509.024364
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1028702007428657232,
+   "name": "💧𝓛𝓾𝓬𝓴𝔂 乂 𝒉𝒂𝒎𝒛𝒂  💧 (@hamzadz93100)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796659962.0911424
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1395369734891110562,
+   "name": "༻𝐴𝑈𝑅𝐴𝑀𝐴𝑁 ༺ツ (@ninja_fighter334)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660127.7914636
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1536277062434816040,
+   "name": "Muhammad jan (@muhammadjan0023)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660384.8705137
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1557343074957656134,
+   "name": "Olivia (@vaykuh33y)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660385.334279
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1547630268066824252,
+   "name": "Not_wajid (@wajid_z786)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660510.496879
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1454512274088657162,
+   "name": "Shem833 (@shem_og)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660590.155113
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1577746776138457209,
+   "name": "Affanthatonewguy☠️☠️ (@affanthatonewguy)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796660674.5094798
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1494619534957477999,
+   "name": "SH@DOW (@sabtrader_112233)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796661654.165349
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1491986887181861075,
+   "name": "Robloxfan123 (@robloxfan123.or)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796661906.6082313
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1406333261159989408,
+   "name": "𝒫𝒽𝒶𝓃𝓉ℴ𝓂 (@shadowvgamer)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796662009.6064825
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1417459815847956532,
+   "name": "TOKENS (@chillguy09726)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796662510.6176517
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1307609002212986953,
+   "name": "E3L_KING (Banana Gulper) (@azariah_fr)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796662959.5660694
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1459842241735557182,
+   "name": "R7han110 (@r7han_110)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796663036.198134
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1545477104769048737,
+   "name": "Mahendra (@mahendra1012)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796663507.3269753
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1101946260207980634,
+   "name": "Bh_nolliac (@bh_nolliac)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796666194.2662096
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1183342266111234080,
+   "name": "SpyderX Beanie (@itsbadbeanie)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796666332.4756448
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1397133301910736918,
+   "name": "NF|Trex (@nftrex0160)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796668368.2509024
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 544310649745047575,
+   "name": "1oqy",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796668785.4739368
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1519379670909321411,
+   "name": "ฅ^•ﻌ•^ฅ 𝑐ℎ𝑒𝑙𝑠𝑒𝑎𝑝𝑎𝑤𝑧 (@chelsea_0_)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796669657.1944454
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1409866180247814269,
+   "name": "IDK (@meinhukonpatanhi)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796671433.2416024
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1474552047654273145,
+   "name": "Patrick jane (@player1_2_8)",
+   "roles": "[1574603839158620332]",
+   "left_ts": 1796673089.4610064
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1546553227552497706,
+   "name": "r3alvale",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796682662.857224
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1127280144042700871,
+   "name": "Slaider097 (@slaider097_0001)",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796683459.9001882
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1537034992071217233,
+   "name": "𝕷𝕴𝕲𝕳𝕿 (@daksh_67130)",
+   "roles": "[1574603839133192325, 1574603839158620332]",
+   "left_ts": 1796693569.0625587
+  },
+  {
+   "guild_id": 1574603839133192317,
+   "user_id": 1558372370270392426,
+   "name": "𝕸21 (@__m21__)",
+   "roles": "[1574603839133192325, 1574603839133192326, 1574603839158620332]",
+   "left_ts": 1796696224.0398488
+  }
+ ],
+ "aura_log": [],
+ "transfer_log": []
+}

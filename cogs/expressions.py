@@ -1,7 +1,7 @@
 """$ae ($addemoji) and $as ($addsticker) - steal emojis / stickers from any message.
 
     reply to a message that has custom emojis  ->  $ae       (adds them to this server)
-    reply to a message that has a sticker      ->  $as [new name]
+    reply to a message that has a sticker      ->  $as [new name]   (or $ae -> adds the sticker as an emoji)
 
     NEW - images work too:
     $ae name  + attach an image / GIF          ->  that image becomes an emoji
@@ -9,11 +9,15 @@
     $as name  + attach an image / GIF, or reply to one  ->  that image becomes a sticker
     (needs Pillow - big images are shrunk to fit Discord's size limits automatically)
 
+    $ae + attach a .zip  (or reply to a message with a .zip)  ->  every image / GIF inside becomes an emoji (up to 100).
+    Look-alike emojis are skipped (duplicates inside the zip AND emojis this server already has).
+
     $ei [search | here | <emoji id>]  -> list animated emojis with their IDs (all servers you share with Kon), or look up one ID
 
-After adding, the message has two buttons: **Undo** (delete everything that command just added) and **Remove**
-(pick which of them to delete). Text versions:
+After adding, the message has three buttons: **Undo** (delete everything that command just added), **Remove**
+(pick which of them to delete) and **Rename** (pick one, type a new name). Text versions:
     $ae undo  |  $ae remove <:emoji:> or name ...        $as undo  |  $as remove <sticker name>
+    $ae rename <:emoji:> or name <new name>             $as rename <sticker name> <new name>
 """
 import asyncio
 import io
@@ -30,7 +34,7 @@ from core import emoji as emojis
 from core.config import BLURPLE
 from core.errors import VCError
 from core.icons import I, err, ok
-from core.ui import OwnedView, replied_message
+from core.ui import FieldsModal, OwnedView, replied_message
 
 log = logging.getLogger("kon.expressions")
 
@@ -49,6 +53,68 @@ async def download(url: str) -> bytes | None:
                 return await r.read()
     except (aiohttp.ClientError, asyncio.TimeoutError):
         return None
+
+
+def _is_image(data) -> bool:
+    if not data or data[:1] in (b"{", b"["):
+        return False
+    try:
+        from PIL import Image
+        Image.open(io.BytesIO(data)).verify()
+        return True
+    except Exception:
+        return False
+
+
+def _lottie_to_gif(raw: bytes) -> bytes | None:
+    """Render a Lottie json to an animated GIF (needs `rlottie-python`, optional)."""
+    try:
+        from rlottie_python import LottieAnimation
+    except Exception:
+        return None
+    try:
+        anim = LottieAnimation.from_data(raw.decode("utf-8", "ignore"))
+        total = anim.lottie_animation_get_totalframe()
+        fps = anim.lottie_animation_get_framerate() or 30
+        step = max(1, total // 40)
+        frames = [anim.render_pillow_frame(frame_num=i, width=128, height=128).convert("RGBA")
+                  for i in range(0, total, step)]
+        if not frames:
+            return None
+        buf = io.BytesIO()
+        frames[0].save(buf, format="GIF", save_all=True, append_images=frames[1:],
+                       duration=int(1000 / fps * step), loop=0, disposal=2, transparency=0)
+        return buf.getvalue()
+    except Exception:
+        return None
+
+
+async def sticker_image(st) -> bytes | None:
+    """Image bytes of any sticker (png / apng / gif / lottie). Tries several Discord URLs."""
+    sid = st.id
+    urls = [
+        f"https://media.discordapp.net/stickers/{sid}.png?size=320&passthrough=false",
+        f"https://media.discordapp.net/stickers/{sid}.png?size=320",
+        f"https://media.discordapp.net/stickers/{sid}.webp?size=320&animated=true",
+        f"https://cdn.discordapp.com/stickers/{sid}.png?size=320",
+        f"https://cdn.discordapp.com/stickers/{sid}.gif",
+        f"https://media.discordapp.net/stickers/{sid}.gif",
+    ]
+    try:
+        urls.insert(0, st.url)
+    except Exception:
+        pass
+    for u in urls:
+        if u.split("?")[0].endswith(".json"):
+            continue
+        data = await download(u)
+        if _is_image(data):
+            return data
+    # lottie: render the json ourselves if the library is installed
+    raw = await download(f"https://cdn.discordapp.com/stickers/{sid}.json")
+    if raw:
+        return await asyncio.to_thread(_lottie_to_gif, raw)
+    return None
 
 
 def safe_name(name: str, lo: int, hi: int) -> str:
@@ -155,6 +221,83 @@ async def gather_images(ctx: commands.Context, msg) -> list[tuple[str, bytes]]:
     return out
 
 
+MAX_ZIP_BYTES = 100 * 1024 * 1024      # the .zip itself
+MAX_ZIP_FILES = 100                    # images read from zip(s) per command
+MAX_ZIP_UNPACKED = 400 * 1024 * 1024   # zip-bomb guard
+DUP_DIST = 4                           # <= this many differing bits (of 64) = "looks the same"
+
+
+def extract_zip(data: bytes) -> tuple[list[tuple[str, bytes]], int]:
+    """-> ([(file name, bytes)], skipped). Reads only image files, ignores junk (__MACOSX, hidden files)."""
+    import zipfile
+    try:
+        zf = zipfile.ZipFile(io.BytesIO(data))
+    except zipfile.BadZipFile:
+        raise VCError("That zip is broken / not a real zip file.")
+    infos = [i for i in zf.infolist() if not i.is_dir() and i.filename.lower().endswith(IMG_EXT)
+             and not any(part.startswith((".", "__MACOSX")) for part in i.filename.split("/"))]
+    if sum(i.file_size for i in infos) > MAX_ZIP_UNPACKED:
+        raise VCError("That zip is too big once unpacked.")
+    infos.sort(key=lambda i: [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", i.filename)])
+    out, skipped = [], 0
+    for i in infos:
+        if i.file_size > MAX_SRC:
+            skipped += 1
+            continue
+        try:
+            with zf.open(i) as fh:
+                raw = fh.read(MAX_SRC + 1)
+        except Exception:                       # encrypted / corrupt entry
+            skipped += 1
+            continue
+        if len(raw) > MAX_SRC:
+            skipped += 1
+            continue
+        out.append((Path(i.filename).stem or "emoji", raw))
+    return out, skipped
+
+
+def image_sig(data: bytes) -> tuple[int, int]:
+    """Tiny perceptual fingerprint (dHash of the first + middle frame) - same-looking images get ~same fingerprint."""
+    from PIL import Image
+    img = Image.open(io.BytesIO(data))
+    n = getattr(img, "n_frames", 1)
+
+    def dh(idx: int) -> int:
+        try:
+            img.seek(idx)
+        except EOFError:
+            img.seek(0)
+        f = img.convert("RGBA")
+        bg = Image.new("RGBA", f.size, (128, 128, 128, 255))
+        bg.alpha_composite(f)
+        px = list(bg.convert("L").resize((9, 8), Image.LANCZOS).getdata())
+        bits = 0
+        for r in range(8):
+            for c in range(8):
+                bits = (bits << 1) | int(px[r * 9 + c] > px[r * 9 + c + 1])
+        return bits
+    return dh(0), dh(n // 2)
+
+
+def same_look(a: tuple[int, int], b: tuple[int, int]) -> bool:
+    return all(bin(x ^ y).count("1") <= DUP_DIST for x, y in zip(a, b))
+
+
+async def gather_zips(ctx: commands.Context, msg) -> list[tuple[str, bytes]]:
+    out = []
+    for m in (ctx.message, msg):
+        if m is None:
+            continue
+        for a in m.attachments:
+            if a.filename.lower().endswith(".zip") and a.size <= MAX_ZIP_BYTES:
+                try:
+                    out.append((a.filename, await a.read()))
+                except discord.HTTPException:
+                    pass
+    return out
+
+
 async def delete_items(items, reason: str) -> int:
     n = 0
     for it in items:
@@ -177,6 +320,7 @@ class UndoView(OwnedView):
         self.cog, self.ctx, self.kind, self.items, self.text = cog, ctx, kind, list(items), text
         self.undo_btn.emoji = I.e("refresh")
         self.remove_btn.emoji = I.e("minus")
+        self.rename_btn.emoji = I.e("edit")
 
     def alive(self):
         g = self.ctx.guild
@@ -220,6 +364,43 @@ class UndoView(OwnedView):
         view.add_item(sel)
         await interaction.response.send_message(f"Remove which {self.kind}s?", view=view, ephemeral=True)
 
+    @discord.ui.button(label="Rename", style=discord.ButtonStyle.primary)
+    async def rename_btn(self, interaction: discord.Interaction, _):
+        items = self.alive()[:25]
+        if not items:
+            return await interaction.response.send_message(err("Nothing left to rename."), ephemeral=True)
+        if len(items) == 1:
+            return await interaction.response.send_modal(self.rename_modal(items[0]))
+        opts = [discord.SelectOption(label=i.name[:100], value=str(i.id),
+                                     emoji=i if self.kind == "emoji" else None) for i in items]
+        view = discord.ui.View(timeout=120)
+        sel = discord.ui.Select(placeholder=f"Select the {self.kind} to rename...", options=opts)
+
+        async def picked(i: discord.Interaction):
+            chosen = next((x for x in items if x.id == int(sel.values[0])), None)
+            if chosen is None:
+                return await i.response.send_message(err("That one is gone."), ephemeral=True)
+            await i.response.send_modal(self.rename_modal(chosen))
+        sel.callback = picked
+        view.add_item(sel)
+        await interaction.response.send_message(f"Rename which {self.kind}?", view=view, ephemeral=True)
+
+    def rename_modal(self, item) -> FieldsModal:
+        hi = 32 if self.kind == "emoji" else 30
+
+        async def done(i: discord.Interaction, v):
+            old = item.name
+            new = await self.cog.rename_item(self.ctx.guild, self.kind, item, v[0], f"rename by {i.user} ({i.user.id})")
+            await i.response.send_message(ok(f"Renamed **{old}** to **{new.name}**."), ephemeral=True)
+            self.items = [new if x.id == new.id else x for x in self.items]
+            self.text = self.text.replace(f":{old}:", f":{new.name}:").replace(f"**{old}**", f"**{new.name}**")
+            if self.message:
+                try:
+                    await self.message.edit(content=self.text)
+                except discord.HTTPException:
+                    pass
+        return FieldsModal(f"Rename {self.kind}"[:45], [("New name", item.name, hi, True)], done)
+
     async def on_timeout(self):
         if self.message:
             try:
@@ -261,6 +442,7 @@ class Expressions(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
         self.last: dict[tuple, list] = {}        # (guild id, "emoji" / "sticker") -> what the last command added
+        self.sig_cache: dict[int, tuple | None] = {}   # emoji id -> fingerprint (for the zip duplicate check)
 
     async def text_remove(self, ctx: commands.Context, kind: str, words: str, undo: bool):
         """$ae undo / $ae remove ... / $as undo / $as remove ..."""
@@ -283,6 +465,127 @@ class Expressions(commands.Cog):
         self.last.pop((ctx.guild.id, kind), None) if undo else None
         await ctx.reply(ok(f"{'Undone. ' if undo else ''}Removed **{n}** {kind}{'s' if n != 1 else ''}."), mention_author=False)
 
+    async def rename_item(self, guild: discord.Guild, kind: str, item, new_name: str, reason: str):
+        """Rename one emoji / sticker of this server. Returns the updated object."""
+        name = safe_name(new_name.strip().strip(":"), 2, 32 if kind == "emoji" else 30)
+        try:
+            new = await item.edit(name=name, reason=reason)
+        except discord.Forbidden:
+            raise VCError("I need **Manage Expressions** to rename that.")
+        except discord.HTTPException as e:
+            raise VCError(f"Discord said no: {e.text or 'rename failed'}")
+        for key in ((guild.id, kind),):                                # keep the "last added" list ($ae undo) pointing at the new object
+            self.last[key] = [new if x.id == item.id else x for x in self.last.get(key, [])]
+        return new if new is not None else item
+
+    async def text_rename(self, ctx: commands.Context, kind: str, words: str):
+        """$ae rename <:emoji:> or name <new name>   |   $as rename <sticker name> <new name>"""
+        pool = ctx.guild.emojis if kind == "emoji" else ctx.guild.stickers
+        cmd = "ae" if kind == "emoji" else "as"
+        parts = words.split()
+        usage = f"Use `${cmd} rename " + ("<emoji or name> <new name>`" if kind == "emoji" else "<sticker name> <new name>`")
+        if len(parts) < 2:
+            raise VCError(usage)
+        m = CUSTOM.fullmatch(parts[0])
+        target = next((e for e in pool if (e.id == int(m.group(3)) if m else e.name.lower() == parts[0].lower().strip(":"))), None)
+        if target is None:
+            raise VCError(f"That {kind} isn't in this server.\n{usage}")
+        old = target.name
+        new = await self.rename_item(ctx.guild, kind, target, parts[1], f"${cmd} rename by {ctx.author} ({ctx.author.id})")
+        await ctx.reply(ok(f"Renamed **{old}** to **{new.name}**" + (f" {new}" if kind == "emoji" else "") + "."), mention_author=False)
+
+    async def existing_sigs(self, guild: discord.Guild) -> list[tuple[int, int]]:
+        """Fingerprints of every emoji the server already has (cached)."""
+        sem = asyncio.Semaphore(8)
+
+        async def one(e: discord.Emoji):
+            if e.id in self.sig_cache:
+                return
+            async with sem:
+                data = await download(f"https://cdn.discordapp.com/emojis/{e.id}.{'gif' if e.animated else 'png'}?size=64")
+            try:
+                self.sig_cache[e.id] = await asyncio.to_thread(image_sig, data) if data else None
+            except Exception:
+                self.sig_cache[e.id] = None
+        await asyncio.gather(*(one(e) for e in guild.emojis))
+        return [self.sig_cache[e.id] for e in guild.emojis if self.sig_cache.get(e.id)]
+
+    async def add_zip(self, ctx, zips, added, added_obj, failed) -> list[str]:
+        """Add every image of the zip(s) as emojis, skipping look-alikes. Returns extra info lines."""
+        info = []
+        files, skipped = [], 0
+        for zname, zdata in zips:
+            try:
+                got, sk = await asyncio.to_thread(extract_zip, zdata)
+            except VCError as e:
+                failed.append(f"`{zname}` - {e}")
+                continue
+            files += got
+            skipped += sk
+        if not files and not failed:
+            failed.append("No images in the zip.")
+        if len(files) > MAX_ZIP_FILES:
+            info.append(f"Only the first **{MAX_ZIP_FILES}** of **{len(files)}** images used.")
+            files = files[:MAX_ZIP_FILES]
+        if skipped:
+            info.append(f"Skipped **{skipped}** bad file{'s' if skipped != 1 else ''}.")
+        if not files:
+            return info
+
+        guild = ctx.guild
+        prog = await ctx.reply(f"{I.s('hourglass')} Checking **{len(files)}** images for duplicates...", mention_author=False)
+        seen = await self.existing_sigs(guild)
+        anim_free = guild.emoji_limit - sum(1 for e in guild.emojis if e.animated)
+        stat_free = guild.emoji_limit - sum(1 for e in guild.emojis if not e.animated)
+        dupes, full = [], []
+        for n, (fname, raw) in enumerate(files, 1):
+            if n % 8 == 0:
+                try:
+                    await prog.edit(content=f"{I.s('hourglass')} Adding... **{n}/{len(files)}** (added {len(added_obj)})")
+                except discord.HTTPException:
+                    pass
+            try:
+                sig = await asyncio.to_thread(image_sig, raw)
+            except Exception:
+                failed.append(f"`{fname}` - not an image I can read")
+                continue
+            if any(same_look(sig, o) for o in seen):
+                dupes.append(fname)
+                continue
+            try:
+                data, ext = await asyncio.to_thread(fit_image, raw, EMOJI_LIMIT, (128, 96, 64), False)
+            except VCError as e:
+                failed.append(f"`{fname}` - {e}")
+                continue
+            if (anim_free if ext == "gif" else stat_free) <= 0:
+                full.append(fname)
+                continue
+            try:
+                emoji = await guild.create_custom_emoji(
+                    name=safe_name(fname, 2, 32), image=data, reason=f"$ae zip by {ctx.author} ({ctx.author.id})")
+            except discord.HTTPException as e:
+                failed.append(f"`{fname}` - {e.text or 'failed'}")
+                continue
+            seen.append(sig)
+            self.sig_cache[emoji.id] = sig
+            added.append(str(emoji))
+            added_obj.append(emoji)
+            if emoji.animated:
+                anim_free -= 1
+            else:
+                stat_free -= 1
+            await asyncio.sleep(0.4)
+        try:
+            await prog.delete()
+        except discord.HTTPException:
+            pass
+        if dupes:
+            shown = ", ".join(f"`{d}`" for d in dupes[:10]) + (f" +{len(dupes) - 10} more" if len(dupes) > 10 else "")
+            info.append(f"Skipped **{len(dupes)}** duplicate{'s' if len(dupes) != 1 else ''}: {shown}")
+        if full:
+            info.append(f"No free slots - **{len(full)}** not added.")
+        return info
+
     @staticmethod
     def check_perms(ctx: commands.Context):
         me = ctx.guild.me.guild_permissions
@@ -299,6 +602,8 @@ class Expressions(commands.Cog):
         head, _, rest = text.strip().partition(" ")
         if head.lower() in ("undo", "remove", "delete", "del"):
             return await self.text_remove(ctx, "emoji", rest, undo=head.lower() == "undo")
+        if head.lower() in ("rename", "rn"):
+            return await self.text_rename(ctx, "emoji", rest)
         found: dict[int, tuple[str, bool]] = {}              # id -> (name, animated)
         sources = [text]
         msg = await replied_message(ctx)
@@ -313,8 +618,11 @@ class Expressions(commands.Cog):
             for anim, name, eid in CUSTOM.findall(src or ""):
                 found.setdefault(int(eid), (name, bool(anim)))
         images = await gather_images(ctx, msg)
-        if not found and not images:
-            raise VCError("No emoji or image found. Reply to a message with emojis / an image, or attach an image: `$ae name`.")
+        zips = await gather_zips(ctx, msg)
+        stickers = list(msg.stickers) if msg is not None else []
+        stickers = stickers or list(ctx.message.stickers)
+        if not found and not images and not zips and not stickers:
+            raise VCError("Nothing to add.")
         todo = list(found.items())[:MAX_EMOJIS]
 
         added, failed, added_obj = [], [], []
@@ -340,9 +648,34 @@ class Expressions(commands.Cog):
                 except discord.HTTPException as e:
                     failed.append(f"`{name}` - {e.text or 'failed'}")
                     if e.code == 30008:                       # no free emoji slots left
-                        failed.append("This server has no free emoji slots left.")
+                        failed.append("No emoji slots left.")
                         break
                 await asyncio.sleep(0.4)
+
+        # ---- stickers -> emoji (any sticker can be added in emoji form) ----
+        if stickers:
+            sbase = [w for w in text.split() if not CUSTOM.fullmatch(w)]
+            async with ctx.typing():
+                for n, st in enumerate(stickers[:MAX_EMOJIS]):
+                    label = sbase[0] if (sbase and len(stickers) == 1) else st.name
+                    raw = await sticker_image(st)
+                    if not raw:
+                        failed.append(f"`{st.name}` - couldn't get this sticker")
+                        continue
+                    try:
+                        data, _ext = await asyncio.to_thread(fit_image, raw, EMOJI_LIMIT, (128, 96, 64), False)
+                        emoji = await ctx.guild.create_custom_emoji(
+                            name=safe_name(label, 2, 32), image=data,
+                            reason=f"$ae sticker by {ctx.author} ({ctx.author.id})")
+                        added.append(str(emoji))
+                        added_obj.append(emoji)
+                    except VCError as e:
+                        failed.append(f"`{st.name}` - {e}")
+                    except discord.HTTPException as e:
+                        failed.append(f"`{st.name}` - {e.text or 'failed'}")
+                        if e.code == 30008:
+                            break
+                    await asyncio.sleep(0.4)
 
         # ---- images (attached to the command or in the message you replied to) ----
         words = [w for w in text.split() if not CUSTOM.fullmatch(w)]
@@ -361,22 +694,41 @@ class Expressions(commands.Cog):
                 except discord.HTTPException as e:
                     failed.append(f"`{label}` - {e.text or 'failed'}")
                     if e.code == 30008:
-                        failed.append("This server has no free emoji slots left.")
+                        failed.append("No emoji slots left.")
                         break
                 await asyncio.sleep(0.4)
 
-        lines = []
+        info = []
+        if zips:
+            info = await self.add_zip(ctx, zips, added, added_obj, failed)
+
+        lines, overflow = [], []
         if added:
-            lines.append(ok(f"Added **{len(added)}** emoji{'s' if len(added) != 1 else ''}: {' '.join(added)}"))
+            head = f"Added **{len(added)}** emoji{'s' if len(added) != 1 else ''}"
+            if len(head) + len(" ".join(added)) > 1500:             # too long for one message -> list them after
+                lines.append(ok(head + "."))
+                cur = ""
+                for a in added:
+                    if len(cur) + len(a) + 1 > 1900:
+                        overflow.append(cur)
+                        cur = ""
+                    cur += a + " "
+                overflow.append(cur)
+            else:
+                lines.append(ok(f"{head}: {' '.join(added)}"))
+        lines += info
         if failed:
-            lines.append(err("Couldn't add:\n" + "\n".join(f"· {f}" for f in failed)))
-        text_out = "\n".join(lines)
+            shown = failed[:12] + ([f"...and {len(failed) - 12} more"] if len(failed) > 12 else [])
+            lines.append(err("\n".join(shown)))
+        text_out = "\n".join(lines)[:2000]
         if added_obj:
             self.last[(ctx.guild.id, "emoji")] = added_obj
             view = UndoView(self, ctx, "emoji", added_obj, text_out)
             view.message = await ctx.reply(text_out, mention_author=False, view=view)
         else:
             await ctx.reply(text_out, mention_author=False)
+        for chunk in overflow:
+            await ctx.send(chunk)
 
     # ---------- $as ----------
     @commands.command(name="addsticker", aliases=["as"])
@@ -388,19 +740,21 @@ class Expressions(commands.Cog):
         head, _, rest = name.strip().partition(" ")
         if head.lower() in ("undo", "remove", "delete", "del"):
             return await self.text_remove(ctx, "sticker", rest, undo=head.lower() == "undo")
+        if head.lower() in ("rename", "rn"):
+            return await self.text_rename(ctx, "sticker", rest)
         msg = await replied_message(ctx)
         stickers = list(msg.stickers) if msg is not None else []
         stickers = stickers or list(ctx.message.stickers)
         images = [] if stickers else await gather_images(ctx, msg)
         if not stickers and not images:
-            raise VCError("No sticker or image found. Reply to a sticker / image, or attach an image: `$as name`.")
+            raise VCError("Nothing to add.")
 
         added, failed = [], []
         async with ctx.typing():
             for st in stickers[:3]:
                 label = st.name
                 if st.format is discord.StickerFormatType.lottie:
-                    failed.append(f"`{label}` - Lottie stickers can't be added (Discord only allows this for partnered servers)")
+                    failed.append(f"`{label}` - animated lottie sticker can't be added")
                     continue
                 data = await download(st.url)
                 if data is None:
@@ -451,7 +805,7 @@ class Expressions(commands.Cog):
         if added:
             lines.append(ok("Added sticker " + ", ".join(f"**{s.name}**" for s in added) + "."))
         if failed:
-            lines.append(err("Couldn't add:\n" + "\n".join(f"· {f}" for f in failed)))
+            lines.append(err("\n".join(failed)))
         text_out = "\n".join(lines)
         if added:
             self.last[(ctx.guild.id, "sticker")] = list(added)

@@ -1,4 +1,5 @@
-"""Point system: chat + voice points, $profile, leaderboard, $point config, badges."""
+"""Soul system: chat + voice souls, $profile, soul leaderboard, $souls config, badges."""
+import logging
 import re
 import time
 from typing import Optional
@@ -9,8 +10,10 @@ from discord.ext import commands, tasks
 
 from core.config import BLURPLE, BRAND, PREFIX
 from core.errors import VCError
-from core.icons import I, err, ok
-from core.ui import FieldsModal, OwnedView, parse_int
+from core.icons import FALLBACK, I, err, ok
+from core.ui import FieldsModal, MemberOrID, OwnedView, parse_int
+
+log = logging.getLogger("kon.points")
 
 DEFAULTS = {
     "chat_enabled": True, "chat_msgs": 50, "chat_points": 1, "chat_everywhere": True,
@@ -54,6 +57,79 @@ def show_badge(name: str) -> str:
     return name if "<" in name else f"**{name}**"      # emojis render best without bold markers
 
 
+_CUSTOM_EMOJI = re.compile(r"<(a?):(\w+):(\d+)>")
+
+
+def badge_option(name: str, idx: int) -> discord.SelectOption:
+    """A badge as a dropdown option: a custom emoji becomes the option's icon, the rest is the label."""
+    m = _CUSTOM_EMOJI.search(name)
+    icon = None
+    label = name
+    if m:
+        icon = discord.PartialEmoji(name=m.group(2), id=int(m.group(3)), animated=bool(m.group(1)))
+        label = _CUSTOM_EMOJI.sub("", name).strip() or m.group(2)
+    return discord.SelectOption(label=label[:100] or "badge", value=str(idx), emoji=icon)
+
+
+class BadgeRemoveView(OwnedView):
+    """$badge remove @user -> pick a badge in the menu and it is removed right away."""
+    PER = 25
+
+    def __init__(self, cog, invoker: discord.Member, member: discord.Member):
+        super().__init__(invoker.id, timeout=180)
+        self.cog, self.guild, self.member = cog, invoker.guild, member
+        self.page = 0
+        self.badges: list = []
+        self.render()
+
+    def embed(self, note: str = "") -> discord.Embed:
+        e = discord.Embed(color=BRAND, title=f"{I.s('trophy')} Remove a badge",
+                          description=f"Pick the badge to remove from {self.member.mention}.\n\n" +
+                                      (", ".join(self.badges) if self.badges else "*No badges left.*"))
+        if note:
+            e.add_field(name="Done", value=note[:1000], inline=False)
+        return e
+
+    def render(self):
+        self.clear_items()
+        self.badges = self.cog.db.badges(self.guild.id, self.member.id)
+        pages = max(1, -(-len(self.badges) // self.PER))
+        self.page = max(0, min(self.page, pages - 1))
+        if not self.badges:
+            return
+        start = self.page * self.PER
+        chunk = self.badges[start:start + self.PER]
+        sel = discord.ui.Select(placeholder="Select a badge to remove...", row=0,
+                                options=[badge_option(b, start + i) for i, b in enumerate(chunk)])
+        sel.callback = self.picked
+        self.add_item(sel)
+        if pages > 1:
+            for label, step in (("Previous", -1), ("Next", 1)):
+                b = discord.ui.Button(label=label, style=discord.ButtonStyle.secondary, row=1,
+                                      disabled=(self.page + step < 0 or self.page + step >= pages))
+                b.callback = (lambda i, st=step: self.turn(i, st))
+                self.add_item(b)
+
+    async def turn(self, interaction: discord.Interaction, step: int):
+        self.page += step
+        self.render()
+        await interaction.response.edit_message(embed=self.embed(), view=self)
+
+    async def picked(self, interaction: discord.Interaction):
+        idx = int(interaction.data["values"][0])
+        if idx >= len(self.badges):
+            self.render()
+            return await interaction.response.edit_message(embed=self.embed("That list changed - pick again."), view=self)
+        name = self.badges[idx]
+        gone = self.cog.db.remove_badge(self.guild.id, self.member.id, name)
+        self.render()
+        note = f"Removed {show_badge(name)}." if gone else "They no longer have that badge."
+        if not self.badges:
+            self.stop()
+            return await interaction.response.edit_message(embed=self.embed(note), view=None)
+        await interaction.response.edit_message(embed=self.embed(note), view=self)
+
+
 def onoff(v: bool) -> str:
     return "ON" if v else "OFF"
 
@@ -91,7 +167,7 @@ def fmt_channels(guild: discord.Guild, ids: list, limit: int = 15) -> str:
 
 
 class PointConfigView(OwnedView):
-    """Two pages: Main (rules + switches) and Channels (where points count / don't count)."""
+    """Two pages: Main (rules + switches) and Channels (where souls count / don't count)."""
 
     def __init__(self, cog: "Points", invoker: discord.Member):
         super().__init__(invoker.id, timeout=600)
@@ -110,28 +186,28 @@ class PointConfigView(OwnedView):
     def embed_main(self) -> discord.Embed:
         c = self.cfg
         off = len(c["disabled_channels"]) + len(c["vc_disabled_channels"])
-        return discord.Embed(title=f"{I.s('settings')} Point Configuration", color=BRAND, description=(
-            f"{I.s('message')} **Chat {onoff(c['chat_enabled'])}** · {c['chat_msgs']} msgs = {c['chat_points']} pt · "
+        return discord.Embed(title=f"{I.s('settings')} Soul Configuration", color=BRAND, description=(
+            f"{I.s('message')} **Chat {onoff(c['chat_enabled'])}** · {c['chat_msgs']} msgs = {c['chat_points']} soul · "
             f"cooldown {c['cooldown']}s · everywhere {onoff(c['chat_everywhere'])}\n"
-            f"{I.s('mic')} **Voice {onoff(c['vc_enabled'])}** · {c['vc_mins']} min = {c['vc_points']} pt · "
+            f"{I.s('mic')} **Voice {onoff(c['vc_enabled'])}** · {c['vc_mins']} min = {c['vc_points']} soul · "
             f"needs 2+ people {onoff(c['vc_need_others'])} · only when mic off/deaf {onoff(c['vc_need_muted'])}\n"
-            f"{I.s('lock')} Points off in **{off}** channel(s) · custom rules **{len(c['channel_rules'])}**"))
+            f"{I.s('lock')} Souls off in **{off}** channel(s) · custom rules **{len(c['channel_rules'])}**"))
 
     def embed_channels(self) -> discord.Embed:
         c, g = self.cfg, self.guild
         everywhere = c["chat_everywhere"]
-        e = discord.Embed(title=f"{I.s('lock')} Point Channels", color=BLURPLE, description=(
+        e = discord.Embed(title=f"{I.s('lock')} Soul Channels", color=BLURPLE, description=(
             f"**Mode:** " + ("Count **everywhere** except the disabled channels" if everywhere
                              else "Count **only** in the enabled channels + channels with a rule")
             + "\nA category covers every channel inside it."))
-        e.add_field(name=f"{I.s('cross')} Chat points OFF in", inline=False, value=fmt_channels(g, c["disabled_channels"]))
+        e.add_field(name=f"{I.s('cross')} Chat souls OFF in", inline=False, value=fmt_channels(g, c["disabled_channels"]))
         if not everywhere:
-            e.add_field(name=f"{I.s('check')} Chat points ON in", inline=False, value=fmt_channels(g, c["enabled_channels"]))
-        e.add_field(name=f"{I.s('mute')} Voice points OFF in", inline=False, value=fmt_channels(g, c["vc_disabled_channels"]))
-        rules = [f"<#{cid}> · **{r['msgs']}** msgs = **{r['points']}** pt" for cid, r in c["channel_rules"].items()]
+            e.add_field(name=f"{I.s('check')} Chat souls ON in", inline=False, value=fmt_channels(g, c["enabled_channels"]))
+        e.add_field(name=f"{I.s('mute')} Voice souls OFF in", inline=False, value=fmt_channels(g, c["vc_disabled_channels"]))
+        rules = [f"<#{cid}> · **{r['msgs']}** msgs = **{r['points']}** soul" for cid, r in c["channel_rules"].items()]
         e.add_field(name=f"{I.s('tag')} Custom rules", inline=False,
                     value="\n".join(rules[:10]) + (f"\n+{len(rules) - 10} more" if len(rules) > 10 else "") if rules else "*none*")
-        e.set_footer(text="Un-select a channel to turn its points back on.")
+        e.set_footer(text="Un-select a channel to turn its souls back on.")
         return e
 
     # ----- components -----
@@ -176,12 +252,12 @@ class PointConfigView(OwnedView):
             self._btn("Channels", "lock", self.go_channels, 3, discord.ButtonStyle.primary)
             self._btn("Close", "cross", self.close, 3)
         else:
-            self._select("disabled_channels", "Chat points OFF in... (pick channels / categories)", TEXT_TYPES, 0)
+            self._select("disabled_channels", "Chat souls OFF in... (pick channels / categories)", TEXT_TYPES, 0)
             row = 1
             if not c["chat_everywhere"]:
-                self._select("enabled_channels", "Chat points ON in... (pick channels / categories)", TEXT_TYPES, row)
+                self._select("enabled_channels", "Chat souls ON in... (pick channels / categories)", TEXT_TYPES, row)
                 row += 1
-            self._select("vc_disabled_channels", "Voice points OFF in... (voice channels / categories)", VOICE_TYPES, row)
+            self._select("vc_disabled_channels", "Voice souls OFF in... (voice channels / categories)", VOICE_TYPES, row)
             self._btn("Mode: everywhere" if c["chat_everywhere"] else "Mode: only enabled", "link", self.t_everywhere, 3,
                       discord.ButtonStyle.success if c["chat_everywhere"] else discord.ButtonStyle.primary)
             self._btn("Add Rule", "plus", self.add_rule, 3)
@@ -217,22 +293,22 @@ class PointConfigView(OwnedView):
 
         async def cb(i, v):
             c["chat_msgs"] = parse_int(v[0], 1, 100000, "Messages")
-            c["chat_points"] = parse_int(v[1], 1, 1000, "Points")
+            c["chat_points"] = parse_int(v[1], 1, 1000, "Souls")
             self.save()
             await self.push(i)
         await interaction.response.send_modal(FieldsModal("Chat Rule", [
-            ("Messages needed", str(c["chat_msgs"]), 6, True), ("Points awarded", str(c["chat_points"]), 4, True)], cb))
+            ("Messages needed", str(c["chat_msgs"]), 6, True), ("Souls awarded", str(c["chat_points"]), 4, True)], cb))
 
     async def vc_rule(self, interaction):
         c = self.cfg
 
         async def cb(i, v):
             c["vc_mins"] = parse_int(v[0], 1, 10000, "Minutes")
-            c["vc_points"] = parse_int(v[1], 1, 1000, "Points")
+            c["vc_points"] = parse_int(v[1], 1, 1000, "Souls")
             self.save()
             await self.push(i)
         await interaction.response.send_modal(FieldsModal("Voice Rule", [
-            ("Minutes in VC needed", str(c["vc_mins"]), 5, True), ("Points awarded", str(c["vc_points"]), 4, True)], cb))
+            ("Minutes in VC needed", str(c["vc_mins"]), 5, True), ("Souls awarded", str(c["vc_points"]), 4, True)], cb))
 
     async def cooldown(self, interaction):
         c = self.cfg
@@ -257,13 +333,13 @@ class PointConfigView(OwnedView):
 
             async def cb(i2, v):
                 self.cfg["channel_rules"][cid] = {"msgs": parse_int(v[0], 1, 100000, "Messages"),
-                                                  "points": parse_int(v[1], 1, 1000, "Points")}
+                                                  "points": parse_int(v[1], 1, 1000, "Souls")}
                 self.save()
                 await i2.response.send_message(ok(f"Rule saved for <#{cid}>."), ephemeral=True)
                 await self.refresh_message()
             cur = self.cfg["channel_rules"].get(cid, {"msgs": self.cfg["chat_msgs"], "points": self.cfg["chat_points"]})
             await i.response.send_modal(FieldsModal(f"Rule: #{ch.name}"[:45], [
-                ("Messages needed", str(cur["msgs"]), 6, True), ("Points awarded", str(cur["points"]), 4, True)], cb))
+                ("Messages needed", str(cur["msgs"]), 6, True), ("Souls awarded", str(cur["points"]), 4, True)], cb))
         sel.callback = picked
         view.add_item(sel)
         await interaction.response.send_message("Pick a channel:", view=view, ephemeral=True)
@@ -314,11 +390,11 @@ LB_PER_PAGE = 10
 LB_LINE = "───⬢⬡⬢──────⬢⬡⬢──────⬢⬡⬢───"          # divider like the Ordinal leaderboard
 LB_STATS = {                                       # key: (title, unit, icon name)
     "messages": ("Messages Leaderboard", "Messages", "message"),
-    "points": ("Points Leaderboard", "Points", "coins"),
+    "points": ("Soul Leaderboard", "Souls", "ghost"),
     "voice": ("Voice Leaderboard", "Hours", "headset"),
 }
 LB_ALIASES = {"msg": "messages", "msgs": "messages", "message": "messages", "chat": "messages", "messages": "messages",
-              "point": "points", "pts": "points", "points": "points",
+              "point": "points", "pts": "points", "points": "points", "soul": "points", "souls": "points",
               "vc": "voice", "voice": "voice", "hours": "voice", "hour": "voice"}
 
 
@@ -338,7 +414,7 @@ class LbStatSelect(discord.ui.Select):
 
 
 class LeaderboardView(OwnedView):
-    """Ordinal-style leaderboard: 10 per page, Previous / Find Me / Next, a select for Messages / Points / Voice."""
+    """Ordinal-style leaderboard: 10 per page, Previous / Find Me / Next, a select for Messages / Souls / Voice."""
 
     def __init__(self, cog, ctx: commands.Context, stat: str = "points"):
         super().__init__(ctx.author.id, timeout=300)
@@ -362,6 +438,13 @@ class LeaderboardView(OwnedView):
             return f"{r['vc_total'] / 3600:,.1f}"
         return f"{r['points' if stat == 'points' else 'chat_total']:,}"
 
+    def plain(self):
+        """Safe look (unicode icons only) - used when Discord refuses the custom-emoji version."""
+        self.safe = True
+        self.prev.emoji, self.mine.emoji, self.next.emoji = "◀️", "🎯", "▶️"
+        for o, ic in zip(self.select.options, LB_STATS.values()):
+            o.emoji = FALLBACK.get(ic[2])
+
     def embed(self) -> discord.Embed:
         title, unit, icon = LB_STATS[self.stat]
         rows = self.cog.db.lb_rows(self.guild.id, self.stat, LB_PER_PAGE, self.page * LB_PER_PAGE)
@@ -371,7 +454,8 @@ class LeaderboardView(OwnedView):
             lines.append(f"**{line}**" if r["user_id"] == self.author.id else line)
         if not rows:
             lines.append("Nobody on the board yet.")
-        e = discord.Embed(title=f"{I.s('trophy')} ∫ {title}", color=BRAND, description="\n".join(lines))
+        trophy = "🏆" if getattr(self, "safe", False) else I.s("trophy")
+        e = discord.Embed(title=f"{trophy} ∫ {title}", color=BRAND, description="\n".join(lines))
         e.set_footer(text=f"Page {self.page + 1}/{self.pages} • ∫ Kon")
         return e
 
@@ -508,7 +592,7 @@ class Points(commands.Cog):
         self._tick_at = time.monotonic()
 
     # ---------- profile ----------
-    @commands.hybrid_command(name="profile", aliases=['stats', 'pf'], description="View your points, chat and VC progress")
+    @commands.hybrid_command(name="profile", aliases=['stats', 'pf'], description="View your souls, chat and VC progress")
     @app_commands.describe(member="Member to look at (default: you)")
     @commands.guild_only()
     async def profile(self, ctx: commands.Context, member: Optional[discord.Member] = None):
@@ -519,7 +603,7 @@ class Points(commands.Cog):
         badges = self.db.badges(gid, member.id)
         embed = discord.Embed(
             description=(
-                f"{I.s('heart')} **Points:** {u['points']}\n"
+                f"{I.s('heart')} **Souls:** {u['points']}\n"
                 f"{I.s('message')} **Chat Progress:** {u['chat_progress']}/{c['chat_msgs']} msgs\n"
                 f"{I.s('mic')} **VC Progress:** {u['vc_progress'] // 60}/{c['vc_mins']} mins\n\n"
                 f"**Badges:** {', '.join(badges) if badges else 'None'}"),
@@ -530,10 +614,10 @@ class Points(commands.Cog):
         await ctx.reply(embed=embed, mention_author=False)
 
     # ---------- leaderboard ----------
-    @commands.hybrid_command(name="leaderboard", aliases=["lb", "top"], description="Leaderboard: points (default), messages or voice hours")
-    @app_commands.describe(stat="points (default), messages or voice")
+    @commands.hybrid_command(name="leaderboard", aliases=["lb", "top"], description="Leaderboard: souls (default), messages or voice hours")
+    @app_commands.describe(stat="souls (default), messages or voice")
     @app_commands.choices(stat=[app_commands.Choice(name="Messages", value="messages"),
-                                app_commands.Choice(name="Points", value="points"),
+                                app_commands.Choice(name="Souls", value="points"),
                                 app_commands.Choice(name="Voice hours", value="voice")])
     @commands.guild_only()
     async def leaderboard(self, ctx: commands.Context, stat: str = "points"):
@@ -543,29 +627,38 @@ class Points(commands.Cog):
         if self.db.lb_count(ctx.guild.id, stat) == 0:
             raise VCError("Nobody is on that leaderboard yet. Start chatting!")
         view = LeaderboardView(self, ctx, stat)
-        view.message = await ctx.reply(embed=view.embed(), view=view, mention_author=False,
-                                       allowed_mentions=discord.AllowedMentions.none())
+        kw = dict(mention_author=False, allowed_mentions=discord.AllowedMentions.none())
+        try:
+            view.message = await ctx.reply(embed=view.embed(), view=view, **kw)
+        except discord.HTTPException as e:         # Discord refused something (custom emoji / reply target) - never leave $lb dead
+            log.warning("$lb rejected (%s / code %s): %s - retrying with plain icons", e.status, e.code, e.text)
+            view.plain()
+            try:
+                view.message = await ctx.reply(embed=view.embed(), view=view, **kw)
+            except discord.HTTPException as e2:
+                log.warning("$lb plain retry rejected (%s / code %s): %s - sending without the reply link", e2.status, e2.code, e2.text)
+                view.message = await ctx.channel.send(embed=view.embed(), view=view, allowed_mentions=discord.AllowedMentions.none())
 
     # ---------- $point (admin) ----------
-    @commands.group(name="point", hidden=True, invoke_without_command=True)
+    @commands.group(name="point", aliases=["soul", "souls", "points"], hidden=True, invoke_without_command=True)
     @commands.has_permissions(manage_guild=True)
     @commands.guild_only()
     async def point(self, ctx: commands.Context):
         """Admin: config / add / remove / set / reset."""
-        await ctx.reply(f"{I.s('settings')} `{PREFIX}point config` · `enable` · `disable` · `add` · `remove` · `set` · `reset`",
+        await ctx.reply(f"{I.s('settings')} `{PREFIX}souls config` · `enable` · `disable` · `add` · `remove` · `set` · `reset`",
                         mention_author=False)
 
     @point.command(name="config")
     @commands.has_permissions(manage_guild=True)
     async def point_config(self, ctx: commands.Context):
-        """Customize message / voice points, cooldown and channel rules."""
+        """Customize message / voice souls, cooldown and channel rules."""
         view = PointConfigView(self, ctx.author)
         view.message = await ctx.reply(embed=view.embed(), view=view, mention_author=False)
 
     @point.command(name="disable", aliases=["off"])
     @commands.has_permissions(manage_guild=True)
     async def point_disable(self, ctx, channels: commands.Greedy[discord.abc.GuildChannel]):
-        """$point disable [#channels / categories] - stop counting points there (empty = this channel)"""
+        """$point disable [#channels / categories] - stop counting souls there (empty = this channel)"""
         channels = channels or [ctx.channel]
         c = self.cfg(ctx.guild.id)
         for ch in channels:
@@ -576,13 +669,13 @@ class Points(commands.Cog):
                 c["vc_disabled_channels"].append(ch.id)
             c["enabled_channels"] = [x for x in c["enabled_channels"] if x != ch.id]
         self.save_cfg(ctx.guild.id, c)
-        await ctx.reply(ok("Points off in " + ", ".join(ch.mention for ch in channels) + "."),
+        await ctx.reply(ok("Souls off in " + ", ".join(ch.mention for ch in channels) + "."),
                         mention_author=False)
 
     @point.command(name="enable", aliases=["on"])
     @commands.has_permissions(manage_guild=True)
     async def point_enable(self, ctx, channels: commands.Greedy[discord.abc.GuildChannel]):
-        """$point enable [#channels / categories] - count points there again (empty = this channel)"""
+        """$point enable [#channels / categories] - count souls there again (empty = this channel)"""
         channels = channels or [ctx.channel]
         c = self.cfg(ctx.guild.id)
         for ch in channels:
@@ -591,36 +684,50 @@ class Points(commands.Cog):
             if not c["chat_everywhere"] and ch.id not in c["enabled_channels"]:
                 c["enabled_channels"].append(ch.id)
         self.save_cfg(ctx.guild.id, c)
-        await ctx.reply(ok("Points on in " + ", ".join(ch.mention for ch in channels) + "."),
+        await ctx.reply(ok("Souls on in " + ", ".join(ch.mention for ch in channels) + "."),
                         mention_author=False)
+
+    def _known(self, ctx, ref):
+        """A raw user ID is fine for someone who left - but only if they have a record here (no typo-created ghosts)."""
+        if ref.member is None and not self.db.conn.execute(
+                "SELECT 1 FROM users WHERE guild_id=? AND user_id=?", (ctx.guild.id, ref.id)).fetchone():
+            raise VCError(f"I have no soul record for `{ref.id}` in this server. Check the ID.")
 
     @point.command(name="add")
     @commands.has_permissions(manage_guild=True)
-    async def point_add(self, ctx, member: discord.Member, amount: commands.Range[int, 1, 10_000_000]):
-        """$point add @user <amount>"""
+    async def point_add(self, ctx, member: MemberOrID, amount: commands.Range[int, 1, 10_000_000]):
+        """$point add @user|<user id> <amount>"""
+        self._known(ctx, member)
         new = self.db.add_points(ctx.guild.id, member.id, amount, f"admin add by {ctx.author.id}")
-        await ctx.reply(ok(f"Gave {member.mention} **{amount}** points. Now **{new}**."), mention_author=False)
+        await ctx.reply(ok(f"Gave {member.mention} **{amount}** souls. Now **{new}**."), mention_author=False,
+                        allowed_mentions=discord.AllowedMentions.none())
 
     @point.command(name="remove")
     @commands.has_permissions(manage_guild=True)
-    async def point_remove(self, ctx, member: discord.Member, amount: commands.Range[int, 1, 10_000_000]):
-        """$point remove @user <amount>"""
+    async def point_remove(self, ctx, member: MemberOrID, amount: commands.Range[int, 1, 10_000_000]):
+        """$point remove @user|<user id> <amount>"""
+        self._known(ctx, member)
         new = self.db.add_points(ctx.guild.id, member.id, -amount, f"admin remove by {ctx.author.id}")
-        await ctx.reply(ok(f"Took **{amount}** points from {member.mention}. Now **{new}**."), mention_author=False)
+        await ctx.reply(ok(f"Took **{amount}** souls from {member.mention}. Now **{new}**."), mention_author=False,
+                        allowed_mentions=discord.AllowedMentions.none())
 
     @point.command(name="set")
     @commands.has_permissions(manage_guild=True)
-    async def point_set(self, ctx, member: discord.Member, amount: commands.Range[int, 0, 100_000_000]):
-        """$point set @user <amount>"""
+    async def point_set(self, ctx, member: MemberOrID, amount: commands.Range[int, 0, 100_000_000]):
+        """$point set @user|<user id> <amount>"""
+        self._known(ctx, member)
         new = self.db.set_points(ctx.guild.id, member.id, amount)
-        await ctx.reply(ok(f"{member.mention} has **{new}** points now."), mention_author=False)
+        await ctx.reply(ok(f"{member.mention} has **{new}** souls now."), mention_author=False,
+                        allowed_mentions=discord.AllowedMentions.none())
 
     @point.command(name="reset")
     @commands.has_permissions(manage_guild=True)
-    async def point_reset(self, ctx, member: discord.Member):
-        """$point reset @user - wipe points, progress and badges."""
+    async def point_reset(self, ctx, member: MemberOrID):
+        """$point reset @user|<user id> - wipe souls, progress and badges."""
+        self._known(ctx, member)
         self.db.reset_user(ctx.guild.id, member.id)
-        await ctx.reply(ok(f"Reset {member.mention}."), mention_author=False)
+        await ctx.reply(ok(f"Reset {member.mention}."), mention_author=False,
+                        allowed_mentions=discord.AllowedMentions.none())
 
     # ---------- badges ----------
     @commands.group(name="badge", invoke_without_command=True)
@@ -643,12 +750,20 @@ class Points(commands.Cog):
 
     @badge.command(name="remove")
     @commands.has_permissions(manage_guild=True)
-    async def badge_remove(self, ctx, member: discord.Member, *, name: str):
-        """$badge remove @user <name>"""
-        name = clean_badge(self.bot, name)
-        if not self.db.remove_badge(ctx.guild.id, member.id, name):
-            raise VCError("They don't have that badge.")
-        await ctx.reply(ok(f"Removed {show_badge(name)} from {member.mention}."), mention_author=False)
+    async def badge_remove(self, ctx, member: discord.Member, *, name: str = ""):
+        """$badge remove @user - remove ALL their badges (or `$badge remove @user <name>` for just one)."""
+        quiet = discord.AllowedMentions.none()
+        if name.strip():
+            name = clean_badge(self.bot, name)
+            if not self.db.remove_badge(ctx.guild.id, member.id, name):
+                raise VCError("They don't have that badge.")
+            return await ctx.reply(ok(f"Removed {show_badge(name)} from {member.mention}."), mention_author=False,
+                                   allowed_mentions=quiet)
+        n = self.db.clear_badges(ctx.guild.id, member.id)
+        if not n:
+            raise VCError(f"{member.mention} has no badges.")
+        await ctx.reply(ok(f"Removed all **{n}** badge(s) from {member.mention}."), mention_author=False,
+                        allowed_mentions=quiet)
 
 
 async def setup(bot):

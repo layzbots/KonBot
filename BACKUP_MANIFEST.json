@@ -1,9 +1,9 @@
 {
   "bot": "Kon#9118",
-  "created": "2026-11-21T04:10:28.159964+00:00",
+  "created": "2026-12-08T03:50:20.821678+00:00",
   "reason": "Bot stopped",
   "status": "offline",
-  "backup_number": 300,
+  "backup_number": 7677,
   "kind": "code",
   "files": [
     {
@@ -18,718 +18,38 @@
     },
     {
       "path": "README.md",
-      "size": 19122,
-      "sha1": "b38d4e895d086d7ec152b0533704bff3660ac117"
+      "size": 27433,
+      "sha1": "0ba77da6c6bfea79916850bbb3ffe2ac70beca3e"
     },
     {
-      "path": "assets/icon_sheet.png",
-      "size": 1323354,
-      "sha1": "88af6228252ee5e9e1c68fac4600ccac19756869"
+      "path": "assets/guess_anime.json",
+      "size": 14794,
+      "sha1": "9bbac851c2be41d57ab73ae470e9a30c4ca151aa"
     },
     {
-      "path": "assets/icons/award.png",
-      "size": 10636,
-      "sha1": "67764b1027c1813e376c874b78641864924df41a"
+      "path": "assets/guess_emoji.json",
+      "size": 12117,
+      "sha1": "4ff809f567f03daaca9311fd2bfa0771d21b38c4"
     },
     {
-      "path": "assets/icons/badge.png",
-      "size": 12507,
-      "sha1": "43ef5544814ba931538bee6ce3a9c1d4e86699c7"
+      "path": "assets/kon_banner.gif",
+      "size": 322728,
+      "sha1": "dbc4105c5efdd56211eab92937eb8258d695e7eb"
     },
     {
-      "path": "assets/icons/ban.png",
-      "size": 11936,
-      "sha1": "99e703711b573bbe5f694216ce6c4d9b6771acfa"
-    },
-    {
-      "path": "assets/icons/bell.png",
-      "size": 9234,
-      "sha1": "8f32e78254573c8a0e9529b02e0e09eb340d926a"
-    },
-    {
-      "path": "assets/icons/bell_ring.png",
-      "size": 10161,
-      "sha1": "e48d565ab9d1ef6b06e2a0ea966459e2c5cc14a9"
-    },
-    {
-      "path": "assets/icons/bolt.png",
-      "size": 6628,
-      "sha1": "2de1925a6c7f86a7bd754627ee7f17cf1d35ef33"
-    },
-    {
-      "path": "assets/icons/bookmark.png",
-      "size": 8549,
-      "sha1": "2f0142bfad1e7a76259ea10c6ea6f0a567355b9c"
-    },
-    {
-      "path": "assets/icons/calendar.png",
-      "size": 8228,
-      "sha1": "c59008246f57b282d89141e50a6a7f94e57e7906"
-    },
-    {
-      "path": "assets/icons/cat.png",
-      "size": 9525,
-      "sha1": "697807a038c3e7fbdac60d27d02ac499620236bc"
-    },
-    {
-      "path": "assets/icons/check.png",
-      "size": 12140,
-      "sha1": "816ad92277c0e1932367e010313beed7f590ed88"
-    },
-    {
-      "path": "assets/icons/check_outline.png",
-      "size": 10865,
-      "sha1": "8be04f52335a6e7218218bff9af6570fab6cd85f"
-    },
-    {
-      "path": "assets/icons/clock.png",
-      "size": 10501,
-      "sha1": "988ffe38cdc40434dbd9fe168c3fe0e51824ea2f"
-    },
-    {
-      "path": "assets/icons/code.png",
-      "size": 9300,
-      "sha1": "bd8478d1b444418aea66d02b9bcf5ef678eca4ce"
-    },
-    {
-      "path": "assets/icons/coins.png",
-      "size": 10842,
-      "sha1": "9a6afce517ff2c3c724703127fbb2aec459f2dc8"
-    },
-    {
-      "path": "assets/icons/controller.png",
-      "size": 8606,
-      "sha1": "2ac120262d4bd2ef4692f6ea27c1d60b13ff52c5"
-    },
-    {
-      "path": "assets/icons/cross.png",
-      "size": 12201,
-      "sha1": "109c6b60c76f132d994dac5d20284be5e2597b04"
-    },
-    {
-      "path": "assets/icons/cross_filled.png",
-      "size": 10194,
-      "sha1": "17e58c5ba6be4d6a1923332c2c9fc4511253f324"
-    },
-    {
-      "path": "assets/icons/crown.png",
-      "size": 6999,
-      "sha1": "7871f8932db0cfa688ae373e8cf1363cf791d49a"
-    },
-    {
-      "path": "assets/icons/crown_fill.png",
-      "size": 8542,
-      "sha1": "9ab11094ca531615724490390b4cf738fb53cdd7"
-    },
-    {
-      "path": "assets/icons/crown_line.png",
-      "size": 8668,
-      "sha1": "176c1700e1caf402867dd096131a9a6234a3666a"
-    },
-    {
-      "path": "assets/icons/database.png",
-      "size": 9675,
-      "sha1": "cc042aa496057508841a2e26b3265c4c3fb614e6"
-    },
-    {
-      "path": "assets/icons/database_add.png",
-      "size": 8651,
-      "sha1": "fca04bb24a746cd1990f7280b3805a0321c62f9c"
-    },
-    {
-      "path": "assets/icons/database_arrow.png",
-      "size": 9048,
-      "sha1": "c687a52150f0219ce5b99f67505565e347b48f6f"
-    },
-    {
-      "path": "assets/icons/diamond.png",
-      "size": 10556,
-      "sha1": "f2fb8e1f83026bac6959ecebdf8641562df181c5"
-    },
-    {
-      "path": "assets/icons/diamond_fill.png",
-      "size": 10148,
-      "sha1": "0a2d6d6b670531d819ba9a31b6efb88d911f74b4"
-    },
-    {
-      "path": "assets/icons/dice.png",
-      "size": 10668,
-      "sha1": "cf26aed3fe4855e17d902ca4ac10f1d44801cc05"
-    },
-    {
-      "path": "assets/icons/down.png",
-      "size": 7908,
-      "sha1": "ea5903ae222b43128a865b11944dd51b65408ef3"
-    },
-    {
-      "path": "assets/icons/download.png",
-      "size": 8065,
-      "sha1": "4b0115f701f677863fe90cd1b0bc6e0c9e21e3f5"
-    },
-    {
-      "path": "assets/icons/edit.png",
-      "size": 10956,
-      "sha1": "c6fc0f4859dd82ac93f36ff138e62c0c12a69d30"
-    },
-    {
-      "path": "assets/icons/external.png",
-      "size": 9192,
-      "sha1": "693d05eaa34a99ff94aa676e62154d53db9a2579"
-    },
-    {
-      "path": "assets/icons/fast_forward.png",
-      "size": 10949,
-      "sha1": "907d3b0d56539455d37b8315be2399937799ac4b"
-    },
-    {
-      "path": "assets/icons/fire.png",
-      "size": 8692,
-      "sha1": "0de2654d8a0d1b8ba83a6b83059d06a5a7283fca"
-    },
-    {
-      "path": "assets/icons/folder.png",
-      "size": 6699,
-      "sha1": "f2619b651975af0be9e89536d7bcf541d80bafdf"
-    },
-    {
-      "path": "assets/icons/gamepad.png",
-      "size": 8560,
-      "sha1": "e788b602d2edb36328e7bf94b4a6c3ed27144763"
-    },
-    {
-      "path": "assets/icons/gamepad_fill.png",
-      "size": 8584,
-      "sha1": "dd202389b4aa8d466523659c2f9a909e30dc70d4"
-    },
-    {
-      "path": "assets/icons/ghost.png",
-      "size": 8320,
-      "sha1": "f035efaa9422c107610fcf03e6b52d5cf81a9439"
-    },
-    {
-      "path": "assets/icons/gift.png",
-      "size": 8292,
-      "sha1": "8ee8d942d8c4e82046ebbff8728e2d71ea0b23d3"
-    },
-    {
-      "path": "assets/icons/gift_box.png",
-      "size": 9724,
-      "sha1": "08af9ff44c94b7409a14eb048bb06b2a4ec802f9"
-    },
-    {
-      "path": "assets/icons/gift_outline.png",
-      "size": 10174,
-      "sha1": "fb250d7f1af212b77a7b106c303610a4a95374de"
-    },
-    {
-      "path": "assets/icons/globe.png",
-      "size": 12865,
-      "sha1": "71464d12ee6fcc2b439e8c20ed99a51fda6a8f1e"
-    },
-    {
-      "path": "assets/icons/grid.png",
-      "size": 9548,
-      "sha1": "c040359be39565e568b6256156f0366e3ed63388"
-    },
-    {
-      "path": "assets/icons/headphones.png",
-      "size": 9233,
-      "sha1": "78f7fc07a9053addeb710a16eb57f407b38e60fe"
-    },
-    {
-      "path": "assets/icons/headset.png",
-      "size": 9308,
-      "sha1": "1cf1da4804e541d8d60d52b4ebad31f9c181326d"
-    },
-    {
-      "path": "assets/icons/heart.png",
-      "size": 7669,
-      "sha1": "073740466b5cd2cf71cb47598b94a0353325fea1"
-    },
-    {
-      "path": "assets/icons/heart_broken.png",
-      "size": 9111,
-      "sha1": "ee37f2b9248e741991dfacad6536c377d7dc1015"
-    },
-    {
-      "path": "assets/icons/help.png",
-      "size": 11814,
-      "sha1": "339284ba980c40f93508588fc42d37c252d29e76"
-    },
-    {
-      "path": "assets/icons/hide.png",
-      "size": 11220,
-      "sha1": "d0cfb7eb35569c35efc6622121362fd905fcefa9"
-    },
-    {
-      "path": "assets/icons/home.png",
-      "size": 9752,
-      "sha1": "2c8bc14a5ca40631d5662f97e81b892e42010156"
-    },
-    {
-      "path": "assets/icons/hourglass.png",
-      "size": 9644,
-      "sha1": "48cb9c33738d58b5c592ee530b9659ad29473ea5"
-    },
-    {
-      "path": "assets/icons/image.png",
-      "size": 8380,
-      "sha1": "0b2d438aea6f64c0ce95432046f8a894ff3644c3"
-    },
-    {
-      "path": "assets/icons/info.png",
-      "size": 11085,
-      "sha1": "f01391623de925246fa253ed5b237dddb152bad2"
-    },
-    {
-      "path": "assets/icons/info_diamond.png",
-      "size": 9033,
-      "sha1": "0377047cb0ae5e3c97d7de4fae62678ad9848b71"
-    },
-    {
-      "path": "assets/icons/leaf.png",
-      "size": 7974,
-      "sha1": "9b57cdd172b0a98b9385b0dac83440b01bafc20f"
-    },
-    {
-      "path": "assets/icons/left.png",
-      "size": 6663,
-      "sha1": "ebbde5fa5cd14a455ae9e4e0602e733816ae3a20"
-    },
-    {
-      "path": "assets/icons/light_green.png",
-      "size": 9598,
-      "sha1": "dca2ff6ece49330a1753e2171327465b6bbde6f9"
-    },
-    {
-      "path": "assets/icons/light_red.png",
-      "size": 9195,
-      "sha1": "2079d06fa73fdfb4e6c5b6dbb76db7dc39631cdd"
-    },
-    {
-      "path": "assets/icons/link.png",
-      "size": 10376,
-      "sha1": "0f261b5b779eddedaa6a373bc62d1ba35ad96c17"
-    },
-    {
-      "path": "assets/icons/lock.png",
-      "size": 8846,
-      "sha1": "cfd09ac75db3e5d61c5c6611f1dffa2bf3fd916b"
-    },
-    {
-      "path": "assets/icons/login.png",
-      "size": 9597,
-      "sha1": "354ac8b94a856ec00cd2844a9535d5095b341922"
-    },
-    {
-      "path": "assets/icons/logout.png",
-      "size": 8311,
-      "sha1": "8d7a1da0caa8a3cea59ad81a6e3a1a0660ddc925"
-    },
-    {
-      "path": "assets/icons/mail.png",
-      "size": 9124,
-      "sha1": "d8259ed07519cb6d90a10fb81c245977a3bcdc52"
-    },
-    {
-      "path": "assets/icons/members.png",
-      "size": 8393,
-      "sha1": "4a964730706b75ff4580d6799586989a50eee704"
-    },
-    {
-      "path": "assets/icons/menu.png",
-      "size": 5649,
-      "sha1": "8d0565609af08e41469e5473535334fc8576b9ee"
-    },
-    {
-      "path": "assets/icons/message.png",
-      "size": 7751,
-      "sha1": "5c9a8494a5e608f1375fc39a6455806d1c5955bd"
-    },
-    {
-      "path": "assets/icons/messages.png",
-      "size": 8113,
-      "sha1": "21227c80e17c4f6e16576d57b26702a9740ed2d3"
-    },
-    {
-      "path": "assets/icons/mic.png",
-      "size": 8846,
-      "sha1": "d983db7d08b972c0d2ede9882551381ce893b6b8"
-    },
-    {
-      "path": "assets/icons/minus.png",
-      "size": 11196,
-      "sha1": "231e7228113be63ee57204f4da411edc6ab07509"
-    },
-    {
-      "path": "assets/icons/mobile.png",
-      "size": 7171,
-      "sha1": "78a60369abe973b3bfe2b46ceadde03e67be10a6"
-    },
-    {
-      "path": "assets/icons/monitor.png",
-      "size": 6445,
-      "sha1": "6017e54b05461e66ada5c2333bd6404ac1254631"
-    },
-    {
-      "path": "assets/icons/music.png",
-      "size": 7780,
-      "sha1": "3a6c4bc4716ae69f7d1f278ba550181028cbff1e"
-    },
-    {
-      "path": "assets/icons/mute.png",
-      "size": 8440,
-      "sha1": "def67985af2c705ed80225b4ffb990bee9c3e05d"
-    },
-    {
-      "path": "assets/icons/next.png",
-      "size": 8343,
-      "sha1": "1734e87f18fa2f81e7c9a7e53594eaa5a359016c"
-    },
-    {
-      "path": "assets/icons/palette.png",
-      "size": 9121,
-      "sha1": "c058d3cfd9d34e37c3cd3d03702bd98d80b262d9"
-    },
-    {
-      "path": "assets/icons/paper.png",
-      "size": 7701,
-      "sha1": "c9bb5bfd8b8e30a4a2fed88ebab65fe33ddb4afd"
-    },
-    {
-      "path": "assets/icons/party.png",
-      "size": 11041,
-      "sha1": "6c4eb1fa84e61604e3215126d4dafcf6cf6608d8"
-    },
-    {
-      "path": "assets/icons/pause.png",
-      "size": 6983,
-      "sha1": "24907bc90b5e23c5f5aa987e0f63c1d591b3b819"
-    },
-    {
-      "path": "assets/icons/phone.png",
-      "size": 8775,
-      "sha1": "800a81780c078e69db462d64637ce2b1b330e97e"
-    },
-    {
-      "path": "assets/icons/pin.png",
-      "size": 8362,
-      "sha1": "4a4633a23c37b5c536c5f62fc1e48afb5dbf0b8d"
-    },
-    {
-      "path": "assets/icons/play.png",
-      "size": 6664,
-      "sha1": "298dff9caee0861cd52b4de60072ba155269ba64"
-    },
-    {
-      "path": "assets/icons/play_circle.png",
-      "size": 11447,
-      "sha1": "1b71895dbd11f8747ee75e81337c0a11f76aadc0"
-    },
-    {
-      "path": "assets/icons/plus.png",
-      "size": 12166,
-      "sha1": "74eea7dd06338687895fd9eae912f02a7d7c104c"
-    },
-    {
-      "path": "assets/icons/prev.png",
-      "size": 7780,
-      "sha1": "2aa44583610b356160f5297b4a82d34273cb685c"
-    },
-    {
-      "path": "assets/icons/refresh.png",
-      "size": 9410,
-      "sha1": "fbd3f72c89be57b27cd4669fd55c8ef7007474ef"
-    },
-    {
-      "path": "assets/icons/repeat.png",
-      "size": 9197,
-      "sha1": "fe97aeda657176a24aeec366a649cc8b845637f3"
-    },
-    {
-      "path": "assets/icons/rewind.png",
-      "size": 9549,
-      "sha1": "cc14598c32665f291d822d36e1e61707b71abed1"
-    },
-    {
-      "path": "assets/icons/right.png",
-      "size": 7113,
-      "sha1": "fc8a32d519c2fce276156c048a8f3f3c73f7a19c"
-    },
-    {
-      "path": "assets/icons/rock.png",
-      "size": 9388,
-      "sha1": "7275be66585d29f5da867e262666e55f4d2cc1ba"
-    },
-    {
-      "path": "assets/icons/rocket.png",
-      "size": 8092,
-      "sha1": "3b6c289a693b616d6aa28b3399ffa7e3b04df47d"
-    },
-    {
-      "path": "assets/icons/scissors.png",
-      "size": 15149,
-      "sha1": "57eb7770beb8fd910e53ec324a791ca385220667"
-    },
-    {
-      "path": "assets/icons/settings.png",
-      "size": 12762,
-      "sha1": "57e6b23b672f0719645bf5df05e41703ea09c86a"
-    },
-    {
-      "path": "assets/icons/shield.png",
-      "size": 9383,
-      "sha1": "a653103085a7a5948dc8c56c290fbfb2225dc2e9"
-    },
-    {
-      "path": "assets/icons/shield_alert.png",
-      "size": 10270,
-      "sha1": "4337e55e1553761c3a869710f71bd9b4eb940305"
-    },
-    {
-      "path": "assets/icons/shield_asterisk.png",
-      "size": 9267,
-      "sha1": "b4176537d8bd727dc9bcdc57a165669f33b5b614"
-    },
-    {
-      "path": "assets/icons/shield_check.png",
-      "size": 11289,
-      "sha1": "768e5fbfd7a4fda5a37ea6aaaaf798582b94e614"
-    },
-    {
-      "path": "assets/icons/shield_ok.png",
-      "size": 8344,
-      "sha1": "d562f029cdd200278d15ce866918550abbfe2c20"
-    },
-    {
-      "path": "assets/icons/shield_star.png",
-      "size": 10835,
-      "sha1": "8b708f950aa21c4047c585e4a6448661137d56a4"
-    },
-    {
-      "path": "assets/icons/show.png",
-      "size": 11358,
-      "sha1": "e906fdd2e9a70d43a18fa4f03abce0cc38fd27b5"
-    },
-    {
-      "path": "assets/icons/shuffle.png",
-      "size": 10252,
-      "sha1": "2c00156fadda8c0a5506c7f333fdb1abfca0498e"
-    },
-    {
-      "path": "assets/icons/signal.png",
-      "size": 6492,
-      "sha1": "0fc75a897c810fcfea2848f85ce32691a26eb727"
-    },
-    {
-      "path": "assets/icons/skull.png",
-      "size": 9757,
-      "sha1": "315184be6101172fd8621ce6710823644b45d4ca"
-    },
-    {
-      "path": "assets/icons/sparkles.png",
-      "size": 8432,
-      "sha1": "5d2d0d8c590569f54146f098be31a4729b6baa28"
-    },
-    {
-      "path": "assets/icons/speaker.png",
-      "size": 8607,
-      "sha1": "268295f2df9db7d18d3341a181b8e4b0263c50ea"
-    },
-    {
-      "path": "assets/icons/star_fill.png",
-      "size": 7790,
-      "sha1": "29d8309e56e190d65f6d67875acd2ef95bb4cee0"
-    },
-    {
-      "path": "assets/icons/star_line.png",
-      "size": 10336,
-      "sha1": "b243c8410e3b61ce53fb6c3c4b3113c739d0c8a6"
-    },
-    {
-      "path": "assets/icons/star_outline.png",
-      "size": 10253,
-      "sha1": "93e9e6089a7b7cb4b7aed498acfb980dafc85a28"
-    },
-    {
-      "path": "assets/icons/stop.png",
-      "size": 5030,
-      "sha1": "de01dfe404ab2f1f66cfc0e804cab9d8b0bdcd7b"
-    },
-    {
-      "path": "assets/icons/stop_circle.png",
-      "size": 10974,
-      "sha1": "487963b2c581cbd13fcc494d797085a8e736f1d4"
-    },
-    {
-      "path": "assets/icons/stopwatch.png",
-      "size": 10329,
-      "sha1": "67b1bc62839978d08addc65adb9679be1e34df31"
-    },
-    {
-      "path": "assets/icons/swap.png",
-      "size": 8234,
-      "sha1": "eaaa5fc47a296398e8a5c869fda8e6e7a8400746"
-    },
-    {
-      "path": "assets/icons/swap_small.png",
-      "size": 8908,
-      "sha1": "ba0906f741b6a142a88d9ef2314ac4220ea7ee8c"
-    },
-    {
-      "path": "assets/icons/tag.png",
-      "size": 9766,
-      "sha1": "f2ec5799f1bdb87c6600608878cc269e46ef789a"
-    },
-    {
-      "path": "assets/icons/tap.png",
-      "size": 19053,
-      "sha1": "3569045af0340efaf4dc10f09baa087dd75dae0b"
-    },
-    {
-      "path": "assets/icons/target.png",
-      "size": 10264,
-      "sha1": "a0478b7d06127f5b7cde168002ff1e54a677f0df"
-    },
-    {
-      "path": "assets/icons/team_blue.png",
-      "size": 5487,
-      "sha1": "541f678b1e585accaa76651b7df54df165c2375d"
-    },
-    {
-      "path": "assets/icons/team_red.png",
-      "size": 5439,
-      "sha1": "015c47429bbc56fa7415bc628a0fb70a3c2bd4e4"
-    },
-    {
-      "path": "assets/icons/terminal.png",
-      "size": 6829,
-      "sha1": "d359434e27ab8d13b08cd30874e381f234ff8e60"
-    },
-    {
-      "path": "assets/icons/thumbs_down.png",
-      "size": 7109,
-      "sha1": "45cf84cdd1bc437e7d42d4f787d38d14de2b8576"
-    },
-    {
-      "path": "assets/icons/thumbs_up.png",
-      "size": 7546,
-      "sha1": "79a2b32a0a672cbf66e25042a52dc6b84b01cf0d"
-    },
-    {
-      "path": "assets/icons/ticket.png",
-      "size": 8054,
-      "sha1": "d5c27ab67afe27994156aaa34aea4ed733b9a8eb"
-    },
-    {
-      "path": "assets/icons/tools.png",
-      "size": 11583,
-      "sha1": "96a2a32d62c24c0a597f45bc700454aca0ffc3a3"
-    },
-    {
-      "path": "assets/icons/trophy.png",
-      "size": 8920,
-      "sha1": "6e6fec01e7c0a721f435735c3725a6c93ccda88a"
-    },
-    {
-      "path": "assets/icons/unlock.png",
-      "size": 8658,
-      "sha1": "85150d24e4bc7697d252dce334c5ece86fc8194b"
-    },
-    {
-      "path": "assets/icons/up.png",
-      "size": 7730,
-      "sha1": "25d62c7669d257aa4b42ee82366c1e0213744d77"
-    },
-    {
-      "path": "assets/icons/upload.png",
-      "size": 7013,
-      "sha1": "99f93a34c11f76e6290d5c41669f303fe21c06b8"
-    },
-    {
-      "path": "assets/icons/user_add.png",
-      "size": 7451,
-      "sha1": "0ec447e1d99486e049e25aa6c1aefb4afc7827df"
-    },
-    {
-      "path": "assets/icons/user_arrow.png",
-      "size": 7108,
-      "sha1": "aee71dc9bd8fdadeecdc9f09a9f4c4cf3d64a8a2"
-    },
-    {
-      "path": "assets/icons/user_minus.png",
-      "size": 8744,
-      "sha1": "f69847adcb9e2f84e23bb2f839375d179080d75a"
-    },
-    {
-      "path": "assets/icons/user_minus_arrow.png",
-      "size": 9264,
-      "sha1": "6010023cc0d6f56054123bc8f81d5826f603ab99"
-    },
-    {
-      "path": "assets/icons/user_plus_arrow.png",
-      "size": 10486,
-      "sha1": "84196eb7552d051512910aa9ff179d518bf56db7"
-    },
-    {
-      "path": "assets/icons/user_spark.png",
-      "size": 8103,
-      "sha1": "822951533bd043239b285cf04fe3c6e4aa207fc3"
-    },
-    {
-      "path": "assets/icons/user_star.png",
-      "size": 8851,
-      "sha1": "c9c4c44f2c17165cb608431648be5bf5cf13ab67"
-    },
-    {
-      "path": "assets/icons/users.png",
-      "size": 8399,
-      "sha1": "ace7683ec025aaaf5966741e979ba6f4bf5a2f3c"
-    },
-    {
-      "path": "assets/icons/video.png",
-      "size": 5944,
-      "sha1": "f24d05687a7fbd62ed817eac9973a2b6a0ecc736"
-    },
-    {
-      "path": "assets/icons/volume.png",
-      "size": 9245,
-      "sha1": "c899667777ba5a819a93f12008bdc163f0a20214"
-    },
-    {
-      "path": "assets/icons/wallet.png",
-      "size": 7329,
-      "sha1": "0857d3d889726d0c820db84a2a3d151c2c4b8356"
-    },
-    {
-      "path": "assets/icons/wand.png",
-      "size": 8468,
-      "sha1": "c7b48e2d6ed827a5d72d7f73b8ee2929971d1552"
-    },
-    {
-      "path": "assets/icons/warning.png",
-      "size": 9193,
-      "sha1": "9caaf809126f9d9584be5721faf22301f4cecc6c"
-    },
-    {
-      "path": "assets/icons/waveform.png",
-      "size": 8086,
-      "sha1": "93f59c8e5786e176acaf001a69972d75ac4daa8f"
+      "path": "assets/panel.gif",
+      "size": 1234139,
+      "sha1": "4174f1f5a39cf10166d474b0ccb6659d9f215ee1"
     },
     {
       "path": "assets/panel.png",
-      "size": 62138,
-      "sha1": "0aea55fb50dfa0f8ae011e06ebb5f2497c684da3"
-    },
-    {
-      "path": "assets/panel_original_reference.png",
-      "size": 52178,
-      "sha1": "3de38b979ac2d53ba0be5b7cff909d2131acbacc"
+      "size": 66365,
+      "sha1": "2379ef55e969ddf9919d2d12cf8025e6c184afd2"
     },
     {
       "path": "assets/words.txt",
-      "size": 1039513,
-      "sha1": "38a551a16ebc9447f0909c1fc062737508a879a4"
+      "size": 1098525,
+      "sha1": "8a938df44fb6d666d7abbe4b759cc0c233feb815"
     },
     {
       "path": "assets/words_extra.txt",
@@ -738,38 +58,43 @@
     },
     {
       "path": "cogs/admin.py",
-      "size": 8387,
-      "sha1": "f648d5ca896acd0549859bf619a550fb731fdac5"
+      "size": 8918,
+      "sha1": "ec28d8185505c50219ee0833dd128c0258d7ff55"
     },
     {
       "path": "cogs/afk.py",
-      "size": 9001,
-      "sha1": "c4ff41beb01e828fb753c605ef621e1b63aad66a"
+      "size": 10465,
+      "sha1": "68f6819e774914e30bd70263ee60872f662fcc88"
     },
     {
       "path": "cogs/aura.py",
-      "size": 11672,
-      "sha1": "8447c1d1c78e446473b31713361e15c6a0d4b35b"
+      "size": 16046,
+      "sha1": "6358f4723ee012f9704d6f42224d1b6ad119fa54"
     },
     {
       "path": "cogs/autoreact.py",
-      "size": 16096,
-      "sha1": "70172a42a716830af0f0e6cd974ac9066c458249"
+      "size": 16129,
+      "sha1": "6659e66b577d008b203a700d1cb1e4247ec4f051"
     },
     {
       "path": "cogs/backup.py",
-      "size": 36747,
-      "sha1": "660a8afcaa748b4aa3de6c296c74961299eab19f"
+      "size": 50413,
+      "sha1": "552af736cae4e61e55ee9efc419b13129084bc76"
     },
     {
       "path": "cogs/blacktea.py",
-      "size": 23322,
-      "sha1": "d2bc7a60eda6eaa442a5285cb1918a5cf0ed7c30"
+      "size": 23355,
+      "sha1": "7e1c3f9feb0a40998ec1692f8ed8ab03d6b41744"
     },
     {
       "path": "cogs/cmdcontrol.py",
-      "size": 22130,
-      "sha1": "0a58aeee65989683038dd605bb0e645540b7a614"
+      "size": 25020,
+      "sha1": "bc8317c979c780a053890fef8ef1b6728a3f1016"
+    },
+    {
+      "path": "cogs/dashboard_api.py",
+      "size": 19134,
+      "sha1": "92d51418bc6063770dd8fc94566af847357eeea4"
     },
     {
       "path": "cogs/drag.py",
@@ -778,43 +103,63 @@
     },
     {
       "path": "cogs/errors.py",
-      "size": 4772,
-      "sha1": "c8d17dcaad8a143b093f2081ea4c0b3c4377f340"
+      "size": 4915,
+      "sha1": "657184d79a33604f949ee88a92d235cd46317e47"
     },
     {
       "path": "cogs/expressions.py",
-      "size": 24877,
-      "sha1": "957648049b1fdebdb7f034a72194960739721ea2"
+      "size": 41059,
+      "sha1": "e014cf9816cf3b5a055b812342e20cb0b54b6450"
     },
     {
       "path": "cogs/games.py",
-      "size": 1913,
-      "sha1": "55278571c1d65250a574f8f5fb4bc3f330c4ec76"
+      "size": 2354,
+      "sha1": "8a2ec902abfc1f3bb6243b43c86a4eb9865f71a4"
+    },
+    {
+      "path": "cogs/giveaway.py",
+      "size": 101897,
+      "sha1": "f8b38421c069d65fb0e256b1ae9f6a4ee260eb63"
+    },
+    {
+      "path": "cogs/guessanime.py",
+      "size": 24544,
+      "sha1": "10c7653693b62b6c40962bf037c1d44e1bfe601b"
+    },
+    {
+      "path": "cogs/guessemoji.py",
+      "size": 13396,
+      "sha1": "d7f1474c5e7c9570d9cc0d467f590570e22b6714"
     },
     {
       "path": "cogs/handfight.py",
-      "size": 15049,
-      "sha1": "f18fbd44f097e95afd558da25172df80521e5cc0"
+      "size": 17705,
+      "sha1": "6a4d339b40c563f15576c9966694403d47287d1e"
     },
     {
       "path": "cogs/imagehost.py",
-      "size": 18790,
-      "sha1": "eccdcbcaac20600d9a87db8998daf3a85e1771ac"
+      "size": 18904,
+      "sha1": "89fd6898af9a79f23ce5e51d64c75fa5adae5551"
     },
     {
       "path": "cogs/interface.py",
-      "size": 8873,
-      "sha1": "a5dfd9c07df8ddc86470addc01cfb3134d8e1efe"
+      "size": 8856,
+      "sha1": "28386d555d7ca15ccd05fd408294d5b7ab83dc7c"
+    },
+    {
+      "path": "cogs/lazytop.py",
+      "size": 15294,
+      "sha1": "d0e4db4a13c546d091093868977cd58d3f9b2e82"
     },
     {
       "path": "cogs/meta.py",
-      "size": 24218,
-      "sha1": "359183aa6c77b8256857ceffb5ae0e4aa9c805c3"
+      "size": 39633,
+      "sha1": "72f02d9819ca9174d08d49028d075d353a63b0b1"
     },
     {
       "path": "cogs/points.py",
-      "size": 31524,
-      "sha1": "76561af85b4357c3a8edbd926c86f754012af64d"
+      "size": 37485,
+      "sha1": "bf844d6dc00bd0cd10fd6bc773673a286013ca15"
     },
     {
       "path": "cogs/prefixes.py",
@@ -823,43 +168,63 @@
     },
     {
       "path": "cogs/purge.py",
-      "size": 7991,
-      "sha1": "6822679df35836d980852b4345b1a466cc9d8d52"
+      "size": 9476,
+      "sha1": "c01ee804715f2843afe232e7440e55daea08dcfc"
     },
     {
       "path": "cogs/rolecmds.py",
-      "size": 10564,
-      "sha1": "f47fde2235e8aa960e5f7b97461e72bea005cb1b"
+      "size": 10300,
+      "sha1": "0ec3cecd578c11c0ed31cd575d7903594f5e697f"
     },
     {
       "path": "cogs/roletransfer.py",
-      "size": 6376,
-      "sha1": "07d92ea1c3fea887e8d7df3b2b30bedd109c854b"
+      "size": 23266,
+      "sha1": "3a9a8edb115a63f81780b5d78ca334d8800fc093"
     },
     {
       "path": "cogs/selfroles.py",
-      "size": 37460,
-      "sha1": "e3baabb852faa8032346773e67ebe6b0f23c5d18"
+      "size": 37640,
+      "sha1": "b699434f69208c8bd8b7bd0b0acb8757da60c8bb"
     },
     {
       "path": "cogs/shop.py",
-      "size": 22521,
-      "sha1": "70c8335a4779e4339592980cee0e294676425489"
+      "size": 22543,
+      "sha1": "8c2c99963916eaf941e1c8020d5ea9538cd47194"
+    },
+    {
+      "path": "cogs/simonsays.py",
+      "size": 14471,
+      "sha1": "c1b3a42af2ee0e39dcb557d22fd24764f6d2eaad"
+    },
+    {
+      "path": "cogs/soulguard.py",
+      "size": 4580,
+      "sha1": "9618472de521f39d37f9105f386e036c13cfb8b0"
+    },
+    {
+      "path": "cogs/specialrole.py",
+      "size": 14173,
+      "sha1": "dce454097ef79e3ea5c17023052ebe9bcd7c3eae"
     },
     {
       "path": "cogs/status_api.py",
-      "size": 4006,
-      "sha1": "5fdd5c38a18e3ff898cea646c8f6a51ecacd2d37"
+      "size": 3547,
+      "sha1": "ae7cc973b843763d8426b852faa14046b91543b8"
     },
     {
       "path": "cogs/tags.py",
-      "size": 15717,
-      "sha1": "2bcc75a7329942d40932ed1f03ab7e5c01fe3bdc"
+      "size": 14677,
+      "sha1": "6e4e2bca19ee65af5b8676358001b4a3f645bb42"
     },
     {
       "path": "cogs/tempcmd.py",
-      "size": 5326,
-      "sha1": "f8faaa9f2e4671193c390ad28a81401771160504"
+      "size": 6379,
+      "sha1": "8fc1a6f6134c333a84b068e63d482910aeb17c56"
+    },
+    {
+      "path": "cogs/tickets.py",
+      "size": 81591,
+      "sha1": "a64f485c44ae84bb4085f38428fd126df5b6a500"
     },
     {
       "path": "cogs/tictactoe.py",
@@ -873,8 +238,13 @@
     },
     {
       "path": "cogs/vc.py",
-      "size": 32569,
-      "sha1": "9dcb1a0f4261fa7aefa22557bfb4b271accbdf90"
+      "size": 34425,
+      "sha1": "1d867bafd9a45970c93b0c7285ba138d40676edf"
+    },
+    {
+      "path": "core/chart.py",
+      "size": 5415,
+      "sha1": "b43142c879dc428be90b5353348d09e8bdd157f5"
     },
     {
       "path": "core/checks.py",
@@ -883,18 +253,18 @@
     },
     {
       "path": "core/config.py",
-      "size": 2497,
-      "sha1": "641327e7f97f072e49eff4c5a7e85bff07672255"
+      "size": 2460,
+      "sha1": "3f1b93ab200ff08e4a9e91c4c05def23a1a0b501"
     },
     {
       "path": "core/db.py",
-      "size": 16266,
-      "sha1": "2eabaab12660a30d39dac2e49c8043e7fe740916"
+      "size": 25123,
+      "sha1": "53ac1e760a08e1221d9dcc0eec1732442d0955f8"
     },
     {
       "path": "core/emoji.py",
-      "size": 13775,
-      "sha1": "d6a9fd65c428e74d4d193bdb20eeeef88bf1fff6"
+      "size": 14113,
+      "sha1": "67d0f133864d40ec4ba90b3e2e005a07772a1862"
     },
     {
       "path": "core/errors.py",
@@ -903,13 +273,23 @@
     },
     {
       "path": "core/export.py",
-      "size": 21225,
-      "sha1": "7e64ed8ca01e04e43cc1d33b15ad7f00a0df060b"
+      "size": 22643,
+      "sha1": "1a03d9cc2898f955f62806294c667f4a4a1671c2"
+    },
+    {
+      "path": "core/flair.py",
+      "size": 3805,
+      "sha1": "283bdf68220c055c4f75d7f4083703128cbd8451"
+    },
+    {
+      "path": "core/giveaway_logic.py",
+      "size": 12733,
+      "sha1": "363f36a5fa135804ee8d0e0cd88a3f06b5cac0cc"
     },
     {
       "path": "core/icons.py",
-      "size": 4942,
-      "sha1": "a8c2984149c79e65768f823cdc085db836403af4"
+      "size": 11938,
+      "sha1": "67fc4526322e075f52e84bec7dd58666f7acbe82"
     },
     {
       "path": "core/media.py",
@@ -918,83 +298,178 @@
     },
     {
       "path": "core/minigames.py",
-      "size": 25492,
-      "sha1": "4ba91a60bdb41544efd64cb3aa15688aeb6b1019"
+      "size": 26701,
+      "sha1": "92bdefa72bffc8f2a7cacc8a84f7d34bfee0084f"
+    },
+    {
+      "path": "core/names.py",
+      "size": 2376,
+      "sha1": "d3d8fd2d9507d592f317f1662071f7e0b7573b2b"
+    },
+    {
+      "path": "core/party.py",
+      "size": 20523,
+      "sha1": "d8150eb940a032181fda48afb0a0fe9fa8b5d3f1"
     },
     {
       "path": "core/ratelimit.py",
-      "size": 3236,
-      "sha1": "5588a0a12fb956f3cf651ee68a32120674105d6d"
+      "size": 3261,
+      "sha1": "6d14fb84ab6b05ea7b326b46495affa5afed19e2"
     },
     {
       "path": "core/store.py",
-      "size": 2062,
-      "sha1": "3e54ded0f55dcddad4ea13a7e3589f1b7aeb27b9"
+      "size": 2160,
+      "sha1": "7ddee4128fb63552ee7e3f51b95039e9b7831234"
+    },
+    {
+      "path": "core/transcript.py",
+      "size": 22097,
+      "sha1": "225843db21e1d515a45a42b736d6436b38cf3d35"
     },
     {
       "path": "core/ui.py",
-      "size": 3216,
-      "sha1": "d6ea313e956170f9b05d1176311b8054eec32ef0"
+      "size": 4222,
+      "sha1": "216aa661c0f19fccca36f0cea216c9b301bebec4"
     },
     {
       "path": "export/LINKS.md",
-      "size": 1753,
-      "sha1": "e7287cd66f2003d792686a303eddb0fa40b30d67"
+      "size": 1423,
+      "sha1": "c3741ce91008a657dffeaba654baebab7c64cbb9"
     },
     {
       "path": "export/SERVER_CONFIG.json",
-      "size": 32386,
-      "sha1": "979c5dd73a19279d4b3888b4d45c1ded45758ee0"
+      "size": 207832,
+      "sha1": "5453b34b84ad50389be2bb34ff1e1f9c8e072782"
     },
     {
       "path": "export/SERVER_CONFIG.md",
-      "size": 33169,
-      "sha1": "238b9a95c5d0b9c31a513196bcade1133e07f206"
+      "size": 194260,
+      "sha1": "b3358e28fd4305aa2a7d4bf5ecd08ab79740d281"
     },
     {
       "path": "export/afk.json",
-      "size": 2450,
-      "sha1": "fc4e7b0786c49706e77ac1a7d64cff83c391b8b9"
+      "size": 1789,
+      "sha1": "47f23a287675ce50200c6c051a331778faaf293c"
     },
     {
       "path": "export/custom_vc_channels.json",
-      "size": 1645,
-      "sha1": "6097f8ab33605437c8c25f630191b37d82601e43"
+      "size": 8018,
+      "sha1": "6af8b704399f6d792c8694b5938cb23c0284821b"
     },
     {
       "path": "export/db_dump.json",
-      "size": 2265486,
-      "sha1": "35c0c8f7cb571e88ad7f667dea2e1ec3edc0e815"
+      "size": 6173403,
+      "sha1": "3dd142085539eb5fc715969e691701a9d1e9d558"
     },
     {
       "path": "export/players_1154838258027606117.csv",
-      "size": 222,
-      "sha1": "ca7c5276df0d1ca179fea718e8bba20df4087bb2"
+      "size": 279,
+      "sha1": "f66a2f06ccce77888fea05de1caf94224dc229f6"
+    },
+    {
+      "path": "export/players_1321508509354823750.csv",
+      "size": 950,
+      "sha1": "09b02d2c76249311a698c6d43c95ded2f8e04f61"
+    },
+    {
+      "path": "export/players_1469352773509189699.csv",
+      "size": 194,
+      "sha1": "5074ba8b9f394c1fb86a599cc2eb0472b3eb4d13"
     },
     {
       "path": "export/players_1488690726870057165.csv",
-      "size": 10196,
-      "sha1": "b10cb9cbd48c1e27f77a33894f2d623926314822"
+      "size": 12834,
+      "sha1": "ed66a9bff7871e4afc270d8e5779b8c8f2a5f1b0"
+    },
+    {
+      "path": "export/players_1506692944604823696.csv",
+      "size": 338,
+      "sha1": "072a7e0897d1078ebfe5073543660710730264d2"
     },
     {
       "path": "export/players_1524797937836621874.csv",
-      "size": 1992,
-      "sha1": "f810af2fc67c148bc3ca5e648ec7e928692b42de"
+      "size": 3432,
+      "sha1": "9b4eb0b9f0c963210e7be7c25df7d9b88ed63e00"
+    },
+    {
+      "path": "export/players_1528097634273984807.csv",
+      "size": 1022,
+      "sha1": "125788184118362787d83ee7082737d1476c29a2"
+    },
+    {
+      "path": "export/players_1539934209530134618.csv",
+      "size": 9480,
+      "sha1": "62a2592c0ed720e1b422aa7e061acf9b49ec8078"
+    },
+    {
+      "path": "export/players_1543872217920573493.csv",
+      "size": 386,
+      "sha1": "282697cdb05f9432035fbc519f638e9dcecb74d2"
     },
     {
       "path": "export/players_1547650379448188999.csv",
-      "size": 27165,
-      "sha1": "4d62b1ec9c58a59e129ca3606fbd55abaf47fc6f"
+      "size": 36798,
+      "sha1": "e5358a1bb5c56cf09df4aba40cec7b3c6146ce88"
+    },
+    {
+      "path": "export/players_1553315223732232192.csv",
+      "size": 2917,
+      "sha1": "27161e714df51cf8924c940270d6c50b93fac4ca"
+    },
+    {
+      "path": "export/players_1556044009661530124.csv",
+      "size": 6713,
+      "sha1": "219b6d07452773d8534dd3ff1524effdee7a555d"
+    },
+    {
+      "path": "export/players_1559521164194353232.csv",
+      "size": 1046,
+      "sha1": "298b28e209d1c4d06e13eb17fd489dc9f3b661ea"
+    },
+    {
+      "path": "export/players_1561595482604703805.csv",
+      "size": 912,
+      "sha1": "310461cbdb654a011f8b211058e553a7deb01f5a"
+    },
+    {
+      "path": "export/players_1562735431051903090.csv",
+      "size": 1374,
+      "sha1": "9274812f86ff61c45ccba49d09c40b78939c9fe7"
+    },
+    {
+      "path": "export/players_1564620144527806506.csv",
+      "size": 350,
+      "sha1": "a9a1a37bf1f28c17b60b48c8e166ff1efdebbcc2"
+    },
+    {
+      "path": "export/players_1566468143516221550.csv",
+      "size": 771,
+      "sha1": "74b8ae029f056ad07a09370183e3c4ff1b1e8894"
+    },
+    {
+      "path": "export/players_1569526897614786571.csv",
+      "size": 269,
+      "sha1": "d01620949e0fa7e25080e046872f14e4f37b1ff7"
+    },
+    {
+      "path": "export/players_1570937514917630063.csv",
+      "size": 804,
+      "sha1": "e3a22539f4dc323d2d5e12734c4e569d877a0943"
+    },
+    {
+      "path": "export/players_1574603839133192317.csv",
+      "size": 17443,
+      "sha1": "cd856a6905d80ae286169b87e3f45275ca4cf911"
     },
     {
       "path": "export/servers/0/config.json",
-      "size": 1340,
-      "sha1": "c89a3ab44cdeb11c314c12e4ddafa056bcc62da1"
+      "size": 1464,
+      "sha1": "db6cd11742b89963df4a96bcd179feaaf7c09f7f"
     },
     {
       "path": "export/servers/0/config.md",
-      "size": 1739,
-      "sha1": "fafb4f95d08cd476c5aadeca50d1965e78819284"
+      "size": 1840,
+      "sha1": "4384fa7c7255518e275a741fc0488f88ef0c7036"
     },
     {
       "path": "export/servers/0/data.json",
@@ -1003,58 +478,133 @@
     },
     {
       "path": "export/servers/0/database.json",
-      "size": 289,
-      "sha1": "0a97f80db41d8934087b79ff522018fdcb002c15"
+      "size": 348,
+      "sha1": "8c1ce4714146f173bf01c31972c0d151baec70a6"
     },
     {
       "path": "export/servers/1154838258027606117/config.json",
-      "size": 2187,
-      "sha1": "7992b42d8c7d9d0aefb077297fb7d23d57c24076"
+      "size": 27719,
+      "sha1": "53d5ccfa915da180fc9881ae50613e4cd5144074"
     },
     {
       "path": "export/servers/1154838258027606117/config.md",
-      "size": 2541,
-      "sha1": "b155253804880aa85e1b2998dc5c5e921cd336ea"
+      "size": 26921,
+      "sha1": "125ff79268b1d835373efce49db2a0e3c900ed03"
     },
     {
       "path": "export/servers/1154838258027606117/data.json",
-      "size": 235,
-      "sha1": "3b376e88d0c5515edf7dfd2cf9ff1d04b8b8fcfc"
+      "size": 916,
+      "sha1": "9e912c8641a7bc87cfedecde7927cfbc0f85cc0d"
     },
     {
       "path": "export/servers/1154838258027606117/database.json",
-      "size": 1026,
-      "sha1": "6d19c40c3add5f94cad087dfbf319f9b448119a1"
+      "size": 12567,
+      "sha1": "376867b256a1f3488ec07b2b22db57d896107da6"
+    },
+    {
+      "path": "export/servers/1321508509354823750/config.json",
+      "size": 1602,
+      "sha1": "cd60a879639564e7964fbc96b7c94f2d41e62d45"
+    },
+    {
+      "path": "export/servers/1321508509354823750/config.md",
+      "size": 1974,
+      "sha1": "df594c353ab254415475cbf55fcfb4b30d686e7e"
+    },
+    {
+      "path": "export/servers/1321508509354823750/data.json",
+      "size": 235,
+      "sha1": "dfae528059cfdb37c7fbf94f57a651027d6ddf73"
+    },
+    {
+      "path": "export/servers/1321508509354823750/database.json",
+      "size": 2707,
+      "sha1": "691a4c2c7aad0dcd8b9df5aef6ac4e76aaf63543"
+    },
+    {
+      "path": "export/servers/1469352773509189699/config.json",
+      "size": 1400,
+      "sha1": "f4295ab2dc65e354acd88befbe55903e7b667319"
+    },
+    {
+      "path": "export/servers/1469352773509189699/config.md",
+      "size": 1739,
+      "sha1": "7a7c94bdc0bc769ca94a1a79f000ab8281848615"
+    },
+    {
+      "path": "export/servers/1469352773509189699/data.json",
+      "size": 235,
+      "sha1": "f2d5a89986ce7a322934b2b2550c65f09b307f6b"
+    },
+    {
+      "path": "export/servers/1469352773509189699/database.json",
+      "size": 400,
+      "sha1": "afce58ca1dc8905c5f545f813562b627a4ac7261"
     },
     {
       "path": "export/servers/1488690726870057165/config.json",
-      "size": 19397,
-      "sha1": "9e6e145065e1c0893c3e6b883ad13d049624d6d1"
+      "size": 98779,
+      "sha1": "03513292a90c9eb5db61be5878d2d2c0cdb9f23b"
     },
     {
       "path": "export/servers/1488690726870057165/config.md",
-      "size": 22317,
-      "sha1": "bc2007e2f712adf1660b898b927a06aa4c37abcc"
+      "size": 102026,
+      "sha1": "12cf6edc1f2498dd86c4a4faeccc7dec290a1bb8"
     },
     {
       "path": "export/servers/1488690726870057165/data.json",
-      "size": 5130,
-      "sha1": "f3f9fc990de73d601f1d67abc084fabf1a79b3de"
+      "size": 6126,
+      "sha1": "19ec1cdacf323fb26f6234aaaf1eadb52b0e3308"
     },
     {
       "path": "export/servers/1488690726870057165/database.json",
-      "size": 2096500,
-      "sha1": "b7e62473881dbc17e11f170f0e4e8421d69dbb02"
+      "size": 4998736,
+      "sha1": "48885ca5be9867f30dab494e57d682e3be662015"
+    },
+    {
+      "path": "export/servers/1506692944604823696/config.json",
+      "size": 1412,
+      "sha1": "bbfc01df753f6725101e994f0be4a69201d1e959"
+    },
+    {
+      "path": "export/servers/1506692944604823696/config.md",
+      "size": 1751,
+      "sha1": "96e87ba26f33a66e1f9e6cf817b7a20de73ee4d0"
+    },
+    {
+      "path": "export/servers/1506692944604823696/data.json",
+      "size": 235,
+      "sha1": "dc9fca375fdc0e0887c8278d4efa2c373a8b45e2"
+    },
+    {
+      "path": "export/servers/1506692944604823696/database.json",
+      "size": 5341,
+      "sha1": "f64daa439e55b7abb550be064732c902dd211ee9"
+    },
+    {
+      "path": "export/servers/1522544256307433562/config.json",
+      "size": 1406,
+      "sha1": "d86416ee28f0412801090f298a3209f642515513"
+    },
+    {
+      "path": "export/servers/1522544256307433562/config.md",
+      "size": 1746,
+      "sha1": "bef052f54a16b21c12f38d24098ef952300c1905"
+    },
+    {
+      "path": "export/servers/1522544256307433562/data.json",
+      "size": 235,
+      "sha1": "0a4e83f84c03cc4e3d0bb345080992748e2c648a"
     },
     {
       "path": "export/servers/1524797937836621874/config.json",
-      "size": 1281,
-      "sha1": "2a5c00036b8e63aa7821cee9fcc6c67bb627c634"
+      "size": 1627,
+      "sha1": "39fa0b700ae1fde6992b201648fbf770eb769bb8"
     },
     {
       "path": "export/servers/1524797937836621874/config.md",
-      "size": 1642,
-      "sha1": "307ab223b0a5408a49df264c5f1855d622014472"
+      "size": 2039,
+      "sha1": "c930f5bc5a869633115d17eab476f5b602ce5a75"
     },
     {
       "path": "export/servers/1524797937836621874/data.json",
@@ -1063,53 +613,383 @@
     },
     {
       "path": "export/servers/1524797937836621874/database.json",
-      "size": 6428,
-      "sha1": "99ebc79fd54e6f0b7a477dab53aeadf7ae04e1b3"
+      "size": 12385,
+      "sha1": "5a148cfff5e34bd3a1d6de3206d463d4b378111d"
+    },
+    {
+      "path": "export/servers/1528097634273984807/config.json",
+      "size": 1456,
+      "sha1": "df6558e0c215fa866e1e5488f8ecc5d758221cad"
+    },
+    {
+      "path": "export/servers/1528097634273984807/config.md",
+      "size": 1795,
+      "sha1": "d1d336caeb528a40bd2412654034e4912af12c49"
+    },
+    {
+      "path": "export/servers/1528097634273984807/data.json",
+      "size": 235,
+      "sha1": "dc8b1d56e3bf85b2b3b7adc535c535216b5448f6"
+    },
+    {
+      "path": "export/servers/1528097634273984807/database.json",
+      "size": 3804,
+      "sha1": "90deace89cc1e832d8005ba3fa3f282a6593b7bf"
+    },
+    {
+      "path": "export/servers/1539934209530134618/config.json",
+      "size": 1888,
+      "sha1": "193d961bb6c893749e27c3465f46218dcddd38a9"
+    },
+    {
+      "path": "export/servers/1539934209530134618/config.md",
+      "size": 2269,
+      "sha1": "f2da48d60fd8ce00ad82f95838e26e90872735a2"
+    },
+    {
+      "path": "export/servers/1539934209530134618/data.json",
+      "size": 235,
+      "sha1": "4a6f2fa62a825258a96863492836e16e21547752"
+    },
+    {
+      "path": "export/servers/1539934209530134618/database.json",
+      "size": 34743,
+      "sha1": "179c022ea4c4df58054f60e7d697d539dad1ded9"
+    },
+    {
+      "path": "export/servers/1543872217920573493/config.json",
+      "size": 1635,
+      "sha1": "f5f712f394ebed58ed1ba025e381a85660b0e693"
+    },
+    {
+      "path": "export/servers/1543872217920573493/config.md",
+      "size": 2015,
+      "sha1": "c02ea19ecd60cddbd6e2939d726661b3088795c0"
+    },
+    {
+      "path": "export/servers/1543872217920573493/data.json",
+      "size": 235,
+      "sha1": "e65393a67da0934bdb2b499695c7576384c1ce98"
+    },
+    {
+      "path": "export/servers/1543872217920573493/database.json",
+      "size": 1270,
+      "sha1": "010ed8890b0f35641e001e0a40bb5e071c941741"
     },
     {
       "path": "export/servers/1547650379448188999/config.json",
-      "size": 3474,
-      "sha1": "17784987f93dd3d7fed7eaa9419b8aee14d812f1"
+      "size": 11767,
+      "sha1": "69cc25841ce98dbb401ad16ec5d4a472d7981239"
     },
     {
       "path": "export/servers/1547650379448188999/config.md",
-      "size": 4756,
-      "sha1": "51964f4419c4d60ff6a0e4e7d86d0f337c981eab"
+      "size": 13159,
+      "sha1": "a7cf293776443c0ff149932a6e1dfc54800bf1a1"
     },
     {
       "path": "export/servers/1547650379448188999/data.json",
-      "size": 235,
-      "sha1": "985017523231d6a45819718fa372b2166d25dc6d"
+      "size": 548,
+      "sha1": "8ad5c9de81c585d351580bbf969d84bddb7b5036"
     },
     {
       "path": "export/servers/1547650379448188999/database.json",
-      "size": 161921,
-      "sha1": "885fed1d85a5bdc4c96ef2d2c5b3f10347c2875e"
+      "size": 302372,
+      "sha1": "2cdf88fc8f4b2fe9a3d22e57d27db0f03d78f012"
+    },
+    {
+      "path": "export/servers/1553315223732232192/config.json",
+      "size": 3490,
+      "sha1": "ca2b55da7e1e8fd839e224afb81df43248f442de"
+    },
+    {
+      "path": "export/servers/1553315223732232192/config.md",
+      "size": 4099,
+      "sha1": "89a297c8fed2e2458a711d2b5299c62974882b49"
+    },
+    {
+      "path": "export/servers/1553315223732232192/data.json",
+      "size": 966,
+      "sha1": "e124cd606d3665ac4409886e56bb8ff80bd842ab"
+    },
+    {
+      "path": "export/servers/1553315223732232192/database.json",
+      "size": 19299,
+      "sha1": "5810d5125815e873e0338a75ff206f8dc49ca9e0"
+    },
+    {
+      "path": "export/servers/1556044009661530124/config.json",
+      "size": 1590,
+      "sha1": "07c7ae46b09de5652e123b19c7c4d81844713ecd"
+    },
+    {
+      "path": "export/servers/1556044009661530124/config.md",
+      "size": 1894,
+      "sha1": "fc1d99d2117a15c84607412ee106a9c6e4e2feda"
+    },
+    {
+      "path": "export/servers/1556044009661530124/data.json",
+      "size": 235,
+      "sha1": "a3c7f25bcb9b5ceca47c0d17592e6fff9eac65cb"
+    },
+    {
+      "path": "export/servers/1556044009661530124/database.json",
+      "size": 29802,
+      "sha1": "56482382e5495ced68da232c90f7b02cf5ba44e8"
+    },
+    {
+      "path": "export/servers/1559521164194353232/config.json",
+      "size": 1402,
+      "sha1": "8c442be72814157780853390e298852ff4456a12"
+    },
+    {
+      "path": "export/servers/1559521164194353232/config.md",
+      "size": 1741,
+      "sha1": "ac011c815a8fc92947b39576295c7aa5dfa39261"
+    },
+    {
+      "path": "export/servers/1559521164194353232/data.json",
+      "size": 235,
+      "sha1": "cc2ae6f9cf35a78fe7f925615303c42ac8883918"
+    },
+    {
+      "path": "export/servers/1559521164194353232/database.json",
+      "size": 4447,
+      "sha1": "28e534c553a2cb5e20b508f392ee145a3953349a"
+    },
+    {
+      "path": "export/servers/1561595482604703805/config.json",
+      "size": 2576,
+      "sha1": "325598f4892019afccafe677992bc0f9e9d25961"
+    },
+    {
+      "path": "export/servers/1561595482604703805/config.md",
+      "size": 3039,
+      "sha1": "feba4097bad0ca56eb8901b3f7a57d7cfaa4ab59"
+    },
+    {
+      "path": "export/servers/1561595482604703805/data.json",
+      "size": 934,
+      "sha1": "5dc5750d46dda027f252947cd38cf2d0e6a87daa"
+    },
+    {
+      "path": "export/servers/1561595482604703805/database.json",
+      "size": 44699,
+      "sha1": "239e4f30db15b2e4b8a8ba27d9ead79629163f76"
+    },
+    {
+      "path": "export/servers/1562735431051903090/config.json",
+      "size": 1402,
+      "sha1": "acd54ada18c0ab66f9ed186013fbe03efd0d91cd"
+    },
+    {
+      "path": "export/servers/1562735431051903090/config.md",
+      "size": 1740,
+      "sha1": "dcf4b75697bdcfbf82e7bb9d950374ab39311257"
+    },
+    {
+      "path": "export/servers/1562735431051903090/data.json",
+      "size": 235,
+      "sha1": "674ccf343214588e0560cee48b2947c8df57b848"
+    },
+    {
+      "path": "export/servers/1562735431051903090/database.json",
+      "size": 5320,
+      "sha1": "b3e71e4fe713eeb2710d6dfdf11d23030075bf84"
+    },
+    {
+      "path": "export/servers/1564620144527806506/config.json",
+      "size": 3455,
+      "sha1": "25248947f3c6e312e92acf172bf75dbb05d3d49d"
+    },
+    {
+      "path": "export/servers/1564620144527806506/config.md",
+      "size": 3767,
+      "sha1": "7cadbef48739c3c0f3498f60b2b11e4b0b69600f"
+    },
+    {
+      "path": "export/servers/1564620144527806506/data.json",
+      "size": 1022,
+      "sha1": "f38fb2efbe4e3bdc893f28fa89446a5543fbc092"
+    },
+    {
+      "path": "export/servers/1564620144527806506/database.json",
+      "size": 8901,
+      "sha1": "d49eb6145bf8384d48f7f408f4b4001d253365a0"
+    },
+    {
+      "path": "export/servers/1566468143516221550/config.json",
+      "size": 1404,
+      "sha1": "3452b21455e9f8631de119603230d3646c962704"
+    },
+    {
+      "path": "export/servers/1566468143516221550/config.md",
+      "size": 1743,
+      "sha1": "fd177fa646f243c5ce35ff157a8770374d20614b"
+    },
+    {
+      "path": "export/servers/1566468143516221550/data.json",
+      "size": 235,
+      "sha1": "c7cc452f26bbe6e6456d72fd82c3e3a8010b8d27"
+    },
+    {
+      "path": "export/servers/1566468143516221550/database.json",
+      "size": 1979,
+      "sha1": "b51575c2eafb5665a7c23de566cc0737e21a36cc"
+    },
+    {
+      "path": "export/servers/1569042863465963680/config.json",
+      "size": 1394,
+      "sha1": "770a5d0ed17b55a76cbf8f077e78816b08301d6a"
+    },
+    {
+      "path": "export/servers/1569042863465963680/config.md",
+      "size": 1734,
+      "sha1": "af3c95e633b83008bb891beeadf1ce5c0a159fd2"
+    },
+    {
+      "path": "export/servers/1569042863465963680/data.json",
+      "size": 235,
+      "sha1": "99a4e2956fbedc2f51bf33241a268b4408dd1816"
+    },
+    {
+      "path": "export/servers/1569526897614786571/config.json",
+      "size": 2106,
+      "sha1": "25905a9543c6c44026ae94fb281cc0718530cfa3"
+    },
+    {
+      "path": "export/servers/1569526897614786571/config.md",
+      "size": 2568,
+      "sha1": "0b21e6ee62a6d3363586e11849f7ed82ce5ba4ff"
+    },
+    {
+      "path": "export/servers/1569526897614786571/data.json",
+      "size": 950,
+      "sha1": "9559d057ed3f5cf92fa2d56bb651bb18045f9a3d"
+    },
+    {
+      "path": "export/servers/1569526897614786571/database.json",
+      "size": 756,
+      "sha1": "fa2514e411714562b4b4e935f3fe584b9059be71"
+    },
+    {
+      "path": "export/servers/1570937514917630063/config.json",
+      "size": 1391,
+      "sha1": "5fe9d1e9e207b38f712527b3eed406d209a1eda4"
+    },
+    {
+      "path": "export/servers/1570937514917630063/config.md",
+      "size": 1730,
+      "sha1": "c2a859b1c62086c3b048930207042bb8c8ae6f90"
+    },
+    {
+      "path": "export/servers/1570937514917630063/data.json",
+      "size": 235,
+      "sha1": "1e572950b699fcc8ff599846ce8190b12a7cc2da"
+    },
+    {
+      "path": "export/servers/1570937514917630063/database.json",
+      "size": 604644,
+      "sha1": "6daa6287909aff6567168143eaf17d4339c51792"
+    },
+    {
+      "path": "export/servers/1573601753965011035/config.json",
+      "size": 1400,
+      "sha1": "6f1115aca00bda7a821f42fab906979eaf98522d"
+    },
+    {
+      "path": "export/servers/1573601753965011035/config.md",
+      "size": 1740,
+      "sha1": "7663e5ad39aebfeed609b5dfd03eb2b85f774237"
+    },
+    {
+      "path": "export/servers/1573601753965011035/data.json",
+      "size": 235,
+      "sha1": "c279ae3de27d49e4ed836dd5d2cfab38f5b3267d"
+    },
+    {
+      "path": "export/servers/1574603839133192317/config.json",
+      "size": 1634,
+      "sha1": "7a5381830d1608b69f9a89f385aa468920627d29"
+    },
+    {
+      "path": "export/servers/1574603839133192317/config.md",
+      "size": 1998,
+      "sha1": "8e4b8d23136e183c5ff78b0ad7b957344a0e24b2"
+    },
+    {
+      "path": "export/servers/1574603839133192317/data.json",
+      "size": 235,
+      "sha1": "cd5e6ffb51d9f2f18529a71f39d8aab6d489d7e1"
+    },
+    {
+      "path": "export/servers/1574603839133192317/database.json",
+      "size": 81561,
+      "sha1": "6a9695d0c06f1af42a31f91df9c946c35d83d15b"
+    },
+    {
+      "path": "export/servers/1576383968163536979/config.json",
+      "size": 1399,
+      "sha1": "11bd471822beae10d4a4bd214643955cb13e4f94"
+    },
+    {
+      "path": "export/servers/1576383968163536979/config.md",
+      "size": 1739,
+      "sha1": "88a8f547ccd25aa71c873ca9e5c5b18c93c57d0f"
+    },
+    {
+      "path": "export/servers/1576383968163536979/data.json",
+      "size": 235,
+      "sha1": "8ccf232a100ef87d930a70cc4a8723f832eb9853"
+    },
+    {
+      "path": "export/servers/333949691962195969/config.json",
+      "size": 5639,
+      "sha1": "ff1b4dcade141798f4d09c304767b7ecf1c4e356"
+    },
+    {
+      "path": "export/servers/333949691962195969/config.md",
+      "size": 5889,
+      "sha1": "41c36dcd33db40138acb4971c5cb13036cd9cb45"
+    },
+    {
+      "path": "export/servers/333949691962195969/data.json",
+      "size": 533,
+      "sha1": "11171e182971cf4799fbfde3e9ca534808d6d6a1"
+    },
+    {
+      "path": "export/servers/333949691962195969/database.json",
+      "size": 2062,
+      "sha1": "0d44c080d97bb8ea08515969cbc279ac168a6e8f"
     },
     {
       "path": "main.py",
-      "size": 10824,
-      "sha1": "25e33832fb6a1fdc97dfc2863c150a6be6d0a8e6"
+      "size": 12269,
+      "sha1": "cc45a269420cb83d2e4673eb1b2ff28cbb88e507"
     },
     {
       "path": "requirements-tools.txt",
-      "size": 89,
-      "sha1": "069049c69f033d82c241d5224a396262b5ccc684"
+      "size": 94,
+      "sha1": "c7f7549b41fe6c0ad73538ea47136fa80d9f4731"
     },
     {
       "path": "requirements.txt",
-      "size": 54,
-      "sha1": "8f7d2c0b22944f071a718e44c3e0c9f72dbc5bd9"
+      "size": 85,
+      "sha1": "36bf870fe6636f06eead920b0444a16f616a3b67"
     },
     {
-      "path": "tools/make_assets.py",
-      "size": 7187,
-      "sha1": "20e4efd80e6f3a7734183bdced36556f93d37232"
+      "path": "tools/make_doodle_icons.py",
+      "size": 28025,
+      "sha1": "5ede9f86a752b9b53f6b0801eed730d13efc480e"
     },
     {
-      "path": "tools/make_game_icons.py",
-      "size": 6980,
-      "sha1": "3379eeec33e00ccdc3b75d8ef35b0a0ae588a7c4"
+      "path": "tools/make_icons.py",
+      "size": 28344,
+      "sha1": "1d1d431210a725dc125d929c3e2cf52c577e9de2"
+    },
+    {
+      "path": "tools/make_panel.py",
+      "size": 10470,
+      "sha1": "8dbd9160f3bd57c7b69837cfc595cfb452954e6b"
     },
     {
       "path": "tools/restore.py",
