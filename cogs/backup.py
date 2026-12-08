@@ -1,20 +1,14 @@
 """Webhook backup - TWO zips in one small message.
 
   kon_code.zip   code, assets, .env (token + webhook stay in unless BACKUP_REDACT=1), export/ (readable config)
-  kon_data.zip   data/ only: database, VC / AFK / self-role data  (upload it back with `$restore`)
+  kon_data.zip   data/ only: database, VC / AFK / self-role data  (upload it back with `$backupload`)
 
 Sent when the bot starts, every 30 seconds, and when it stops. Each backup is a new message; the previous one is
 deleted (BACKUP_MODE=keep keeps them all).
 
-`$restore` (owner) - attach data file(s) to the command, or REPLY to a message that has them, and everything is merged
+`$backupload` (owner) - attach data file(s) to the command, or REPLY to a message that has them, and everything is merged
 into the running bot. Works with: kon_data.zip (or an old full backup zip), a raw kon.db, db_dump.json, vc_data.json,
-afk_data.json, blacktea.json. Nothing is overwritten blindly: new rows are added, existing ones keep the bigger value.
-The reply shows what was loaded (players, shop, every feature's settings: tickets, giveaways, points ...), checks the
-file checksums and tells you when a file is only code (kon_code.zip has no data - nothing to load).
-
-Everything the bot saves is in kon.db (every setting of every feature) + vc_data.json + afk_data.json + blacktea.json, all inside
-kon_data.zip. Before each backup the bot first writes everything that is still only in memory (counted giveaway messages ...)
-to the database, and every backup checks the database (integrity + row counts) and records it in DATA_MANIFEST.json.
+afk_data.json, blacktea.json, tags.json. Nothing is overwritten blindly: new rows are added, existing ones keep the bigger value.
 """
 import asyncio
 import copy
@@ -29,7 +23,6 @@ import sqlite3
 import tempfile
 import time
 import zipfile
-from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
@@ -39,15 +32,13 @@ from discord.ext import commands, tasks
 
 from core import checks, export
 from core.config import PREFIX, AFK_FILE, BACKUP_MODE, BACKUP_REDACT, BACKUP_WEBHOOK, BASE, BLURPLE, DATA_DIR, BRAND
-from core.db import KNOWN_SETTINGS
 from core.errors import VCError
 from core.icons import I, ok
 
 log = logging.getLogger("kon.backup")
 
 SKIP_DIRS = {"__pycache__", ".git", ".venv", "venv", "node_modules", ".idea", ".vscode",
-             ".local", ".cache", ".pip", ".config", "site-packages", "pip-cache",
-             "icons"}   # host/pip folders are not part of the bot; "icons" = old assets/icons (emojis come from the server now)
+             ".local", ".cache", ".pip", ".config", "site-packages", "pip-cache"}   # host/pip folders are not part of the bot
 SKIP_FILES = {"kon.db", "kon.db-wal", "kon.db-shm", "leafy.db", "leafy.db-wal", "leafy.db-shm"}       # the live db is added as a consistent snapshot
 SECRET_LINE = re.compile(r"^(\s*(?:export\s+)?[A-Za-z0-9_]*(?:TOKEN|SECRET|PASSWORD|WEBHOOK)[A-Za-z0-9_]*\s*=).*$",
                          re.I | re.M)
@@ -58,80 +49,19 @@ REASONS = {"start": "Bot started", "interval": "Automatic (every 30s)", "change"
            "manual": "Manual refresh", "stop": "Bot stopped"}
 
 
-# readable names of the settings keys (kon.db -> settings table) - used by the $backupload report
-FEATURES = {
-    "points": "Souls", "shop": "Soul shop", "customvc": "Custom VC rules", "specialroles": "Special roles", "noprefix": "No-prefix", "aliases": "Aliases",
-    "rolecmds": "Role commands", "autoreact": "Autoreact", "aura": "Aura", "cmd_disable": "Command control",
-    "tickets": "Tickets", "giveaway": "Giveaways", "tictactoe": "Tic Tac Toe", "timetap": "TimeTap",
-    "timetap_stats": "TimeTap stats", "handfight": "Handfight", "handfight_stats": "Handfight stats",
-    "guessanime": "Guess the Anime", "guessanime_stats": "Guess the Anime stats",
-    "guessemoji": "Guess the Emoji", "guessemoji_stats": "Guess the Emoji stats",
-    "simonsays": "Simon Says", "simonsays_stats": "Simon Says stats", "imagehost": "Image links", "imagehost_host": "Image host channel",
-}
-
-
-def feature_name(key: str) -> str:
-    return FEATURES.get(key) or key.replace("_", " ").title()
-
-
-def describe_setting(key: str, data) -> str:
-    """One short phrase about what a settings row holds (shown in the $backupload report)."""
-    if not isinstance(data, dict):
-        return ""
-    if key == "tickets":
-        panels = data.get("panels") if isinstance(data.get("panels"), dict) else {"main": data}
-        cats = sum(len(p.get("categories") or []) for p in panels.values() if isinstance(p, dict))
-        return f"{len(panels)} panel{'s' if len(panels) != 1 else ''}, {cats} categories, {len(data.get('tickets') or {})} open"
-    if key == "giveaway":
-        return (f"{len(data.get('templates') or {})} templates, {len(data.get('active') or {})} running, "
-                f"{len(data.get('ended') or {})} ended, {len(data.get('deleted') or {})} restorable")
-    if key == "shop":
-        return "shop settings"
-    return ""
-
-
-def db_report(snapshot: str) -> dict:
-    """Checks a database snapshot (worker thread): integrity + row counts + how many settings rows of every feature."""
-    c = sqlite3.connect(snapshot)
-    try:
-        rep = {"integrity": c.execute("PRAGMA integrity_check").fetchone()[0], "tables": {}, "settings": {}}
-        for (name,) in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'").fetchall():
-            rep["tables"][name] = c.execute(f"SELECT COUNT(*) FROM {name}").fetchone()[0]
-        for key, n in c.execute("SELECT key, COUNT(*) FROM settings GROUP BY key"):
-            rep["settings"][key] = n
-        return rep
-    finally:
-        c.close()
-
-
 def redact_env(raw: bytes) -> bytes:
     return SECRET_LINE.sub(r"\1REMOVED", raw.decode("utf-8", "replace")).encode()
 
 
-# Allowlist: only the bot's own folders / files go into the code zip. Anything else lying in the project dir on the host
-# (.pythonlibs, .upm, .nix, lib/, bin/, logs, node caches, old export/ ...) used to be zipped too -> 2.5 MB bot became 11 MB.
-CODE_DIRS = {"cogs", "core", "tools", "assets", "data"} | {d for d in os.environ.get("BACKUP_EXTRA_DIRS", "").split(",") if d.strip()}
-CODE_TOP_EXT = (".py", ".md", ".txt", ".json", ".toml", ".yml", ".yaml", ".cfg", ".ini")
-CODE_TOP_NAMES = {".env", ".gitignore", "LICENSE", "Procfile", "Dockerfile"}
-
-
 def iter_files(base: Path):
     """(relative posix name, Path) of every file that belongs in the backup."""
-    for entry in sorted(base.iterdir(), key=lambda e: e.name):
-        if entry.is_file():
-            if entry.name in CODE_TOP_NAMES or (entry.suffix in CODE_TOP_EXT and entry.name != "BACKUP_MANIFEST.json"):
-                if entry.name not in SKIP_FILES:
-                    yield entry.name, entry
-            continue
-        if entry.name not in CODE_DIRS:             # export/ is skipped on purpose: it is rebuilt fresh in build_zip
-            continue
-        for root, dirs, files in os.walk(entry):
-            dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
-            for f in sorted(files):
-                if f in SKIP_FILES or f.endswith((".pyc", ".tmp", ".zip")):
-                    continue                # .zip = older backups lying around (would nest / bloat)
-                p = Path(root) / f
-                yield p.relative_to(base).as_posix(), p
+    for root, dirs, files in os.walk(base):
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+        for f in sorted(files):
+            if f in SKIP_FILES or f.endswith((".pyc", ".tmp", ".zip")) or f == "BACKUP_MANIFEST.json":
+                continue                # .zip = older backups lying around (would nest / bloat); the manifest is rebuilt each time
+            p = Path(root) / f
+            yield p.relative_to(base).as_posix(), p
 
 
 def build_zip(base: Path, db_snapshot: Optional[str], meta: dict, cfg_export: Optional[dict] = None):
@@ -177,7 +107,6 @@ def build_zip(base: Path, db_snapshot: Optional[str], meta: dict, cfg_export: Op
             if db_snapshot:
                 for name, data in export.db_extras(db_snapshot, cfg_export["names"]).items():
                     add(name, data)
-        report = db_report(db_snapshot) if db_snapshot else None
         listing = [{"path": n, "size": s, "sha1": h} for n, (s, h) in sorted(files.items())]
         code_files = [f for f in listing if not f["path"].startswith("data/")]
         data_files = [f for f in listing if f["path"].startswith("data/")]
@@ -186,24 +115,23 @@ def build_zip(base: Path, db_snapshot: Optional[str], meta: dict, cfg_export: Op
             "restore": ["unzip", "put your DISCORD_TOKEN (and BACKUP_WEBHOOK) back into .env",
                         "pip install -r requirements.txt", "python main.py",
                         "then send kon_data.zip with $backupload to bring the data back"]}, indent=2))
-        dz.writestr("DATA_MANIFEST.json", json.dumps({**meta, "kind": "data", "files": data_files, "database": report,
+        dz.writestr("DATA_MANIFEST.json", json.dumps({**meta, "kind": "data", "files": data_files,
                                                       "restore": ["send this zip with $backupload"]}, indent=2))
-    return {"code": code_buf.getvalue(), "data": data_buf.getvalue(), "digest": digest.hexdigest(), "files": files, "report": report,
+    return {"code": code_buf.getvalue(), "data": data_buf.getvalue(), "digest": digest.hexdigest(), "files": files,
             "env_keys": env_keys, "env_removed": env_removed, "raw_total": sum(s for s, _ in files.values())}
 
 
 # ------------------------------------------------------------------ $backupload: merge data zips into the live bot
 UPLOAD_LIMIT = 64 * 1024 * 1024
-DATA_ENTRY = re.compile(r"(?:^|/)data/((?:kon\.db|leafy\.db|vc_data\.json|afk_data\.json|blacktea\.json|selfrole/[^/]+))$")
+DATA_ENTRY = re.compile(r"(?:^|/)data/((?:kon\.db|leafy\.db|vc_data\.json|afk_data\.json|blacktea\.json|tags\.json|selfrole/[^/]+))$")
 
 
 def _cols(c: sqlite3.Connection, schema: str, table: str) -> list[str]:
     return [r[1] for r in c.execute(f"PRAGMA {schema}.table_info({table})")]
 
 
-def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, detail: Optional[dict] = None) -> dict:
-    """Merge a backup database into the live one. Returns {table: rows added/changed}.
-    `detail` (optional) is filled with: features {settings key: rows changed}, notes {key: text}, guilds {ids in the backup}."""
+def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False) -> dict:
+    """Merge a backup database into the live one. Returns {table: rows added/changed}."""
     added: dict[str, int] = {}
     chk = sqlite3.connect(src_path)
     try:
@@ -215,10 +143,6 @@ def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, det
     live.execute("ATTACH DATABASE ? AS src", (src_path,))
     try:
         tables = {r[0] for r in live.execute("SELECT name FROM src.sqlite_master WHERE type='table'")}
-        if detail is not None:
-            for t in ("users", "settings", "shop_items"):
-                if t in tables:
-                    detail.setdefault("guilds", set()).update(r[0] for r in live.execute(f"SELECT DISTINCT guild_id FROM src.{t}"))
         with live:
             def n(table):
                 return live.execute(f"SELECT COUNT(*) FROM main.{table}").fetchone()[0]
@@ -251,15 +175,6 @@ def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, det
                 live.execute(
                     "UPDATE shop_items SET position=(SELECT COUNT(*) FROM shop_items s2 WHERE "
                     "s2.guild_id=shop_items.guild_id AND s2.id<=shop_items.id) WHERE position IS NULL")
-                if replace:                          # a restore: the backup's price / stock / emoji / order win for items that exist
-                    live.execute(
-                        "UPDATE main.shop_items SET "
-                        "price=(SELECT s.price FROM src.shop_items s WHERE s.guild_id=main.shop_items.guild_id AND s.role_id=main.shop_items.role_id), "
-                        "stock=(SELECT s.stock FROM src.shop_items s WHERE s.guild_id=main.shop_items.guild_id AND s.role_id=main.shop_items.role_id), "
-                        "emoji=(SELECT s.emoji FROM src.shop_items s WHERE s.guild_id=main.shop_items.guild_id AND s.role_id=main.shop_items.role_id), "
-                        + ("position=COALESCE((SELECT s.position FROM src.shop_items s WHERE s.guild_id=main.shop_items.guild_id "
-                           "AND s.role_id=main.shop_items.role_id), position) " if has_pos else "position=position ")
-                        + "WHERE EXISTS (SELECT 1 FROM src.shop_items s WHERE s.guild_id=main.shop_items.guild_id AND s.role_id=main.shop_items.role_id)")
                 added["shop items"] = n("shop_items") - before
             if "purchases" in tables:
                 before = n("purchases")
@@ -278,8 +193,6 @@ def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, det
             if "settings" in tables:
                 touched = 0
                 for gid, key, val in live.execute("SELECT guild_id,key,value FROM src.settings").fetchall():
-                    if key not in KNOWN_SETTINGS:                  # old backups may still carry removed features (Ludo ...)
-                        continue
                     try:
                         incoming = json.loads(val)
                     except ValueError:
@@ -288,11 +201,6 @@ def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, det
                     if row is None:
                         live.execute("INSERT INTO main.settings(guild_id,key,value) VALUES(?,?,?)", (gid, key, val))
                         touched += 1
-                        if detail is not None:
-                            detail.setdefault("features", {})[key] = detail.get("features", {}).get(key, 0) + 1
-                            note = describe_setting(key, incoming)
-                            if note:
-                                detail.setdefault("notes", {}).setdefault(key, []).append(note)
                         continue
                     try:
                         current = json.loads(row[0])
@@ -303,11 +211,6 @@ def merge_db(live: sqlite3.Connection, src_path: str, replace: bool = False, det
                         live.execute("UPDATE main.settings SET value=? WHERE guild_id=? AND key=?",
                                      (json.dumps(merged), gid, key))
                         touched += 1
-                        if detail is not None:
-                            detail.setdefault("features", {})[key] = detail.get("features", {}).get(key, 0) + 1
-                            note = describe_setting(key, merged)
-                            if note:
-                                detail.setdefault("notes", {}).setdefault(key, []).append(note)
                 added["settings"] = touched
     finally:
         live.execute("DETACH DATABASE src")
@@ -343,12 +246,8 @@ def dump_to_db(dump: dict, path: str, live: sqlite3.Connection):
 DATA_EXT = (".zip", ".db", ".sqlite", ".sqlite3", ".json")
 
 
-class CodeBackup(VCError):
-    """The zip is a code backup (kon_code.zip): that is fine, it just has no data to load."""
-
-
 def deep_override(live, incoming):
-    """Like deep_fill, but the BACKUP wins for every setting it has (`$restore replace`). Lists are joined without duplicates."""
+    """Like deep_fill, but the BACKUP wins for every setting it has (`$backupload replace`). Lists are joined without duplicates."""
     if isinstance(live, dict) and isinstance(incoming, dict):
         for k, v in incoming.items():
             live[k] = deep_override(live[k], v) if k in live else copy.deepcopy(v)
@@ -448,7 +347,7 @@ class Backup(commands.Cog):
         async with self._lock:
             try:
                 self._first = False
-                self.flush_all()                         # data that is only in memory goes into the files / database first
+                self.store.flush()
                 snap = tempfile.NamedTemporaryFile(suffix=".db", delete=False)
                 snap.close()
                 counter = int(self.cfg.get("count", 0)) + 1
@@ -461,15 +360,10 @@ class Backup(commands.Cog):
                 finally:
                     Path(snap.name).unlink(missing_ok=True)
                 self._fp = self.fingerprint()
-                rep_ = info.get("report") or {}
-                if rep_ and rep_.get("integrity") != "ok":
-                    log.error("backup database check FAILED: %s", rep_.get("integrity"))
-                    self.last_error = f"database check: {rep_.get('integrity')}"
                 await self._push(status, reason, info, counter)
                 self._last_push = time.monotonic()
                 self.last_ok = time.time()
-                if not (rep_ and rep_.get("integrity") != "ok"):
-                    self.last_error = None
+                self.last_error = None
                 if counter == 1 or reason in ("start", "manual"):
                     log.info("backup #%d sent to webhook (%s)", counter, REASONS.get(reason, reason))
                 return True
@@ -478,20 +372,6 @@ class Backup(commands.Cog):
                 log.error("backup failed: %s", self.last_error, exc_info=True)
                 self._last_push = time.monotonic()
                 return False
-
-    def flush_all(self):
-        """Write everything that lives only in memory: vc_data.json and every cog that keeps unsaved data (giveaway counters ...)."""
-        try:
-            self.store.flush()
-        except Exception:
-            log.exception("store flush failed")
-        for cog in list(self.bot.cogs.values()):
-            fp = getattr(cog, "flush_pending", None)
-            if callable(fp):
-                try:
-                    fp()
-                except Exception:
-                    log.exception("flush of %s failed", type(cog).__name__)
 
     def export_config(self) -> Optional[dict]:
         """Readable server config (names resolved from the discord cache). Never allowed to break the backup."""
@@ -515,8 +395,7 @@ class Backup(commands.Cog):
         e.description = (f"{'Online' if online else 'Offline'} · {REASONS.get(reason, reason)} · <t:{now}:R>\n"
                          f"Code `{human(len(info['code']))}` · Data `{human(len(info['data']))}`"
                          + (f"\n{I.s('warning')} Too big to upload, status only." if skipped else ""))
-        e.set_footer(text=f"{len(self.bot.guilds)} servers · {db['users']} players · {db['settings']} settings · "
-                          f"{len(self.store.data['vcs'])} VCs" + (" · db ✓" if (info.get("report") or {}).get("integrity") == "ok" else ""))
+        e.set_footer(text=f"{len(self.bot.guilds)} servers · {db['users']} players · {len(self.store.data['vcs'])} VCs")
         return e
 
     def fmt_up(self) -> str:
@@ -620,8 +499,8 @@ class Backup(commands.Cog):
     @commands.command(name="backupload", aliases=["bload", "bupload"])
     @checks.true_owner_only()
     async def backupload(self, ctx: commands.Context, mode: str = ""):
-        """Reply to a data file (kon_data.zip, kon.db, db_dump.json ...) with `$restore`, or attach it to the command.
-        `$restore replace` = every setting from the backup wins (links, banners, panels ...) - use it to restore a fresh bot."""
+        """Reply to a data file (kon_data.zip, kon.db, db_dump.json ...) with `$backupload`, or attach it to the command.
+        `$backupload replace` = every setting from the backup wins (links, banners, panels ...) - use it to restore a fresh bot."""
         replace = mode.strip().lower() in ("replace", "restore", "overwrite", "full")
         atts = list(ctx.message.attachments)
         ref = ctx.message.reference
@@ -635,113 +514,41 @@ class Backup(commands.Cog):
                     msg = None
             if msg is not None:
                 atts += list(msg.attachments)
-        atts = [a for a in atts if a.filename.lower().endswith(DATA_EXT)][:10]
+        atts = [a for a in atts if a.filename.lower().endswith(DATA_EXT)]
         if not atts:
-            raise VCError("Reply to a data file (zip / db / json) with `$restore`, or attach it to the command.")
-        t0 = time.monotonic()
-        status = await ctx.reply(embed=discord.Embed(
-            color=BLURPLE, description=f"{I.s('hourglass')} Loading **{len(atts)}** file{'s' if len(atts) != 1 else ''}..."),
-            mention_author=False)
-        self.flush_all()                  # unsaved in-memory data goes into the database FIRST, so the merge can't lose it
-        results, changed, problems, guilds, meta = [], 0, 0, set(), {}
-        for a in atts:
-            res = {"name": a.filename, "icon": I.s("check"), "lines": []}
-            detail: dict = {}
-            if a.size > UPLOAD_LIMIT:
-                res.update(icon=I.s("cross"), lines=["This file is too big (max 64 MB)."])
-                problems += 1
-            else:
+            raise VCError("Reply to a data file (zip / db / json) with `$backupload`, or attach it to the command.")
+        lines = []
+        async with ctx.typing():
+            for a in atts[:10]:
+                if a.size > UPLOAD_LIMIT:
+                    lines.append(f"{I.s('cross')} `{a.filename}` is too big.")
+                    continue
                 try:
-                    got = await self.merge_file(await a.read(), a.filename, replace, detail)
-                except CodeBackup as e:
-                    res.update(icon=I.s("info"), lines=[str(e)])
+                    raw = await a.read()
+                    got = await self.merge_file(raw, a.filename, replace)
                 except VCError as e:
-                    res.update(icon=I.s("cross"), lines=[str(e)])
-                    problems += 1
+                    lines.append(f"{I.s('cross')} `{a.filename}`: {e}")
+                    continue
                 except (zipfile.BadZipFile, OSError, sqlite3.Error, ValueError, KeyError, TypeError, AttributeError) as e:
                     log.warning("backupload failed for %s: %r", a.filename, e, exc_info=True)
-                    res.update(icon=I.s("cross"), lines=["I couldn't read this file (damaged or not a Kon data file)."])
-                    problems += 1
-                else:
-                    res["lines"] = self.report_lines(got, detail)
-                    if detail.get("verified") and detail["verified"][1]:
-                        res["icon"] = I.s("warning")
-                    changed += 1 if any(got.values()) else 0
-                    guilds |= detail.get("guilds", set())
-                    meta = meta or detail.get("meta") or {}
-            results.append(res)
+                    lines.append(f"{I.s('cross')} `{a.filename}` couldn't be read.")
+                    continue
+                lines.append(f"{I.s('check')} `{a.filename}`: " + (", ".join(f"{v} {k}" for k, v in got.items() if v) or "nothing new"))
         self.reset_caches()
-        warned = any(r["icon"] == I.s("warning") for r in results)
-        if not problems and not warned:
-            # short and clean: tick + how many servers' data got loaded
-            if changed:
-                n = len(guilds)
-                text = f"{I.s('check')} **Backup loaded** · data of **{n}** server{'s' if n != 1 else ''}"
-                e = discord.Embed(color=0x57F287, description=text)
-            else:
-                infos = [ln for r in results if r["icon"] == I.s("info") for ln in r["lines"]]
-                text = "\n".join(infos)[:300] if infos else f"{I.s('check')} Everything is already in the bot"
-                e = discord.Embed(color=BRAND, description=text)
-            try:
-                await status.edit(embed=e)
-            except discord.HTTPException:
-                await ctx.reply(embed=e, mention_author=False)
-            return
-        title, color = ("Loaded with problems", 0xFEE75C) if problems else ("Backup loaded (check the warning)", 0xFEE75C)
-        e = discord.Embed(title=f"{I.s('warning')} {title}", color=color)
-        head = []
-        if meta.get("backup_number"):
-            head.append(f"Backup **#{meta['backup_number']}** of `{meta.get('bot', 'Kon')}`")
-        head.append("**Replace** mode - the settings of the backup win." if replace else "**Merge** mode - what the bot has stays, the missing is added.")
-        e.description = "\n".join(head)
-        for res in results:
-            e.add_field(name=f"{res['icon']} {res['name']}"[:256], value="\n".join(res["lines"])[:1024] or "-", inline=False)
-        if guilds:
-            names = [(self.bot.get_guild(g).name if self.bot.get_guild(g) else f"`{g}`") for g in sorted(guilds)]
-            e.add_field(name=f"Servers in the backup ({len(names)})", value=", ".join(names)[:1024], inline=False)
-        e.set_footer(text=f"{time.monotonic() - t0:.1f}s · live now, no restart needed")
-        try:
-            await status.edit(embed=e)
-        except discord.HTTPException:
-            await ctx.reply(embed=e, mention_author=False)
+        await ctx.reply("\n".join(lines), mention_author=False)
 
-    @staticmethod
-    def report_lines(got: dict, detail: dict) -> list:
-        """What one data file changed, in plain words."""
-        lines = []
-        ver = detail.get("verified")
-        if ver:
-            lines.append(f"{I.s('check')} Checksums OK ({ver[0]} files)" if not ver[1]
-                         else f"{I.s('warning')} **{ver[1]}** file(s) don't match their checksum - the backup may be damaged")
-        counts = [f"**{got[k]:,}** {k}" for k in ("players", "badges", "shop items", "purchases") if got.get(k)]
-        if counts:
-            lines.append("• " + " · ".join(counts))
-        feats = detail.get("features") or {}
-        if got.get("settings") or feats:
-            parts = []
-            for key in sorted(feats, key=feature_name):
-                note = (detail.get("notes") or {}).get(key)
-                parts.append(feature_name(key) + (f" ({note[0]})" if note and len(note) == 1 else ""))
-            lines.append(f"• **{got.get('settings', len(feats))}** settings: " + (", ".join(parts) if parts else "merged"))
-        for k in ("VC / server settings", "AFK", "BlackTea channels", "banners"):
-            if got.get(k):
-                lines.append(f"• **{got[k]}** {k}" if k != "VC / server settings" else f"• {k} (self roles, VC panel, extra owners ...)")
-        if len(lines) == (1 if ver else 0):
-            lines.append("• already up to date - nothing new in it")
-        return lines
-
-    async def merge_file(self, raw: bytes, filename: str, replace: bool = False, detail: Optional[dict] = None) -> dict:
+    async def merge_file(self, raw: bytes, filename: str, replace: bool = False) -> dict:
         """One data file (zip / db / json) -> merged into the running bot. Returns {what: count}."""
         name = filename.lower()
         if name.endswith(".zip"):
-            return await self.merge_zip(raw, replace, detail)
+            return await self.merge_zip(raw, replace)
         out: dict[str, int] = {}
         if name.endswith((".db", ".sqlite", ".sqlite3")):
             tmp = tempfile.NamedTemporaryFile(suffix=".db", delete=False)
             try:
                 tmp.write(raw)
                 tmp.close()
-                for k, v in merge_db(self.bot.db.conn, tmp.name, replace, detail).items():
+                for k, v in merge_db(self.bot.db.conn, tmp.name, replace).items():
                     out[k] = out.get(k, 0) + v
             finally:
                 Path(tmp.name).unlink(missing_ok=True)
@@ -754,10 +561,14 @@ class Backup(commands.Cog):
             try:
                 tmp.close()
                 dump_to_db(data, tmp.name, self.bot.db.conn)
-                for k, v in merge_db(self.bot.db.conn, tmp.name, replace, detail).items():
+                for k, v in merge_db(self.bot.db.conn, tmp.name, replace).items():
                     out[k] = out.get(k, 0) + v
             finally:
                 Path(tmp.name).unlink(missing_ok=True)
+        elif isinstance(data.get("tags"), dict) and "guilds" not in data:       # data/tags.json
+            n = self.merge_tags(data, replace)
+            if n:
+                out["Tags"] = n
         elif any(k in data for k in ("guilds", "vcs", "selfroles", "vc_setup", "guild_owners")):
             if self.merge_store(data, replace):
                 out["VC / server settings"] = 1
@@ -772,40 +583,22 @@ class Backup(commands.Cog):
             raise VCError("I don't know this json file. Use kon_data.zip, kon.db or db_dump.json.")
         return out
 
-    async def merge_zip(self, raw: bytes, replace: bool = False, detail: Optional[dict] = None) -> dict:
+    async def merge_zip(self, raw: bytes, replace: bool = False) -> dict:
         z = zipfile.ZipFile(io.BytesIO(raw))
-        names = set(z.namelist())
         found: dict[str, str] = {}
         for name in z.namelist():
             m = DATA_ENTRY.search(name.replace("\\", "/"))
             if m and ".." not in name.split("/") and not name.endswith("/"):
                 found["kon.db" if m.group(1) == "leafy.db" else m.group(1)] = name      # old Leafy backups still load
         if not found:
-            if "main.py" in names or "BACKUP_MANIFEST.json" in names or any(n.startswith("cogs/") for n in names):
-                raise CodeBackup("This is the **code** backup (bot files, assets, `.env`). It has no data inside, so there is "
-                                 "nothing to load - your data is in `kon_data.zip`. Use `tools/restore.py` to set up the code.")
-            raise VCError("There is no `data/` folder inside this zip.")
-        if detail is not None and "DATA_MANIFEST.json" in names:         # checksum of every file against the manifest
-            try:
-                mf = json.loads(z.read("DATA_MANIFEST.json"))
-                good = bad = 0
-                for f in mf.get("files", []):
-                    if f.get("path") in names:
-                        if hashlib.sha1(z.read(f["path"])).hexdigest() == f.get("sha1"):
-                            good += 1
-                        else:
-                            bad += 1
-                detail["verified"] = (good, bad)
-                detail["meta"] = {k: mf.get(k) for k in ("bot", "created", "backup_number", "reason")}
-            except (ValueError, KeyError, zipfile.BadZipFile):
-                pass
+            raise VCError("No `data/` folder inside.")
         out: dict[str, int] = {}
         if "kon.db" in found:
             tmp = tempfile.NamedTemporaryFile(suffix=".db", delete=False)
             try:
                 tmp.write(z.read(found["kon.db"]))
                 tmp.close()
-                for k, v in merge_db(self.bot.db.conn, tmp.name, replace, detail).items():
+                for k, v in merge_db(self.bot.db.conn, tmp.name, replace).items():
                     out[k] = out.get(k, 0) + v
             finally:
                 Path(tmp.name).unlink(missing_ok=True)
@@ -819,6 +612,10 @@ class Backup(commands.Cog):
         if "blacktea.json" in found:
             if self.merge_blacktea(json.loads(z.read(found["blacktea.json"]))):
                 out["BlackTea channels"] = 1
+        if "tags.json" in found:
+            n = self.merge_tags(json.loads(z.read(found["tags.json"])), replace)
+            if n:
+                out["Tags"] = n
         # Banners are saved as LINKS (banner_url / banner_ref inside vc_data.json, merged above). Only an OLD backup
         # still carries the image file: it is turned into a link right away and the file is deleted again, so no
         # GIF / image stays in data/ or in the next backup.
@@ -855,6 +652,33 @@ class Backup(commands.Cog):
         save_settings(cog.settings)
         return True
 
+    def merge_tags(self, inc: dict, replace: bool = False) -> int:
+        """data/tags.json -> merged into the running Tags cog (live tags win; `replace` = the backup wins). Returns tags added."""
+        cog = self.bot.get_cog("Tags")                     # None = the cog isn't loaded
+        if cog is None or not isinstance(inc.get("tags"), dict):
+            return 0
+        from cogs.tags import save_tags, slug
+        clean: dict = {}
+        for gid, items in inc["tags"].items():             # only well-formed tags are taken over
+            if not str(gid).isdigit() or not isinstance(items, dict):
+                continue
+            for k, t in items.items():
+                key = slug(str(k))
+                if key and isinstance(t, dict) and isinstance(t.get("text"), str) and t["text"].strip():
+                    rec = {kk: t[kk] for kk in ("title", "text", "image", "created") if isinstance(t.get(kk), (str, int))}
+                    if isinstance(t.get("color"), int) and 0 <= t["color"] <= 0xFFFFFF:
+                        rec["color"] = t["color"]
+                    clean.setdefault(str(gid), {})[key] = rec
+        if not clean:
+            return 0
+        count = lambda: sum(len(v) for v in cog.data["tags"].values() if isinstance(v, dict))
+        before, snap = count(), json.dumps(cog.data, sort_keys=True)
+        (deep_override if replace else deep_fill)(cog.data["tags"], clean)
+        if json.dumps(cog.data, sort_keys=True) == snap:
+            return 0
+        save_tags(cog.data)
+        return max(count() - before, 1)
+
     def merge_store(self, inc: dict, replace: bool = False) -> bool:
         fill = deep_override if replace else deep_fill
         d = self.store.data
@@ -882,9 +706,8 @@ class Backup(commands.Cog):
             return 0
         n = 0
         for k, v in (inc.get("afk") or {}).items():
-            key = cog.parse_key(k, v)
-            if key and key not in cog.afk:
-                cog.afk[key] = v
+            if int(k) not in cog.afk:
+                cog.afk[int(k)] = v
                 n += 1
         for k, v in (inc.get("tag") or {}).items():
             cog.tag_enabled.setdefault(int(k), v)

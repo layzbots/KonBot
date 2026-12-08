@@ -23,11 +23,8 @@ from datetime import datetime, timezone
 
 import discord
 
-from .db import KNOWN_SETTINGS
-
 SNOWFLAKE_MIN = 10 ** 15
-TABLES = ("users", "channel_progress", "badges", "shop_items", "purchases", "settings", "point_log",
-          "left_members", "aura_log", "transfer_log")
+TABLES = ("users", "channel_progress", "badges", "shop_items", "purchases", "settings", "point_log")
 MAX_LOG_ROWS_IN_JSON = 50000        # point_log is always complete inside data/kon.db
 
 
@@ -163,24 +160,6 @@ def _guild_ids(bot) -> list:
     return sorted(ids)
 
 
-def slim_settings(raw: dict) -> dict:
-    """Giveaway records hold every entry / counted message - in the readable report only their sizes are shown
-    (the full data is in data/kon.db, export/db_dump.json and export/servers/<id>/database.json)."""
-    out = dict(raw)
-    g = out.get("giveaway")
-    if isinstance(g, dict):
-        g = dict(g)
-        for pool in ("active", "ended", "deleted"):
-            recs = g.get(pool)
-            if isinstance(recs, dict):
-                g[pool] = {mid: {**{k: v for k, v in r.items() if k not in ("entries", "counts", "inv", "task")},
-                                 "entries": len(r.get("entries") or []), "users_with_counted_messages": len(r.get("counts") or {}),
-                                 "inviters": len(r.get("inv") or {}), "task_done": len(r.get("task") or [])}
-                           if isinstance(r, dict) else r for mid, r in recs.items()}
-        out["giveaway"] = g
-    return out
-
-
 def collect(bot, afk_data: dict) -> dict:
     """-> {'json': bytes, 'md': bytes, 'names': {'gid:uid': name}, 'summary': [..lines for the embed..], 'files': {..}}"""
     st, db = bot.store.data, bot.db
@@ -196,15 +175,13 @@ def collect(bot, afk_data: dict) -> dict:
         vcs = {cid: rec for cid, rec in st.get("vcs", {}).items() if rec.get("guild") == gid}
         raw_settings = {}
         for key, val in db.conn.execute("SELECT key,value FROM settings WHERE guild_id=?", (gid,)):
-            if key not in KNOWN_SETTINGS:                     # leftovers of removed features are not exported
-                continue
             try:
                 raw_settings[key] = json.loads(val)
             except Exception:
                 raw_settings[key] = val
         shop_items = db.shop_list(gid)
         afk = {u: v for u, v in afk_all.items() if str(v.get("guild_id")) == str(gid)}
-        afk_view = {u.split(":")[-1]: {"reason": v.get("reason"), "since": v.get("since"), "old_nick": v.get("old_nick"),
+        afk_view = {u: {"reason": v.get("reason"), "since": v.get("since"), "old_nick": v.get("old_nick"),
                         "mentions_waiting": len(v.get("mentions", []))} for u, v in afk.items()}
         players = db.conn.execute("SELECT COUNT(*) FROM users WHERE guild_id=?", (gid,)).fetchone()[0]
         for (uid,) in db.conn.execute("SELECT user_id FROM users WHERE guild_id=?", (gid,)):
@@ -233,22 +210,20 @@ def collect(bot, afk_data: dict) -> dict:
             "aura": raw_settings.get("aura"),
             "custom_vc_rules": raw_settings.get("customvc"),
             "tictactoe": raw_settings.get("tictactoe"),
-            "game_channels": {
+            "game_channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)": {
                 "tictactoe": (raw_settings.get("tictactoe") or {}).get("channel"),
                 "blacktea": ((bot.get_cog("BlackTea").settings.get("channels", {}) if bot.get_cog("BlackTea") else {}).get(str(gid))),
                 "timetap": (raw_settings.get("timetap") or {}).get("channel"),
-                "handfight": (raw_settings.get("handfight") or {}).get("channel"),
-                "guessanime": (raw_settings.get("guessanime") or {}).get("channel"),
-                "guessemoji": (raw_settings.get("guessemoji") or {}).get("channel"),
-                "simonsays": (raw_settings.get("simonsays") or {}).get("channel")},
-            "game_stats": {k: raw_settings.get(k + "_stats") for k in ("timetap", "handfight", "guessanime", "guessemoji", "simonsays")},
+                "handfight": (raw_settings.get("handfight") or {}).get("channel")},
+            "game_stats (TimeTap, Handfight)": {"timetap": raw_settings.get("timetap_stats"),
+                                                "handfight": raw_settings.get("handfight_stats")},
+            "webhook_sender (name, avatar, embed, images)": raw_settings.get("webhook"),
             "saved_images ($tolink names -> links)": raw_settings.get("imagehost"),
+            "tags ($tag create)": ((bot.get_cog("Tags").data["tags"].get(str(gid)) if bot.get_cog("Tags") else None) or None),
             "command_disable ($disablecommand)": raw_settings.get("cmd_disable"),
             "extra_owners": [res.ref(i) for i in st.get("guild_owners", {}).get(str(gid), [])],
             "afk": {"tag_enabled": afk_data.get("tag", {}).get(str(gid), True), "users": afk_view},
-            "tickets (panels, categories, open tickets)": raw_settings.get("tickets"),
-            "giveaways (templates, running, ended)": slim_settings({"giveaway": raw_settings.get("giveaway")}).get("giveaway"),
-            "all_settings_raw": slim_settings(raw_settings),
+            "all_settings_raw": raw_settings,
             "players_in_database": players,
         }
         guilds_out[str(gid)] = cfg
@@ -259,14 +234,14 @@ def collect(bot, afk_data: dict) -> dict:
         for head, key in (("Custom VC (join-to-create + control panel + live VCs)", "custom_vc"),
                           ("Custom VC protection ($customvc config)", "custom_vc_rules"),
                           ("Self roles ($setsr / $editsr)", "self_roles"),
-                          ("Souls ($souls config)", "points_settings"), ("Soul shop", "shop"),
+                          ("Points ($point config)", "points_settings"), ("Point shop", "shop"),
                           ("No-prefix", "no_prefix"), ("Aliases", "aliases"), ("Role commands ($setrole)", "role_commands"),
-                          ("Tickets ($ticket)", "tickets (panels, categories, open tickets)"),
-                          ("Giveaways ($giveaway)", "giveaways (templates, running, ended)"),
                           ("Autoreact", "autoreact"), ("Aura ($aura config)", "aura"), ("Tic Tac Toe channel", "tictactoe"),
-                          ("Game channels", "game_channels"),
-                          ("Game stats", "game_stats"),
+                          ("Game channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)", "game_channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)"),
+                          ("Game stats (TimeTap, Handfight)", "game_stats (TimeTap, Handfight)"),
+                          ("Webhook sender (name, avatar, embed, images)", "webhook_sender (name, avatar, embed, images)"),
                           ("Saved images ($tolink)", "saved_images ($tolink names -> links)"),
+                          ("Tags ($tag)", "tags ($tag create)"),
                           ("Disabled commands", "command_disable ($disablecommand)"), ("Extra owners ($konextra - this server only)", "extra_owners"),
                           ("AFK", "afk"),
                           ("EVERYTHING saved for this server (raw settings, nothing left out)", "all_settings_raw")):

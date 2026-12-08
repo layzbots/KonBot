@@ -5,26 +5,6 @@
 > (old `leafy_data.zip` still works with `$backupload`); icons are uploaded as `kon_<name>` in the Yellow/Orange palette
 > (the old `lf_*` green emojis can be deleted in the Developer Portal -> Emojis). Buttons of panels posted before the rebrand keep working.
 
-## Latest changes
-- `$vcdeafen` / `$vcundeafen` are **bot owner only** now (bot owner + `$coowner`).
-- `$restore` answer is short: tick + "data of N servers". Problems / checksum warnings still show the full report.
-- `$info`: everyone sees Servers, Members, Latency, Uptime. Bot owner also sees unique members, Channels, Players (no Python line).
-- `$specialrole config` (admins) picks the special roles. People who HAVE such a role use `$specialrole @role #hex 🔥` (or attach / reply to a png, jpg, gif, or use a custom emoji) to change that role's colour + icon. `$specialrole @role none` removes the icon. Icons need Server Boost Level 2.
-- `$vc config` (same as `$customvc config`) adds the staff roles that can't be vc-banned, kicked, muted or deafened.
-
-- **Giveaways:** always-on alt catcher (accounts under 3 months can't join / win / count as invites); role prize no longer shows
-  "(permanent)" in the giveaway (only in the winner message); one title emoji; "Timer: 1 Day"; deleted giveaways can be restored
-  (Templates -> Restore: same entries, time left); Rules -> Bonus entries (role = 2, 3 ... entries).
-
-## What's new
-- **Games** (2-10 players, 15 s per question, speed points, scoreboard after every round, winner screen, Play Again):
-  `$guessanime`, `$guessemoji`, `$simonsays`. Each has `set`, `stats`, `top`, `stop`. Questions: `assets/guess_anime.json`, `assets/guess_emoji.json`.
-- **$transfer** moves points together with roles (button "Points: ON/OFF", Undo brings them back, works for people who left).
-- **$point add / remove / set / reset** accept a user ID, so people who left can be fixed too.
-- **$aura history [@member]** shows the graph; `$aura` itself is clean again.
-- **$pulse** draws a real latency graph (gateway + API, last 10 minutes).
-- Leftovers of removed features (Ludo, old webhook sender) are deleted from the database on start and are no longer exported or backed up.
-
 ## Setup
 1. `pip install -r requirements.txt` (discord.py **2.5+**)
 2. `.env`: `DISCORD_TOKEN=...` and `BACKUP_WEBHOOK=...` (see `.env.example`)
@@ -32,79 +12,6 @@
 4. Permissions: Manage Channels, Move Members, Mute Members, Manage Roles, View/Connect, Send Messages,
    Embed Links, Attach Files, Set Voice Channel Status (or Administrator). Shop roles must be **below** the bot's role.
 5. `python main.py`
-
-## Kon names, Studio & touches nobody else has (latest)
-Every command got a friendlier name. **The old names keep working** (they are aliases), saved aliases / `$cmdoff` rules / the dashboard are untouched, and `$help` shows the new name with "Old name: ...".
-
-| new name | old name |
-|---|---|
-| `$room` | `$vcinfo` |
-| `$lock` | `$vclock` |
-| `$unlock` | `$vcunlock` |
-| `$hide` | `$vchide` |
-| `$reveal` | `$vcunhide` |
-| `$boot` | `$vckick` |
-| `$banish` | `$vcban` |
-| `$pardon` | `$vcunban` |
-| `$allow` | `$vcpermit` |
-| `$allowall` | `$vcpermitall` |
-| `$handover` | `$vctransfer` |
-| `$hush` | `$vcmute` |
-| `$unhush` | `$vcunmute` |
-| `$deaf` | `$vcdeafen` |
-| `$undeaf` | `$vcundeafen` |
-| `$hushall` | `$vcmuteall` |
-| `$unhushall` | `$vcunmuteall` |
-| `$banlist` | `$vcbans` |
-| `$claim` | `$vcclaim` |
-| `$limit` | `$vclimit` |
-| `$rename` | `$vcrename` |
-| `$topic` | `$vcstatus` |
-| `$quality` | `$vcbitrate` |
-| `$nodrag` | `$denydrags` |
-| `$pullme` | `$dragme` |
-| `$pulse` | `$konping` |
-| `$about` | `$koninfo` |
-| `$coowner` | `$konextra` |
-| `$afkbadge` | `$afktag` |
-| `$getemoji` | `$addemoji` |
-| `$getsticker` | `$addsticker` |
-| `$panel` | `$interface` |
-| `$vcsetup` | `$customvc` |
-| `$restore` | `$backupload` |
-| `$cmdoff` | `$disablecommand` |
-| `$cmdon` | `$enablecommand` |
-| `$me` | `$profile` |
-| `$rank` | `$leaderboard` |
-| `$move` | `$transfer` |
-| `$unlink` | `$linkdel` |
-| `$react` | `$ar` |
-| `$cleanbots` | `$purgebot` |
-| `$clean` | `$purgemember` |
-| `$rolepanel` | `$setsr` |
-| `$editpanel` | `$editsr` |
-| `$points` | `$point` |
-
-New touches: **`$transfer` Studio** (works for people who left) · **`$pulse`** heartbeat graph of the last 12 minutes · **`$aura` memory** (graph of your last readings, best, streak, personal records) ·
-**`$help <word>`** searches commands by name / old name / what they do · **did-you-mean** for a mistyped command · **clean report** after `$clean` / `$cleanbots` · giveaway uses Kon icons.
-Icons are drawn by `python tools/make_icons.py` (Kon Glass style).
-
-## What is new
-- **Giveaways** (`$giveaway`, aliases `$giveway` `$gw` `$gcreate`) - now **easy**: one panel with 4 steps. **1 Details** (prize, winners, time, title,
-  description - the only step you need) · **2 Rules** (role, **N messages** with channels / categories skipped, **invite N people**, **"say X to @person"**) ·
-  **3 Rewards** (a **role** - permanent or temporary, taken back by itself - and / or Kon points) · **4 Style** (ready-made **emoji sets**, colours, image /
-  thumbnail, any single emoji, Join / Entries / Progress buttons). **Templates** save a whole giveaway; "Last giveaway I started" is always there.
-  **Quick start:** `$giveaway 1h 1 Discord Nitro` = time, winners, prize - it starts right away. `$giveaway help` explains everything.
-  People can join any time, but only members who finished **every rule** when it ends can win. `$giveaway end | reroll | cancel | list | templates | load <name>`.
-  Ended giveaways have a **Reroll** button for admins. Invite counting needs *Manage Server*. Old templates and backups keep working.
-- **Tickets**: **many panels** (`$ticket` -> panel menu at the bottom: New / Rename / Duplicate / Delete). Every panel has its own categories, texts, banner,
-  channel, logs, roles and rules; a member can have one ticket per panel. A ticket **closes by itself** (transcript + reason) when its owner **leaves,
-  is kicked or banned** (also checked once at startup). The golden ticket icon is gone from the ticket texts.
-- **Backup**: the `$backupload` report shows what was loaded (players, shop, each feature's settings - tickets, giveaways ...), checks the file checksums,
-  and says clearly when a zip is only code (`kon_code.zip` has no data). Everything still in memory is written to the database before every backup,
-  each backup checks the database and stores the result in `DATA_MANIFEST.json`. Unknown keys in `vc_data.json` are no longer dropped.
-- `$ae` / `$as`: **Rename** button (+ `$ae rename <emoji or name> <new name>`, `$as rename <sticker> <new name>`).
-- `$aura`: random aura now goes from **-100% to +100%** (negative aura!). `$aura config` -> *Negative: ON/OFF*; fixed aura can be negative too.
 
 ## Data – everything lives in `data/` (old files in the root are moved there automatically)
 - `data/kon.db` (SQLite): points, progress, badges, shop, purchases, point log, point/shop/no-prefix/alias settings
@@ -149,7 +56,7 @@ Optional 3rd role = who may use it besides **Manage Roles**: `$setrole vip @VIP 
 The role must be below the bot's role and below yours.
 
 ## Self roles (`$editsr`)
-`$setsr #channel` -> `$editsr` opens the editor (all buttons use the custom emojis from the servers, IDs in `core/icons.py`).
+`$setsr #channel` -> `$editsr` opens the editor (all buttons use the custom icons from `assets/icons`).
 **Banner:** press *Banner* and upload a PNG / JPG / **GIF** / WEBP (max 4 MB) or paste a link - or send `$editsr` with an
 image / GIF attached (or reply to one). *Remove banner* deletes it. The file type is detected from the file itself, and the
 banner is re-posted under a fresh file name each time so Discord never shows a stale / empty image.
@@ -185,9 +92,6 @@ Messages older than 14 days can't be bulk-deleted by Discord and are skipped.
 
 ## New in this version
 - **`$aura [@member]`** - plain message `Aura this user holds! @user:` + `[██████░░░░]` `60%`; the bar fills slowly (message is edited), dotted blocks turn white. **`$aura config`** (admins): fix aura % per member / role, random on/off.
-- **`$transfer` = Role Transfer Studio.** Open it with menus (From / To / role ticks), or `$transfer @from @to [@roles]`.
-  It also works for people who already **LEFT**: pick them in the "Someone who left" menu or type `$transfer <user id | saved name> @to`
-  (Kon saves a member's roles the moment they leave - 180 days). Live preview with skip reasons, **Undo** (10 min), **History**.
 - **`$transfer @from @to [@roles]`** - move roles between members (bot owner, `$konextra` owners and server Administrators). Shows a
   preview with Confirm / Cancel. The VC command is now only `$vctransfer` (`$vct`).
 - **`$point config`** redesigned: *Main* page (chat / VC rules, switches) + *Channels* page (menus to switch points OFF in channels /
@@ -197,7 +101,7 @@ Messages older than 14 days can't be bulk-deleted by Discord and are skipped.
 - **TimeTap** (reaction game): `$timetap` (alias `$tt`) works only in the channel set with `$timetap set` (or `$timetap channel`). You pick the mode yourself, nothing is automatic and nothing starts until the host presses **Start**: **Training** (solo, 10 rounds, stats + personal records), **Duo** (1v1), **Trio** (1v1, the winner then faces the 3rd player), **Squad** (Red vs Blue, 2v2 up to 5v5, equal teams, even players only; Join Red / Join Blue / Leave). Squad: players are paired red[i] vs blue[i]; the team with more match wins takes it, a tie is settled by a decider between a winner of each team. A match = first to 3 round wins. The button is **red** - the first to tap after it turns **green** wins the round. Tapping while red = false start = -1 heart (3 hearts each, 0 = eliminated) and a 0.5s lock-out. The green signal comes after a random 1-8s (no countdown). Eliminated players spectate the live board (current match, up next, still in, out). `$timetap stats [@member]` = best / average reaction, match wins, titles, false starts, personal records; `$timetap stop`.
 - **Handfight** (rock paper scissors): `$handfight` (alias `$hf`), channel with `$handfight set`. Modes **Duo** and **Squad** (same Red/Blue team system, even players only, no autostart). Picks are secret (ephemeral buttons), draws are replayed, first to 2 round wins takes a match. `$handfight stats`, `$handfight stop`.
 - **`$games`** shows every game with the channel it is set to. Every game (`tictactoe`, `blacktea`, `timetap`, `handfight`) uses the same setup: `$<game> set` opens a channel select menu - nobody has to ping a channel. The channels and the TimeTap / Handfight stats are stored in `kon.db` (BlackTea's channel in `data/blacktea.json`), so they are part of every automatic backup and of `$backup config`.
-- New icons (`rock`, `paper`, `scissors`, `tap`, `team_red`, `team_blue`, `light_red`, `light_green`) are server emojis now (IDs in `core/icons.py`) - nothing is uploaded or stored in the bot files.
+- New icons (`rock`, `paper`, `scissors`, `tap`, `team_red`, `team_blue`, `light_red`, `light_green`) are in `assets/icons` (drawn by `tools/make_game_icons.py`) and are uploaded as Kon application emojis on the first start.
 - **`$konping`** (redesigned, custom icons) and **`$koninfo`** (servers, total members, stats; server list = bot owner only).
   `$kon` alone no longer pings, it shows a short intro.
 - **`$pb`** says "Successfully purged N bot messages." and also removes the no-prefix commands (plain `afk`, `profile` ...).
@@ -234,6 +138,12 @@ Messages older than 14 days can't be bulk-deleted by Discord and are skipped.
 - Every Kon message was rewritten shorter and lighter.
 
 ## Image links, emoji IDs
+- **Tags** (like the Tickets bot's `/tag`, per server): `$tag <id>` (or `/tag show <id>`) shows a saved tag to anyone. `$tag create <id>` (or `/tag create`)
+  opens the **setup panel** (Message / Style / Save / Delete / Cancel with a live preview) - server Administrators, `$konextra` owners and the bot owner only;
+  also `$tag edit <id>`, `$tag delete <id>`, `$tag list`. Code: `cogs/tags.py`. Tags are saved in `data/tags.json`, so they are in every `kon_data.zip`
+  backup and `$backupload` (also `replace`) merges them back.
+- **`$tempcmd`** (**bot owner only**, hidden for everyone else, `cogs/tempcmd.py`): tags overview + a **Remove section** button that - after a confirm -
+  removes only `$tempcmd` itself for good. `$tag`, `/tag` and all tags stay.
 - **Image host** (admins): `$imgchannel #channel` sets a private storage channel (`$imgchannelreset` removes it). `$tolink [name]` (aliases `$link`,
   `$imglink`) turns an attached image / GIF, an image in the message you reply to, or a pasted link into a saved link (PNG/JPG/GIF/WEBP, up to 5 at once).
   `$links` lists them, `$linkget <name>` gives a fresh link + preview, `$linkdel <name>` deletes one. Only the link and the hosting message id are saved in
@@ -278,21 +188,3 @@ Messages older than 14 days can't be bulk-deleted by Discord and are skipped.
   (`$interface`) are edited in place at start (new orange image + new buttons) - no need to post a new one.
 - **VC rename:** Discord cannot show custom/animated emojis in channel names (raw `<:name:id>` text), so they are removed; normal emojis stay. **VC status** (`$vcstatus`) and **AFK** accept custom + animated emojis by `<:name:id>`, `:name:` or emoji ID (only emojis the bot can use).
 - **BlackTea:** the word must now START with the shown letters (`STR` -> street). Easy = 2 letters, Medium/Hard = 3 letters.
-
-## Tickets
-
-`$ticket` (admins) opens the control panel: create / edit categories (emoji, form question, Discord category, extra roles),
-panel message, ticket welcome message, banner upload, log channels (opened / closed / transcript), support + admin roles,
-settings and **Send / update panel**. The public panel is a Components V2 message with a category dropdown.
-Inside a ticket: Close, Close With Reason, Claim buttons, plus `$ticket close|claim|add|remove|rename`.
-Logs contain ticket number, category, opener, claimed by, first staff reply (who + how fast), message counts, duration and
-reason. Every closed ticket produces a Discord-styled HTML transcript (sent to the transcript channel and to the opener's DMs).
-
-`$db <command> everywhere` turns a command off in ALL channels, `$eb <command> everywhere` removes every rule again.
-`$help` is grouped (General, Fun & Games, Voice, Points & Shop, Community & Tickets, Moderation & Admin); `$help <command>` shows details.
-
-
-## Souls + server icons (latest)
-- **Points are now Souls** everywhere you can see them: `$profile`, `$lb` (Soul Leaderboard), Soul Shop (`$store` / `$soulshop`), `$souls config`, giveaways, `$transfer`, help. Old commands (`$point`, `$pointshop`, `$points`) still work.
-- **No more asset files for icons**: `assets/icons`, `doodle_pack` and the icon-making tools are gone. Every icon is a custom emoji from your servers; the name -> ID list is `ICON_IDS` in `core/icons.py`. If an emoji can't be reached the bot shows a normal unicode emoji instead of failing.
-- **`$ae` + a .zip** adds every image / GIF inside as an emoji and skips look-alikes.

@@ -1,4 +1,4 @@
-"""Soul shop: $store (role shop for souls), item details + purchase, $soulshop config."""
+"""Point shop: $store (role shop), item details + purchase, $pointshop config."""
 import asyncio
 
 import discord
@@ -13,7 +13,7 @@ from core.ui import FieldsModal, OwnedView, parse_int, to_partial
 
 RED = 0xED4245
 MAX_ITEMS = 25
-DEFAULT_SLOTS = 4                 # roles on one shop page (change it with the Slot button in $soulshop config)
+DEFAULT_SLOTS = 4                 # roles on one shop page (change it with the Slot button in $pointshop config)
 MAX_SLOTS = 10
 
 
@@ -57,7 +57,7 @@ class ItemView(discord.ui.View):
         else:
             label, disabled = "Purchase", False
         b = discord.ui.Button(label=label, style=discord.ButtonStyle.success, disabled=disabled,
-                              emoji=None if disabled else I.e("ghost"))
+                              emoji=None if disabled else I.e("coins"))
         b.callback = self.buy
         self.add_item(b)
 
@@ -117,7 +117,7 @@ class StoreView(OwnedView):
                 opts.append(discord.SelectOption(
                     label=(f"{role.name} (Sold Out)" if it["stock"] == 0 else role.name)[:100],
                     value=str(it["id"]),
-                    description=f"Price: {it['price']} souls — Stock: {stock_text(it['stock'])}"[:100],
+                    description=f"Price: {it['price']} pts — Stock: {stock_text(it['stock'])}"[:100],
                     emoji=icon_for(it["emoji"], self.gone) if self.emoji_ok else None))
             self.select = StoreSelect(self.cog, opts)
             self.add_item(self.select)
@@ -133,11 +133,11 @@ class StoreView(OwnedView):
             owned = role in getattr(self.author, "roles", ())
             tag = f" · {I.s('check')} Owned" if owned else ""
             blocks.append(f"{shown_text(it['emoji'], self.gone)} {role.mention}\n"
-                          f"{I.s('ghost')} Price: `{it['price']}` | Stock: `{stock_text(it['stock'])}`{tag}")
+                          f"{I.s('coins')} Price: `{it['price']}` | Stock: `{stock_text(it['stock'])}`{tag}")
         body = "\n\n".join(blocks) if blocks else "The shop is empty."
         bal = self.cog.db.user(self.guild.id, self.author.id)["points"]
-        desc = f"{body}\n\n### Your Balance\n{I.s('ghost')} **{bal:,}** Souls"
-        e = discord.Embed(title=f"{I.s('ghost')} ∫ Soul Shop", color=BLURPLE, description=desc[:4096])
+        desc = f"{body}\n\n### Your Balance\n{I.s('wallet')} **{bal:,}** Points"
+        e = discord.Embed(title=f"{I.s('coins')} ∫ Role Shop", color=BLURPLE, description=desc[:4096])
         thumb = self.cog.shop_settings(self.guild.id).get("thumbnail") or (self.guild.icon.url if self.guild.icon else None)
         if thumb:
             e.set_thumbnail(url=thumb)
@@ -183,7 +183,7 @@ class ShopConfigView(OwnedView):
         for n, it in enumerate(items, 1):
             role = self.guild.get_role(it["role_id"])
             lines.append(f"`{n}.` {it['emoji'] or ''} {role.mention if role else '*deleted role*'} — "
-                         f"`{it['price']}` souls · stock `{stock_text(it['stock'])}`")
+                         f"`{it['price']}` pts · stock `{stock_text(it['stock'])}`")
         body = "\n".join(lines) if lines else "The shop is empty. Tap **Add Item**."
         body += f"\n\n{I.s('grid')} **Slots:** `{self.cog.slots(self.guild.id)}` roles per page"
         body += f"\n-# Stock `-1` = unlimited, `0` = sold out · **Position** changes the order · **Slot** = roles per page"
@@ -213,11 +213,11 @@ class ShopConfigView(OwnedView):
                 stock = parse_int(v[1], -1, 1_000_000, "Stock")
                 emoji = await self.cog.check_emoji(await emojis.normalize(self.cog.bot, self.guild, v[2]))
                 self.cog.db.shop_upsert(self.guild.id, role.id, price, stock, emoji)
-                await i2.response.send_message(ok(f"{role.mention} added to the shop for **{price}** souls."),
+                await i2.response.send_message(ok(f"{role.mention} added to the shop for **{price}** pts."),
                                                ephemeral=True, allowed_mentions=discord.AllowedMentions.none())
                 await self.refresh()
             await i.response.send_modal(FieldsModal(f"Add: {role.name}"[:45], [
-                ("Price (souls)", "100", 8, True), ("Stock (-1 = unlimited)", "-1", 7, True),
+                ("Price (points)", "100", 8, True), ("Stock (-1 = unlimited)", "-1", 7, True),
                 ("Emoji or emoji ID (optional)", "", 64, False)], cb))
         sel.callback = picked
         view.add_item(sel)
@@ -233,7 +233,7 @@ class ShopConfigView(OwnedView):
         for it in items[:25]:
             role = self.guild.get_role(it["role_id"])
             opts.append(discord.SelectOption(label=(role.name if role else f"deleted role {it['role_id']}")[:100],
-                                             value=str(it["id"]), description=f"{it['price']} souls · stock {stock_text(it['stock'])}",
+                                             value=str(it["id"]), description=f"{it['price']} pts · stock {stock_text(it['stock'])}",
                                              emoji=icon_for(it["emoji"], gone)))
         view = discord.ui.View(timeout=120)
         sel = discord.ui.Select(placeholder=placeholder, options=opts)
@@ -257,7 +257,7 @@ class ShopConfigView(OwnedView):
                 await i2.response.send_message(ok("Updated."), ephemeral=True)
                 await self.refresh()
             await i.response.send_modal(FieldsModal("Edit item", [
-                ("Price (souls)", str(it["price"]), 8, True), ("Stock (-1 = unlimited)", str(it["stock"]), 7, True),
+                ("Price (points)", str(it["price"]), 8, True), ("Stock (-1 = unlimited)", str(it["stock"]), 7, True),
                 ("Emoji or emoji ID (optional)", it["emoji"] or "", 64, False)], cb))
         view = await self._item_select("Select an item to edit...", handler)
         if view is None:
@@ -378,7 +378,7 @@ class Shop(commands.Cog):
             view.reload()
             view.message = await ctx.reply(embed=view.embed(), view=view, **kw)
 
-    @commands.hybrid_command(name="store", aliases=["shop"], description="Open the soul shop (buy roles with souls)")
+    @commands.hybrid_command(name="store", aliases=["shop"], description="Open the point shop (buy roles with points)")
     @commands.guild_only()
     async def store(self, ctx: commands.Context):
         await self.show_shop(ctx)
@@ -394,9 +394,9 @@ class Shop(commands.Cog):
         sold_out = it["stock"] == 0
         embed = discord.Embed(
             title=f"{shown_text(it['emoji'], await emojis.missing(self.bot, it['emoji']))} Item Details: {role.name}".strip(),
-            description=(f"### Price\n{I.s('ghost')} {it['price']} Souls\n"
+            description=(f"### Price\n{I.s('coins')} {it['price']} Points\n"
                          f"### Stock\n{I.s('gift_box')} {stock_long(it['stock'])}\n"
-                         f"### Your Balance\n{I.s('ghost')} {bal} Souls\n\n"
+                         f"### Your Balance\n{I.s('wallet')} {bal} Points\n\n"
                          f"No refunds after you tap Purchase."),
             color=RED if sold_out else BRAND)
         await interaction.response.send_message(embed=embed, view=ItemView(self, it, role, member, bal), ephemeral=True)
@@ -422,26 +422,26 @@ class Shop(commands.Cog):
                 return await interaction.response.edit_message(content=err("Sold out just now."), embed=None, view=None)
             if status == "poor":
                 return await interaction.response.edit_message(
-                    content=err(f"You're **{item['price'] - bal}** souls short (you have **{bal}**)."), embed=None, view=None)
+                    content=err(f"You're **{item['price'] - bal}** points short (you have **{bal}**)."), embed=None, view=None)
             if status != "ok":
                 return await interaction.response.edit_message(content=err("That item isn't available anymore."), embed=None, view=None)
             try:
-                await member.add_roles(role, reason="Soul shop purchase")
+                await member.add_roles(role, reason="Point shop purchase")
             except discord.HTTPException:
                 self.db.refund(guild.id, member.id, item)
                 return await interaction.response.edit_message(
                     content=err("I couldn't give you the role. You weren't charged."), embed=None, view=None)
         embed = discord.Embed(
             title=f"{I.s('check')} Purchase Successful",
-            description=f"You bought {role.mention} for **{item['price']}** souls.\n"
-                        f"{I.s('ghost')} Balance: **{bal}** souls.", color=BRAND)
+            description=f"You bought {role.mention} for **{item['price']}** points.\n"
+                        f"{I.s('wallet')} Balance: **{bal}** points.", color=BRAND)
         await interaction.response.edit_message(embed=embed, view=None)
 
     # ---------- $pointshop ----------
-    @commands.group(name="pointshop", aliases=["soulshop"], invoke_without_command=True)
+    @commands.group(name="pointshop", invoke_without_command=True)
     @commands.guild_only()
     async def pointshop(self, ctx: commands.Context):
-        """Open the shop. Admins: `$soulshop config`."""
+        """Open the shop. Admins: `$pointshop config`."""
         await self.show_shop(ctx)
 
     @pointshop.command(name="config")

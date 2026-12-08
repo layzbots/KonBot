@@ -4,9 +4,9 @@
   {
    "guild_id": 1524797937836621874,
    "user_id": 1538573910839140575,
-   "points": 8,
-   "chat_total": 436,
-   "chat_progress": 36,
+   "points": 5,
+   "chat_total": 289,
+   "chat_progress": 39,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -23,35 +23,35 @@
    "guild_id": 1524797937836621874,
    "user_id": 1304740710032871506,
    "points": 0,
-   "chat_total": 35,
-   "chat_progress": 35,
+   "chat_total": 8,
+   "chat_progress": 8,
    "vc_total": 0,
    "vc_progress": 0
   },
   {
    "guild_id": 1524797937836621874,
    "user_id": 1409148182944022699,
-   "points": 2,
-   "chat_total": 119,
-   "chat_progress": 19,
+   "points": 1,
+   "chat_total": 93,
+   "chat_progress": 43,
    "vc_total": 0,
    "vc_progress": 0
   },
   {
    "guild_id": 1524797937836621874,
    "user_id": 1558884167578554493,
-   "points": 3,
-   "chat_total": 171,
-   "chat_progress": 21,
+   "points": 0,
+   "chat_total": 9,
+   "chat_progress": 9,
    "vc_total": 0,
    "vc_progress": 0
   },
   {
    "guild_id": 1524797937836621874,
    "user_id": 1262248731353546763,
-   "points": 1,
-   "chat_total": 77,
-   "chat_progress": 27,
+   "points": 0,
+   "chat_total": 7,
+   "chat_progress": 7,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -59,8 +59,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 650534818517483526,
    "points": 0,
-   "chat_total": 10,
-   "chat_progress": 10,
+   "chat_total": 9,
+   "chat_progress": 9,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -104,8 +104,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1491009453351505930,
    "points": 1,
-   "chat_total": 84,
-   "chat_progress": 34,
+   "chat_total": 74,
+   "chat_progress": 24,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -113,8 +113,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1265708179266994292,
    "points": 0,
-   "chat_total": 34,
-   "chat_progress": 34,
+   "chat_total": 7,
+   "chat_progress": 7,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -122,8 +122,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1239101123982528595,
    "points": 0,
-   "chat_total": 5,
-   "chat_progress": 5,
+   "chat_total": 2,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -140,8 +140,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1385099857781329961,
    "points": 0,
-   "chat_total": 3,
-   "chat_progress": 3,
+   "chat_total": 2,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -149,8 +149,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 928285974918754356,
    "points": 0,
-   "chat_total": 24,
-   "chat_progress": 24,
+   "chat_total": 5,
+   "chat_progress": 5,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -158,8 +158,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1498987580006334534,
    "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
+   "chat_total": 2,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -176,8 +176,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1560847464854978640,
    "points": 0,
-   "chat_total": 38,
-   "chat_progress": 38,
+   "chat_total": 18,
+   "chat_progress": 18,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -194,8 +194,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1385599679777083513,
    "points": 0,
-   "chat_total": 6,
-   "chat_progress": 6,
+   "chat_total": 5,
+   "chat_progress": 5,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -212,15 +212,6 @@
    "guild_id": 1524797937836621874,
    "user_id": 1073861206349189140,
    "points": 0,
-   "chat_total": 9,
-   "chat_progress": 9,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 928508915375808582,
-   "points": 0,
    "chat_total": 2,
    "chat_progress": 2,
    "vc_total": 0,
@@ -228,10 +219,19 @@
   },
   {
    "guild_id": 1524797937836621874,
+   "user_id": 928508915375808582,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1524797937836621874,
    "user_id": 1410325918953640077,
    "points": 0,
-   "chat_total": 6,
-   "chat_progress": 6,
+   "chat_total": 1,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -239,8 +239,8 @@
    "guild_id": 1524797937836621874,
    "user_id": 1386299604487770266,
    "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
+   "chat_total": 1,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -261,205 +261,13 @@
    "chat_progress": 10,
    "vc_total": 0,
    "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1458764946966970437,
-   "points": 0,
-   "chat_total": 3,
-   "chat_progress": 3,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1466080696258007242,
-   "points": 0,
-   "chat_total": 2,
-   "chat_progress": 2,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1255206310904074290,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1526214582346190878,
-   "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1130209852170440764,
-   "points": 0,
-   "chat_total": 5,
-   "chat_progress": 5,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1527615789945979011,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 961627799100194906,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 834133956223565875,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1575782015318368256,
-   "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1425190728446775359,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1523448875648548967,
-   "points": 0,
-   "chat_total": 10,
-   "chat_progress": 10,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1567947670297911437,
-   "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1530805888791875624,
-   "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1526146016573919375,
-   "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1407123241536983062,
-   "points": 0,
-   "chat_total": 2,
-   "chat_progress": 2,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1404564896749715627,
-   "points": 0,
-   "chat_total": 31,
-   "chat_progress": 31,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1527190080635146330,
-   "points": 0,
-   "chat_total": 26,
-   "chat_progress": 26,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1377676191514755093,
-   "points": 0,
-   "chat_total": 3,
-   "chat_progress": 3,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1533750136642076756,
-   "points": 0,
-   "chat_total": 3,
-   "chat_progress": 3,
-   "vc_total": 0,
-   "vc_progress": 0
-  },
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 1455775148962746411,
-   "points": 0,
-   "chat_total": 11,
-   "chat_progress": 11,
-   "vc_total": 0,
-   "vc_progress": 0
   }
  ],
  "channel_progress": [],
  "badges": [],
  "shop_items": [],
  "purchases": [],
- "settings": [
-  {
-   "guild_id": 1524797937836621874,
-   "key": "noprefix",
-   "value": {
-    "role": null,
-    "users": [
-     1262248731353546763,
-     1538573910839140575
-    ]
-   }
-  }
- ],
+ "settings": [],
  "point_log": [
   {
    "id": 7826,
@@ -516,81 +324,6 @@
    "delta": 1,
    "reason": "chat",
    "ts": 1795187601.6013548
-  },
-  {
-   "id": 15143,
-   "guild_id": 1524797937836621874,
-   "user_id": 1538573910839140575,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1795266687.3639402
-  },
-  {
-   "id": 15200,
-   "guild_id": 1524797937836621874,
-   "user_id": 1409148182944022699,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1795267757.3054175
-  },
-  {
-   "id": 15266,
-   "guild_id": 1524797937836621874,
-   "user_id": 1262248731353546763,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1795269192.570831
-  },
-  {
-   "id": 22297,
-   "guild_id": 1524797937836621874,
-   "user_id": 1558884167578554493,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1795595546.198015
-  },
-  {
-   "id": 27992,
-   "guild_id": 1524797937836621874,
-   "user_id": 1558884167578554493,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1795886213.6256704
-  },
-  {
-   "id": 29858,
-   "guild_id": 1524797937836621874,
-   "user_id": 1538573910839140575,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1796024898.5427773
-  },
-  {
-   "id": 31061,
-   "guild_id": 1524797937836621874,
-   "user_id": 1538573910839140575,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1796231543.9538572
-  },
-  {
-   "id": 31712,
-   "guild_id": 1524797937836621874,
-   "user_id": 1558884167578554493,
-   "delta": 1,
-   "reason": "chat",
-   "ts": 1796322298.7591681
   }
- ],
- "left_members": [
-  {
-   "guild_id": 1524797937836621874,
-   "user_id": 896115305678503946,
-   "name": "Yazeed_farah OFFICIALLY QUITED (@yazeedfarah13)",
-   "roles": "[1526981400874717335, 1526981390938411058, 1526981346986168445]",
-   "left_ts": 1796234407.4490144
-  }
- ],
- "aura_log": [],
- "transfer_log": []
+ ]
 }

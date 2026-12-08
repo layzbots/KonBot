@@ -37,33 +37,7 @@ CREATE TABLE IF NOT EXISTS point_log(
 CREATE TABLE IF NOT EXISTS settings(
   guild_id INTEGER NOT NULL, key TEXT NOT NULL, value TEXT NOT NULL,
   PRIMARY KEY(guild_id, key));
-CREATE TABLE IF NOT EXISTS left_members(
-  guild_id INTEGER NOT NULL, user_id INTEGER NOT NULL,
-  name TEXT NOT NULL DEFAULT '', roles TEXT NOT NULL DEFAULT '[]', left_ts REAL NOT NULL,
-  PRIMARY KEY(guild_id, user_id));
-CREATE TABLE IF NOT EXISTS aura_log(
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  guild_id INTEGER NOT NULL, user_id INTEGER NOT NULL, ts REAL NOT NULL, value INTEGER NOT NULL);
-CREATE INDEX IF NOT EXISTS aura_log_user ON aura_log(guild_id, user_id, id);
-CREATE TABLE IF NOT EXISTS transfer_log(
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  guild_id INTEGER NOT NULL, ts REAL NOT NULL, actor_id INTEGER NOT NULL,
-  source_id INTEGER NOT NULL, source_name TEXT NOT NULL DEFAULT '', target_id INTEGER NOT NULL,
-  roles TEXT NOT NULL DEFAULT '[]', left_member INTEGER NOT NULL DEFAULT 0, undone INTEGER NOT NULL DEFAULT 0);
 """
-
-# every settings key the bot really uses. Anything else in the settings table belongs to a feature that no longer
-# exists (Ludo, the old webhook sender ...) and is removed on start, so it is not kept or backed up any more.
-KNOWN_SETTINGS = {
-    "aliases", "aura", "autoreact", "cmd_disable", "customvc", "giveaway", "imagehost", "imagehost_host",
-    "noprefix", "points", "rolecmds", "shop", "tickets", "tictactoe",
-    "timetap", "timetap_stats", "handfight", "handfight_stats",
-    "guessanime", "guessanime_stats", "guessemoji", "guessemoji_stats", "simonsays", "simonsays_stats",
-}
-# tables that exist in the schema (the export and the backup only look at these)
-KNOWN_TABLES = ("users", "channel_progress", "badges", "shop_items", "purchases", "settings", "point_log",
-                "left_members", "aura_log", "transfer_log")
-OLD_TABLES = ("ludo", "ludo_games", "ludo_stats")
 
 
 class DB:
@@ -73,14 +47,9 @@ class DB:
         self.conn.row_factory = sqlite3.Row
         self.conn.execute("PRAGMA journal_mode=WAL")
         self.conn.execute("PRAGMA synchronous=NORMAL")
-        self.conn.execute("PRAGMA temp_store=MEMORY")
-        self.conn.execute("PRAGMA cache_size=-16000")        # 16 MB page cache
-        self.conn.execute("PRAGMA mmap_size=134217728")      # memory-mapped reads
         self.conn.executescript(SCHEMA)
         self._migrate()
-        self.purge_stale()
         self.prune_logs()
-        self.prune_left()
 
     def _migrate(self):
         """shop_items.position = order of the roles in the shop ($pointshop config -> Position)."""
@@ -88,20 +57,9 @@ class DB:
         with self.conn:
             if "position" not in cols:
                 self.conn.execute("ALTER TABLE shop_items ADD COLUMN position INTEGER")
-            cols = [r[1] for r in self.conn.execute("PRAGMA table_info(transfer_log)")]
-            if "points" not in cols:                       # $transfer can move points too
-                self.conn.execute("ALTER TABLE transfer_log ADD COLUMN points INTEGER NOT NULL DEFAULT 0")
             self.conn.execute(
                 "UPDATE shop_items SET position=(SELECT COUNT(*) FROM shop_items s2 "
                 "WHERE s2.guild_id=shop_items.guild_id AND s2.id<=shop_items.id) WHERE position IS NULL")
-
-    def purge_stale(self):
-        """Delete settings of features that were removed (Ludo, old webhook sender ...) and leftover tables."""
-        marks = ",".join("?" * len(KNOWN_SETTINGS))
-        with self.conn:
-            self.conn.execute(f"DELETE FROM settings WHERE key NOT IN ({marks})", tuple(KNOWN_SETTINGS))
-            for t in OLD_TABLES:
-                self.conn.execute(f"DROP TABLE IF EXISTS {t}")
 
     # ---------- basics ----------
     def _ensure(self, gid, uid):
@@ -115,123 +73,6 @@ class DB:
         with self.conn:
             self.conn.execute("DELETE FROM point_log WHERE ts<?", (time.time() - days * 86400,))
 
-    # ---------- members who left ($transfer <user id> @new) ----------
-    def save_left(self, gid, uid, name, role_ids):
-        """Remember the roles a member had when they left, so $transfer can hand them over later."""
-        with self.conn:
-            self.conn.execute(
-                "INSERT OR REPLACE INTO left_members(guild_id,user_id,name,roles,left_ts) VALUES(?,?,?,?,?)",
-                (gid, uid, name[:100], json.dumps([int(r) for r in role_ids]), time.time()))
-
-    def get_left(self, gid, uid):
-        r = self.conn.execute("SELECT * FROM left_members WHERE guild_id=? AND user_id=?", (gid, uid)).fetchone()
-        if not r:
-            return None
-        d = dict(r)
-        d["roles"] = json.loads(d["roles"] or "[]")
-        return d
-
-    def list_left(self, gid, limit=15) -> list:
-        rows = self.conn.execute("SELECT * FROM left_members WHERE guild_id=? ORDER BY left_ts DESC LIMIT ?",
-                                 (gid, limit)).fetchall()
-        out = []
-        for r in rows:
-            d = dict(r)
-            d["roles"] = json.loads(d["roles"] or "[]")
-            out.append(d)
-        return out
-
-    # ---------- aura memory ($aura shows the last readings of a member) ----------
-    AURA_KEEP = 24
-
-    def log_aura(self, gid, uid, value: int):
-        with self.conn:
-            self.conn.execute("INSERT INTO aura_log(guild_id,user_id,ts,value) VALUES(?,?,?,?)", (gid, uid, time.time(), int(value)))
-            self.conn.execute(
-                "DELETE FROM aura_log WHERE guild_id=? AND user_id=? AND id NOT IN "
-                "(SELECT id FROM aura_log WHERE guild_id=? AND user_id=? ORDER BY id DESC LIMIT ?)",
-                (gid, uid, gid, uid, self.AURA_KEEP))
-
-    def aura_history(self, gid, uid, limit=12) -> list:
-        """values, NEWEST first"""
-        rows = self.conn.execute("SELECT value FROM aura_log WHERE guild_id=? AND user_id=? ORDER BY id DESC LIMIT ?",
-                                 (gid, uid, limit)).fetchall()
-        return [r["value"] for r in rows]
-
-    def aura_rows(self, gid, uid, limit=24) -> list:
-        """(timestamp, value) pairs, OLDEST first - for the graph in $aura history"""
-        rows = self.conn.execute("SELECT ts, value FROM aura_log WHERE guild_id=? AND user_id=? ORDER BY id DESC LIMIT ?",
-                                 (gid, uid, limit)).fetchall()
-        return [(r["ts"], r["value"]) for r in reversed(rows)]
-
-    def aura_rank(self, gid, uid) -> tuple:
-        """(this member's best reading, how many members have readings) - for 'best in the server'"""
-        best = self.conn.execute("SELECT MAX(value) m FROM aura_log WHERE guild_id=? AND user_id=?", (gid, uid)).fetchone()["m"]
-        n = self.conn.execute("SELECT COUNT(DISTINCT user_id) c FROM aura_log WHERE guild_id=?", (gid,)).fetchone()["c"]
-        return best, n
-
-    def find_left(self, gid, text: str, limit=5) -> list:
-        """Leavers whose saved name contains `text` (so `$transfer nickname @new` works without the ID)."""
-        like = "%" + text.replace("%", "").replace("_", "").lower() + "%"
-        rows = self.conn.execute("SELECT * FROM left_members WHERE guild_id=? AND lower(name) LIKE ? "
-                                 "ORDER BY left_ts DESC LIMIT ?", (gid, like, limit)).fetchall()
-        out = []
-        for r in rows:
-            d = dict(r)
-            d["roles"] = json.loads(d["roles"] or "[]")
-            out.append(d)
-        return out
-
-    def log_transfer(self, gid, actor, source_id, source_name, target_id, role_ids, left: bool, points: int = 0) -> int:
-        with self.conn:
-            cur = self.conn.execute(
-                "INSERT INTO transfer_log(guild_id,ts,actor_id,source_id,source_name,target_id,roles,left_member,points) "
-                "VALUES(?,?,?,?,?,?,?,?,?)",
-                (gid, time.time(), actor, source_id, source_name[:100], target_id,
-                 json.dumps([int(r) for r in role_ids]), 1 if left else 0, int(points)))
-            return cur.lastrowid
-
-    def get_points(self, gid, uid) -> int:
-        r = self.conn.execute("SELECT points FROM users WHERE guild_id=? AND user_id=?", (gid, uid)).fetchone()
-        return int(r[0]) if r else 0
-
-    def move_points(self, gid, src, dst, amount: int, reason: str) -> int:
-        """Take `amount` points from src and give them to dst in ONE step (nothing is lost half way). Returns what moved."""
-        with self.conn:
-            have = self.get_points(gid, src)
-            amount = max(0, min(int(amount), have))
-            if amount:
-                self._ensure(gid, src)
-                self._ensure(gid, dst)
-                self.conn.execute("UPDATE users SET points=points-? WHERE guild_id=? AND user_id=?", (amount, gid, src))
-                self.conn.execute("UPDATE users SET points=points+? WHERE guild_id=? AND user_id=?", (amount, gid, dst))
-                self._log(gid, src, -amount, reason)
-                self._log(gid, dst, amount, reason)
-        return amount
-
-    def mark_undone(self, log_id: int):
-        with self.conn:
-            self.conn.execute("UPDATE transfer_log SET undone=1 WHERE id=?", (log_id,))
-
-    def transfer_history(self, gid, limit=10) -> list:
-        rows = self.conn.execute("SELECT * FROM transfer_log WHERE guild_id=? ORDER BY ts DESC LIMIT ?",
-                                 (gid, limit)).fetchall()
-        out = []
-        for r in rows:
-            d = dict(r)
-            d["roles"] = json.loads(d["roles"] or "[]")
-            out.append(d)
-        return out
-
-    def forget_left(self, gid, uid):
-        """A member who comes back no longer needs a 'left' record."""
-        with self.conn:
-            self.conn.execute("DELETE FROM left_members WHERE guild_id=? AND user_id=?", (gid, uid))
-
-    def prune_left(self, days=180):
-        with self.conn:
-            self.conn.execute("DELETE FROM left_members WHERE left_ts<?", (time.time() - days * 86400,))
-
     def close(self):
         try:
             self.conn.commit()
@@ -244,7 +85,7 @@ class DB:
 
     def counts(self) -> dict:
         q = lambda t: self.conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
-        return {"users": q("users"), "items": q("shop_items"), "purchases": q("purchases"), "settings": q("settings")}
+        return {"users": q("users"), "items": q("shop_items"), "purchases": q("purchases")}
 
     def snapshot(self, dest: str):
         """Consistent copy of the live database (used by $backup)."""
@@ -390,11 +231,6 @@ class DB:
             cur = self.conn.execute("DELETE FROM badges WHERE guild_id=? AND user_id=? AND badge=? COLLATE NOCASE",
                                     (gid, uid, badge))
         return cur.rowcount > 0
-
-    def clear_badges(self, gid, uid) -> int:
-        with self.conn:
-            cur = self.conn.execute("DELETE FROM badges WHERE guild_id=? AND user_id=?", (gid, uid))
-        return cur.rowcount
 
     def repair_badges(self) -> int:
         """Old versions cut badges at 30 characters, which broke custom emojis ('<:name:123' without the '>').

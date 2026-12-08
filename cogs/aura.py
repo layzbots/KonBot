@@ -6,22 +6,16 @@
     $aura config             (admins) fix the aura of members / roles, random on / off, switch a person's aura off
 
 Priority: fixed aura of the MEMBER > fixed aura of their highest ROLE that has one > random aura.
-Random aura = a NEW random amount every single time the command is used: from -100% to +100% (negative aura is possible!).
-The bar always fills from the LEFT, for positive and negative aura alike (a negative one shows the minus sign).
-$aura history [@member]  graph of the last 24 random readings, best / lowest / average and the latest values.
-Every random reading is remembered (last 24 per member) - fixed auras are not logged. The $aura message itself stays clean.
-`$aura config` -> "Negative: OFF" brings back positive-only random aura. Fixed aura can be negative too (-100 .. 100).
+Random aura = a NEW random amount every single time the command is used.
 """
 import asyncio
-import io
 import random
 from typing import Optional
 
 import discord
 from discord.ext import commands
 
-from core import chart, flair
-from core.config import BLURPLE, BRAND, PREFIX
+from core.config import BLURPLE, BRAND
 from core.errors import VCError
 from core.icons import I, err, ok
 from core.ui import FieldsModal, OwnedView, parse_int
@@ -32,17 +26,12 @@ TICKS = 3                 # the bar reaches the final value in 3 edits
 
 
 def bar(p: int) -> str:
-    """White blocks (filled) on dotted-black blocks (empty): inside the code chip `[........]` like the original message.
-    Positive AND negative aura both fill from the LEFT side (negative used to start from the right = looked backwards).
-    A negative aura is told apart by the minus sign and the "Negative aura" title, not by a mirrored bar.
-    int(x + 0.5) rounds half UP (Python's round() is banker's rounding: 5% -> 0 blocks, 15% -> 2 blocks)."""
-    n = max(0, min(SEGMENTS, int(abs(p) / 100 * SEGMENTS + 0.5)))
+    """White blocks (filled) on dotted-black blocks (empty): inside the code chip `[........]` like the original message."""
+    n = round(p / 100 * SEGMENTS)
     return "█" * n + "░" * (SEGMENTS - n)
 
 
 def tier(p: int) -> str:
-    if p < 0:
-        return ("Cursed" if p <= -90 else "Terrible" if p <= -70 else "Bad" if p <= -40 else "Poor" if p <= -15 else "Slightly off")
     return ("Legendary" if p >= 90 else "Strong" if p >= 70 else "Average" if p >= 40 else "Weak" if p >= 15 else "Drained")
 
 
@@ -63,9 +52,7 @@ class AuraConfigView(OwnedView):
         off = [f"<@{u}>" for u in c["disabled"]]
         more = lambda l: " · ".join(l[:12]) + (f" +{len(l) - 12} more" if len(l) > 12 else "") if l else "*none*"
         return discord.Embed(title=f"{I.s('fire')} Aura Config", color=BRAND, description=(
-            f"Random: **{'ON' if c['random'] else 'OFF'}** (new amount every time) · "
-            f"Negative aura: **{'ON' if c.get('negative', True) else 'OFF'}** (random goes from "
-            f"{'-100' if c.get('negative', True) else '0'}% to 100%)\n"
+            f"Random: **{'ON' if c['random'] else 'OFF'}** (new amount every time)\n"
             f"{I.s('user_star')} **Members:** {more(mem)}\n{I.s('crown')} **Roles:** {more(rol)}\n"
             f"{I.s('ban')} **Aura off for:** {more(off)}\n"
             f"-# Member beats role · highest role wins"))
@@ -82,8 +69,6 @@ class AuraConfigView(OwnedView):
         btn("Remove", "minus", self.remove, 0)
         btn(f"Random: {'ON' if self.cfg['random'] else 'OFF'}", "refresh", self.t_random, 1,
             discord.ButtonStyle.success if self.cfg["random"] else discord.ButtonStyle.danger)
-        btn(f"Negative: {'ON' if self.cfg.get('negative', True) else 'OFF'}", "skull", self.t_negative, 1,
-            discord.ButtonStyle.success if self.cfg.get("negative", True) else discord.ButtonStyle.secondary)
         btn("Disable Person", "ban", self.t_person, 1)
         btn("Close", "cross", self.close, 1)
 
@@ -108,14 +93,14 @@ class AuraConfigView(OwnedView):
             cur = self.cfg[kind].get(str(target.id), "")
 
             async def cb(i2, v):
-                pct = parse_int(v[0], -100, 100, "Aura %")
+                pct = parse_int(v[0], 0, 100, "Aura %")
                 self.cfg[kind][str(target.id)] = pct
                 self.cog.save(self.guild.id)
                 await i2.response.send_message(ok(f"{target.mention} now has **{pct}%** aura."), ephemeral=True,
                                                allowed_mentions=discord.AllowedMentions.none())
                 await self.refresh()
             name = getattr(target, "display_name", None) or target.name
-            await i.response.send_modal(FieldsModal(f"Aura: {name}"[:45], [("Aura % (-100 to 100)", str(cur), 4, True)], cb))
+            await i.response.send_modal(FieldsModal(f"Aura: {name}"[:45], [("Aura % (0 - 100)", str(cur), 3, True)], cb))
         sel.callback = picked
         view.add_item(sel)
         await interaction.response.send_message(
@@ -159,12 +144,6 @@ class AuraConfigView(OwnedView):
         self.render()
         await interaction.response.edit_message(embed=self.embed(), view=self)
 
-    async def t_negative(self, interaction: discord.Interaction):
-        self.cfg["negative"] = not self.cfg.get("negative", True)
-        self.cog.save(self.guild.id)
-        self.render()
-        await interaction.response.edit_message(embed=self.embed(), view=self)
-
     async def t_person(self, interaction: discord.Interaction):
         """Pick a member: aura off for them. Pick them again: aura back on."""
         view = discord.ui.View(timeout=120)
@@ -202,7 +181,7 @@ class Aura(commands.Cog):
         if c is None:
             s = self.bot.db.get_settings(gid, KEY)
             c = self._cfg[gid] = {"members": dict(s.get("members", {})), "roles": dict(s.get("roles", {})),
-                                  "random": s.get("random", True), "negative": s.get("negative", True), "disabled": [int(u) for u in s.get("disabled", [])]}
+                                  "random": s.get("random", True), "disabled": [int(u) for u in s.get("disabled", [])]}
         return c
 
     def save(self, gid: int):
@@ -217,13 +196,7 @@ class Aura(commands.Cog):
         for r in sorted(member.roles, key=lambda r: r.position, reverse=True):
             if str(r.id) in c["roles"]:
                 return int(c["roles"][str(r.id)])
-        if not c["random"]:
-            return None
-        return random.randint(-100 if c.get("negative", True) else 0, 100)
-
-    def is_fixed(self, member: discord.Member) -> bool:
-        c = self.cfg(member.guild.id)
-        return str(member.id) in c["members"] or any(str(r.id) in c["roles"] for r in member.roles)
+        return random.randint(0, 100) if c["random"] else None
 
     async def pick(self, ctx: commands.Context, text: str) -> discord.Member:
         for m in ctx.message.mentions:
@@ -257,18 +230,10 @@ class Aura(commands.Cog):
         if pct is None:
             return await ctx.reply(f"{member.mention} has no aura yet.", mention_author=False, allowed_mentions=mention)
 
-        head = "Negative aura this user holds!" if pct < 0 else "Aura this user holds!"
-
-        if not self.is_fixed(member):                          # random readings are remembered for $aura history
-            try:
-                self.bot.db.log_aura(ctx.guild.id, member.id, pct)
-            except Exception:
-                pass                                           # history is a bonus: never break $aura for it
-
         def line(p: int) -> str:
-            return f"{head} {member.mention}:\n`[{bar(p)}]` `{p}%`"
+            return f"Aura this user holds! {member.mention}:\n`[{bar(p)}]` `{p}%`"
         msg = await ctx.reply(line(0), mention_author=False, allowed_mentions=mention)
-        if pct == 0:
+        if pct <= 0:
             return
         for i in range(1, TICKS + 1):                         # 3 ticks: the bar fills up and lands on the real value
             await asyncio.sleep(0.7)
@@ -276,32 +241,6 @@ class Aura(commands.Cog):
                 await msg.edit(content=line(round(pct * i / TICKS)), allowed_mentions=mention)
             except discord.HTTPException:
                 break
-
-    @aura.command(name="history", aliases=["log", "past"])
-    @commands.guild_only()
-    async def aura_history(self, ctx: commands.Context, *, text: str = ""):
-        """$aura history [@member] - graph of the last random aura readings."""
-        member = await self.pick(ctx, text)
-        rows = self.bot.db.aura_rows(ctx.guild.id, member.id, 24)
-        who = "You have" if member.id == ctx.author.id else f"**{member.display_name}** has"
-        if len(rows) < 2:
-            return await ctx.reply(f"{I.s('fire')} {who} fewer than 2 readings yet. Use `{PREFIX}aura` a few times first.",
-                                   mention_author=False, allowed_mentions=discord.AllowedMentions.none())
-        vals = [v for _, v in rows]
-        png = chart.line_chart([{"values": vals, "color": chart.GOLD, "signed": True}], lo=-100, hi=100, zero_line=True,
-                               dots=True, fill=False, unit="%", x_left=f"{len(vals)} readings ago", x_right="latest")
-        sign, n = flair.streak(list(reversed(vals)))
-        streak = f"{n} {'positive' if sign > 0 else 'negative'} in a row" if n >= 2 and sign else "no streak"
-        recent = "\n".join(f"`{v:+d}%` <t:{int(t)}:R>" for t, v in reversed(rows[-5:]))
-        e = discord.Embed(title=f"{I.s('fire')} Aura history · {member.display_name}", color=BRAND)
-        e.add_field(name="Best", value=f"`{max(vals)}%`", inline=True)
-        e.add_field(name="Lowest", value=f"`{min(vals)}%`", inline=True)
-        e.add_field(name="Average", value=f"`{round(sum(vals) / len(vals))}%`", inline=True)
-        e.add_field(name="Latest readings", value=recent, inline=True)
-        e.add_field(name="Streak", value=streak, inline=True)
-        e.set_image(url="attachment://aura.png")
-        await ctx.reply(embed=e, file=discord.File(io.BytesIO(png), "aura.png"), mention_author=False,
-                        allowed_mentions=discord.AllowedMentions.none())
 
     @aura.command(name="config")
     @commands.has_permissions(manage_guild=True)

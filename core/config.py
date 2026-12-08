@@ -38,7 +38,8 @@ for _ext in ("", "-wal", "-shm"):                  # rebrand: the old Leafy data
 
 AFK_FILE = DATA_DIR / "afk_data.json"
 VC_FILE = DATA_DIR / "vc_data.json"
-PANEL_IMAGE = BASE / "assets" / "panel.gif"
+ICON_DIR = BASE / "assets" / "icons"
+PANEL_IMAGE = BASE / "assets" / "panel.png"
 
 DB_FILE = DATA_DIR / "kon.db"                    # points, profiles, shop, purchases, settings
 ASSET_CHANNEL_ID = int(os.getenv("ASSET_CHANNEL_ID", "0") or 0)    # private channel that hosts uploaded banners/GIFs (only their LINK is saved in data/)

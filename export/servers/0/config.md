@@ -22,11 +22,11 @@
 
 - *not configured*
 
-### Souls ($souls config)
+### Points ($point config)
 
 - *not configured*
 
-### Soul shop
+### Point shop
 
 - **settings**: *none*
 - **items**: *(empty)*
@@ -43,14 +43,6 @@
 
 - *not configured*
 
-### Tickets ($ticket)
-
-- *not configured*
-
-### Giveaways ($giveaway)
-
-- *not configured*
-
 ### Autoreact
 
 - *not configured*
@@ -63,23 +55,21 @@
 
 - *not configured*
 
-### Game channels
+### Game channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)
 
 - **tictactoe**: *none*
 - **blacktea**: *none*
 - **timetap**: *none*
 - **handfight**: *none*
-- **guessanime**: *none*
-- **guessemoji**: *none*
-- **simonsays**: *none*
 
-### Game stats
+### Game stats (TimeTap, Handfight)
 
 - **timetap**: *none*
 - **handfight**: *none*
-- **guessanime**: *none*
-- **guessemoji**: *none*
-- **simonsays**: *none*
+
+### Webhook sender (name, avatar, embed, images)
+
+- *not configured*
 
 ### Saved images ($tolink)
 

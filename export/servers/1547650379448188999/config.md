@@ -20,29 +20,20 @@
 
 ### Self roles ($setsr / $editsr)
 
-- **channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
-- **message**: *none*
-- **title**: Self Roles :
-- **title_emoji**: 🍃
-- **footer**: Click the buttons below to toggle your roles.
-- **color**: 16758834
-- **banner**: *none*
-- **banner_url**: *none*
-- **banner_ref**: *none*
-- **roles**: *(empty)*
+- *not configured*
 
-### Souls ($souls config)
+### Points ($point config)
 
 - *not configured*
 
-### Soul shop
+### Point shop
 
 - **settings**: *none*
 - **items**:
   - #1
     - **id**: 8
     - **guild_id**: `1547650379448188999` → server The Blaze Nebula | Drag GW
-    - **role_id**: `1566249609846726758` → *not found (deleted / bot not in server)*
+    - **role_id**: `1566249609846726758` → @2x luck
     - **price**: 100
     - **stock**: 2
     - **emoji**: ☘️
@@ -60,20 +51,18 @@
 
 - **role**: *none*
 - **users**:
-  - `1385099857781329961` → MutedCry (d3adb9y1113)
+  - `1385099857781329961` → ♤ 𝑎𝑙𝒐𝑛𝑒𝐟𝐨𝑥 ✿ (d3adb9y1113)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
   - `1504536783898021908` → T-Mod | om pandey (om61006)
-  - `1562817118641062029` → growup.buddyy
+  - `1562817118641062029` → Raven (_raven.exe09)
   - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
   - `1519731963244580987` → Blaze zzz (btwkartikxz)
-  - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
-  - `1537639385879683212` → hell Ruler (hellruler08457)
-  - `1554280108632842295` → .arnav.gg
-  - `1423371939556233247` → 1 April 2027 (whitebeardxz)
-  - `1543476735469691002` → Batak Sir (ryomentheog.)
-  - `1575313903104172175` → Nebulix (Nebulix#6028)
-  - `829689719633215498` → !Lol Vortex (_vortextheog)
-  - `650534818517483526` → Lazy (whysolayz)
+  - `1340198074387267634` → HM | TacticalShower (.mlx_rinn)
+  - `1554945105981603880` → Mexzon | Blaze (mexzon_0205)
+  - `829689719633215498` → Vortex (.vortextheog)
+  - `1537639385879683212` → T-MOD | Ruler (hellruler08457)
+  - `1554280108632842295` → *not found (deleted / bot not in server)*
+  - `1423371939556233247` → Life is hard 💔🥀 (whitebeardxz)
 
 ### Aliases
 
@@ -83,118 +72,20 @@
 
 - *not configured*
 
-### Tickets ($ticket)
-
-- **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
-- **panel_message**: `1573917007349289031`
-- **panel**:
-  - **title**: Support Center
-  - **color**: 16758834
-  - **placeholder**: Choose a category...
-  - **banner**: *none*
-  - **description**: 🎫 NEED HELP? OPEN A TICKET!
-
-Facing an issue, need assistance, or wish to contact our staff team privately? Our support team is always ready to assist you!
-
-📌 HOW TO CREATE A TICKET
-
-Click the 🎫 Open Ticket button below and select the category that best describes your concern. Our relevant staff members will assist you as soon as possible.
-
-📂 TICKET CATEGORIES
-
-🛠️ Support — General assistance, queries, and server-related issues.
-
-🎉 Giveaway — Claim your giveaway rewards.
-
-🎁 Invite Reward — Claim rewards earned through inviting members.
-
-⚠️ TICKET RULES
-
-• Clearly explain your issue when opening a ticket.
-• Avoid spamming or repeatedly pinging staff members.
-• Provide relevant screenshots or evidence whenever necessary.
-• Open only one ticket per issue.
-• Do not misuse or abuse the ticket system.
-• Cooperate with staff members throughout the process.
-
-🔒 PRIVACY & CONFIDENTIALITY
-
-All tickets are private and accessible only to the ticket creator and authorized staff members.
-
-Please select the correct category to ensure faster assistance.
-
-💙 Thank you for being a part of our community!
-  - **_url**: *none*
-- **welcome**:
-  - **title**: Welcome to your ticket
-  - **description**: Hey {user}, thanks for reaching out about **{category}**!
-Tell us what is going on in as much detail as you can - a staff member will be with you shortly.
-- **support_roles**: *(empty)*
-- **admin_roles**: *(empty)*
-- **open_category**: *none*
-- **logs**:
-  - **opened**: `1573916489734693005` → #ticket-open
-  - **closed**: `1573916520676065400` → #ticket-close
-  - **transcript**: `1573916573553397770` → #ticket-transcript
-- **categories**:
-  - #1
-    - **id**: b1326796
-    - **name**: General Support
-    - **emoji**: 🛠️
-    - **description**: General assistance, queries, and server-related issues.
-    - **question**: *none*
-    - **parent**: `1568608614577348670` → #╰•॥ Support Tickets
-    - **ping_roles**: *(empty)*
-  - #2
-    - **id**: e14eb3f2
-    - **name**: Giveaway
-    - **emoji**: 🎉
-    - **description**: Claim your giveaway rewards.
-    - **question**: *none*
-    - **parent**: `1568608741652303942` → #╰•॥ GIVEAWAY TICKETS
-    - **ping_roles**: *(empty)*
-  - #3
-    - **id**: 3efeb3df
-    - **name**: Invite Rewards
-    - **emoji**: 🎁
-    - **description**: Claim rewards earned through inviting members.
-    - **question**: *none*
-    - **parent**: *none*
-    - **ping_roles**: *(empty)*
-- **max_open**: 1
-- **name_format**: ticket-{user}
-- **opener_can_close**: yes
-- **counter**: 0
-- **blacklist**: *(empty)*
-- **tickets**: *(empty)*
-- **stats**:
-  - **opened**: 0
-  - **closed**: 0
-
-### Giveaways ($giveaway)
-
-- *not configured*
-
 ### Autoreact
 
 - **roles**: *(empty)*
 - **users**:
-  - **1562817118641062029** → growup.buddyy:
+  - **1562817118641062029** → Raven (_raven.exe09):
     - `<a:Oliviaaa_nooooo:1570865411195543645>`
-  - **829689719633215498** → !Lol Vortex (_vortextheog):
+  - **829689719633215498** → Vortex (.vortextheog):
     - `<:nebula_Bored:1561078200325382194>`
+  - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
+    - `<:Nebula_Angry:1549341308546449459>`
   - **1519731963244580987** → Blaze zzz (btwkartikxz):
     - `<:nebula_hawww:1563397980332105730>`
   - **560591477500018725** → !     Meow (meowtheog.):
     - `<a:disco:1572571259601031259>`
-  - **1554945105981603880** → Hmm? (mexzon_0205):
-    - `<:nebula_hawww:1563397980332105730>`
-  - **1385099857781329961** → MutedCry (d3adb9y1113):
-    - `<:Cute_Cry:1549341301282185329>`
-  - **1433650059043405959** → rIZZLER (billu2368):
-    - `<:Nebula_cutie:1563397790627795025>`
-  - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
-    - `<:nebula_sar_phodunga:1563397898589175878>`
 
 ### Aura ($aura config)
 
@@ -204,45 +95,21 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
-### Game channels
+### Game channels (Tic Tac Toe, BlackTea, TimeTap, Handfight)
 
 - **tictactoe**: *none*
 - **blacktea**: *none*
 - **timetap**: *none*
-- **handfight**: `1568343826425323692`
-- **guessanime**: *none*
-- **guessemoji**: *none*
-- **simonsays**: *none*
+- **handfight**: *none*
 
-### Game stats
+### Game stats (TimeTap, Handfight)
 
 - **timetap**: *none*
-- **handfight**:
-  - **650534818517483526** → Lazy (whysolayz):
-    - **games**: 1
-    - **titles**: 0
-    - **rounds_won**: 2
-    - **rounds_lost**: 3
-    - **draws**: 2
-    - **match_wins**: 0
-    - **match_losses**: 1
-    - **rock**: 2
-    - **paper**: 2
-    - **scissors**: 3
-  - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
-    - **games**: 1
-    - **titles**: 1
-    - **rounds_won**: 3
-    - **rounds_lost**: 2
-    - **draws**: 2
-    - **match_wins**: 1
-    - **match_losses**: 0
-    - **rock**: 5
-    - **paper**: 1
-    - **scissors**: 1
-- **guessanime**: *none*
-- **guessemoji**: *none*
-- **simonsays**: *none*
+- **handfight**: *none*
+
+### Webhook sender (name, avatar, embed, images)
+
+- *not configured*
 
 ### Saved images ($tolink)
 
@@ -254,10 +121,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Extra owners ($konextra - this server only)
 
-- #1
-  - **id**: `1554945105981603880` → Hmm? (mexzon_0205)
-  - **name**: Hmm? (mexzon_0205)
-  - **found**: yes
+- *(empty)*
 
 ### AFK
 
@@ -269,151 +133,32 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **autoreact**:
   - **roles**: *(empty)*
   - **users**:
-    - **1562817118641062029** → growup.buddyy:
+    - **1562817118641062029** → Raven (_raven.exe09):
       - `<a:Oliviaaa_nooooo:1570865411195543645>`
-    - **829689719633215498** → !Lol Vortex (_vortextheog):
+    - **829689719633215498** → Vortex (.vortextheog):
       - `<:nebula_Bored:1561078200325382194>`
+    - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
+      - `<:Nebula_Angry:1549341308546449459>`
     - **1519731963244580987** → Blaze zzz (btwkartikxz):
       - `<:nebula_hawww:1563397980332105730>`
     - **560591477500018725** → !     Meow (meowtheog.):
       - `<a:disco:1572571259601031259>`
-    - **1554945105981603880** → Hmm? (mexzon_0205):
-      - `<:nebula_hawww:1563397980332105730>`
-    - **1385099857781329961** → MutedCry (d3adb9y1113):
-      - `<:Cute_Cry:1549341301282185329>`
-    - **1433650059043405959** → rIZZLER (billu2368):
-      - `<:Nebula_cutie:1563397790627795025>`
-    - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
-      - `<:nebula_sar_phodunga:1563397898589175878>`
-- **handfight**:
-  - **channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
-- **handfight_stats**:
-  - **650534818517483526** → Lazy (whysolayz):
-    - **games**: 1
-    - **titles**: 0
-    - **rounds_won**: 2
-    - **rounds_lost**: 3
-    - **draws**: 2
-    - **match_wins**: 0
-    - **match_losses**: 1
-    - **rock**: 2
-    - **paper**: 2
-    - **scissors**: 3
-  - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
-    - **games**: 1
-    - **titles**: 1
-    - **rounds_won**: 3
-    - **rounds_lost**: 2
-    - **draws**: 2
-    - **match_wins**: 1
-    - **match_losses**: 0
-    - **rock**: 5
-    - **paper**: 1
-    - **scissors**: 1
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1385099857781329961` → MutedCry (d3adb9y1113)
+    - `1385099857781329961` → ♤ 𝑎𝑙𝒐𝑛𝑒𝐟𝐨𝑥 ✿ (d3adb9y1113)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
     - `1504536783898021908` → T-Mod | om pandey (om61006)
-    - `1562817118641062029` → growup.buddyy
+    - `1562817118641062029` → Raven (_raven.exe09)
     - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
     - `1519731963244580987` → Blaze zzz (btwkartikxz)
-    - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
-    - `1537639385879683212` → hell Ruler (hellruler08457)
-    - `1554280108632842295` → .arnav.gg
-    - `1423371939556233247` → 1 April 2027 (whitebeardxz)
-    - `1543476735469691002` → Batak Sir (ryomentheog.)
-    - `1575313903104172175` → Nebulix (Nebulix#6028)
-    - `829689719633215498` → !Lol Vortex (_vortextheog)
-    - `650534818517483526` → Lazy (whysolayz)
-- **tickets**:
-  - **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
-  - **panel_message**: `1573917007349289031`
-  - **panel**:
-    - **title**: Support Center
-    - **color**: 16758834
-    - **placeholder**: Choose a category...
-    - **banner**: *none*
-    - **description**: 🎫 NEED HELP? OPEN A TICKET!
-
-Facing an issue, need assistance, or wish to contact our staff team privately? Our support team is always ready to assist you!
-
-📌 HOW TO CREATE A TICKET
-
-Click the 🎫 Open Ticket button below and select the category that best describes your concern. Our relevant staff members will assist you as soon as possible.
-
-📂 TICKET CATEGORIES
-
-🛠️ Support — General assistance, queries, and server-related issues.
-
-🎉 Giveaway — Claim your giveaway rewards.
-
-🎁 Invite Reward — Claim rewards earned through inviting members.
-
-⚠️ TICKET RULES
-
-• Clearly explain your issue when opening a ticket.
-• Avoid spamming or repeatedly pinging staff members.
-• Provide relevant screenshots or evidence whenever necessary.
-• Open only one ticket per issue.
-• Do not misuse or abuse the ticket system.
-• Cooperate with staff members throughout the process.
-
-🔒 PRIVACY & CONFIDENTIALITY
-
-All tickets are private and accessible only to the ticket creator and authorized staff members.
-
-Please select the correct category to ensure faster assistance.
-
-💙 Thank you for being a part of our community!
-    - **_url**: *none*
-  - **welcome**:
-    - **title**: Welcome to your ticket
-    - **description**: Hey {user}, thanks for reaching out about **{category}**!
-Tell us what is going on in as much detail as you can - a staff member will be with you shortly.
-  - **support_roles**: *(empty)*
-  - **admin_roles**: *(empty)*
-  - **open_category**: *none*
-  - **logs**:
-    - **opened**: `1573916489734693005` → #ticket-open
-    - **closed**: `1573916520676065400` → #ticket-close
-    - **transcript**: `1573916573553397770` → #ticket-transcript
-  - **categories**:
-    - #1
-      - **id**: b1326796
-      - **name**: General Support
-      - **emoji**: 🛠️
-      - **description**: General assistance, queries, and server-related issues.
-      - **question**: *none*
-      - **parent**: `1568608614577348670` → #╰•॥ Support Tickets
-      - **ping_roles**: *(empty)*
-    - #2
-      - **id**: e14eb3f2
-      - **name**: Giveaway
-      - **emoji**: 🎉
-      - **description**: Claim your giveaway rewards.
-      - **question**: *none*
-      - **parent**: `1568608741652303942` → #╰•॥ GIVEAWAY TICKETS
-      - **ping_roles**: *(empty)*
-    - #3
-      - **id**: 3efeb3df
-      - **name**: Invite Rewards
-      - **emoji**: 🎁
-      - **description**: Claim rewards earned through inviting members.
-      - **question**: *none*
-      - **parent**: *none*
-      - **ping_roles**: *(empty)*
-  - **max_open**: 1
-  - **name_format**: ticket-{user}
-  - **opener_can_close**: yes
-  - **counter**: 0
-  - **blacklist**: *(empty)*
-  - **tickets**: *(empty)*
-  - **stats**:
-    - **opened**: 0
-    - **closed**: 0
+    - `1340198074387267634` → HM | TacticalShower (.mlx_rinn)
+    - `1554945105981603880` → Mexzon | Blaze (mexzon_0205)
+    - `829689719633215498` → Vortex (.vortextheog)
+    - `1537639385879683212` → T-MOD | Ruler (hellruler08457)
+    - `1554280108632842295` → *not found (deleted / bot not in server)*
+    - `1423371939556233247` → Life is hard 💔🥀 (whitebeardxz)
 
 ### Players
 
-- 530 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 405 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

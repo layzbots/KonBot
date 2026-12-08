@@ -8,7 +8,7 @@ import time
 import discord
 from discord.ext import commands
 
-from core import names, ratelimit
+from core import ratelimit
 from core.config import AUTO_SYNC, DB_FILE, OWNER_IDS, PREFIX, TOKEN, VC_FILE
 from core.db import DB
 from core.icons import I
@@ -19,7 +19,7 @@ log = logging.getLogger("kon")
 
 EXTENSIONS = ["cogs.errors", "cogs.afk", "cogs.vc", "cogs.drag", "cogs.interface", "cogs.points", "cogs.shop",
               "cogs.backup", "cogs.meta", "cogs.admin", "cogs.prefixes", "cogs.autoreact", "cogs.rolecmds",
-              "cogs.selfroles", "cogs.expressions", "cogs.purge", "cogs.aura", "cogs.roletransfer", "cogs.tictactoe", "cogs.blacktea", "cogs.timetap", "cogs.handfight", "cogs.games", "cogs.guessanime", "cogs.guessemoji", "cogs.simonsays", "cogs.imagehost", "cogs.cmdcontrol", "cogs.tickets", "cogs.giveaway", "cogs.status_api", "cogs.dashboard_api", "cogs.soulguard", "cogs.lazytop", "cogs.tempcmd", "cogs.specialrole"]
+              "cogs.selfroles", "cogs.expressions", "cogs.purge", "cogs.aura", "cogs.roletransfer", "cogs.tictactoe", "cogs.blacktea", "cogs.timetap", "cogs.handfight", "cogs.games", "cogs.imagehost", "cogs.cmdcontrol", "cogs.tags", "cogs.tempcmd", "cogs.status_api"]
 
 
 class Kon(commands.Bot):
@@ -41,7 +41,6 @@ class Kon(commands.Bot):
         self._noprefix: dict[int, dict] = {}
         self._aliases: dict[int, dict] = {}
         self._rolecmds: dict[int, dict] = {}
-        self._pref_cache: dict[int, list] = {}
         self._closing = False
         self._closed_evt = asyncio.Event()
 
@@ -135,17 +134,11 @@ class Kon(commands.Bot):
         self.db.set_settings(gid, "rolecmds", self.rolecmds(gid))
 
     async def get_prefix(self, message, /):
-        hit = self._pref_cache.get(message.id)          # get_context asks twice per message - work it out once
-        if hit is not None:
-            return hit
         prefixes = await super().get_prefix(message)
         if isinstance(prefixes, str):
             prefixes = [prefixes]
         if message.guild and not message.author.bot and self.is_noprefix(message.author):
             prefixes = [*prefixes, ""]                 # "" last -> "$cmd" still works, plain "cmd" works too
-        if len(self._pref_cache) > 200:
-            self._pref_cache.clear()
-        self._pref_cache[message.id] = prefixes
         return prefixes
 
     async def get_context(self, message, *, cls=commands.Context):
@@ -167,10 +160,7 @@ class Kon(commands.Bot):
                     sub, _, rest = tail.strip().partition(" ")
                     if self.get_command("vc" + sub.lower()):
                         message.content = f"{pref}vc{sub} {rest}".rstrip()
-        try:
-            return await super().get_context(message, cls=cls)
-        finally:
-            self._pref_cache.pop(getattr(message, "id", None), None)
+        return await super().get_context(message, cls=cls)
 
     def command_hash(self) -> str:
         """Fingerprint of all slash commands, so we only sync when something changed."""
@@ -182,7 +172,7 @@ class Kon(commands.Bot):
     async def setup_hook(self):
         self.store.load()
         self.migrate_legacy_owners()
-        await I.load(self)                       # custom icons = emojis from the servers (nothing to upload)
+        await I.load(self)                       # upload/load custom icons
         try:
             await super().is_owner(self.user)    # loads the owner id once, so is_owner_fast works
         except Exception as e:
@@ -195,9 +185,6 @@ class Kon(commands.Bot):
 
         for ext in EXTENSIONS:
             await self.load_extension(ext)
-        clash = names.apply(self)                  # friendly new command names (old names stay as aliases)
-        if clash:
-            log.warning("new command names not added (already taken): %s", ", ".join(clash))
         self.add_view(PanelView(self.vc_service))  # persistent control-panel buttons
         self.add_view(PanelView(self.vc_service, prefix="leafy"))   # panels posted before the Kon rebrand
 

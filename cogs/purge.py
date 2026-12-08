@@ -1,9 +1,9 @@
-"""$clearbots (was $purgebot, $pb) - clean up bot messages and command messages in the current channel.
+"""$purgebot ($pb) - clean up bot messages and command messages in the current channel.
 
     $pb          -> removes up to 10 bot messages / command messages (newest first)
     $pb 100      -> up to 100 (max 500)
 
-$clear (was $purgemember, $p, $pm) - delete the messages of ONE member in the current channel.
+$purgemember ($p, $pm) - delete the messages of ONE member in the current channel.
 
     $p @member         -> that member's last 10 messages
     $p @member 100     -> last 100 (max 500)
@@ -14,7 +14,6 @@ $clear (was $purgemember, $p, $pm) - delete the messages of ONE member in the cu
 Removed: messages sent by any bot (Kon's replies, other bots' replies, embeds) and messages that are commands
 (start with a prefix like  $afk  !ban  ?help  .play  -kick ...) - and the no-prefix commands (plain  afk  profile ...)
 of members who have no-prefix access. Normal chat of members is never touched.
-Every result says WHAT was removed ("6 bot replies · 4 commands" / "31 text · 4 files · 3 links").
 The `$pb` message itself is removed too. Discord can't bulk-delete messages older than 14 days, so those are skipped.
 """
 import asyncio
@@ -37,11 +36,6 @@ SCAN_FACTOR = 6          # look at most N*6 (max 1500) recent messages to find N
 COMMAND_LIKE = re.compile(r"^[!$?.;\-+%&^*=~>,/][A-Za-z0-9]")
 
 
-def report(kinds: dict) -> str:
-    """{'bot replies': 6, 'commands': 4} -> '6 bot replies · 4 commands' (the clean report under the result)"""
-    return " · ".join(f"{n} {label}" for label, n in kinds.items() if n)
-
-
 class Purge(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
@@ -58,39 +52,13 @@ class Purge(commands.Cog):
         author = m.author
         if isinstance(author, discord.User) and m.guild:
             author = m.guild.get_member(author.id) or author
-        if not self.bot.is_noprefix(author):
-            return False
-        word = c.split(None, 1)[0].lower()
-        bot = self.bot
-        if word in bot.all_commands or (m.guild and word in bot.aliases(m.guild.id)):     # plain lookup: no full get_context
-            return True
-        if not (word == "vc" or word.startswith("set")):                                  # only these two forms need the slow path
-            return False
-        try:
-            ctx = await bot.get_context(m)
-        except Exception:
-            return False
-        return bool(ctx.valid)
-
-    @staticmethod
-    async def _delete(ch, todo: list, reason: str):
-        """Delete in bulk chunks of 100 - several chunks at the same time."""
-        async def one(chunk):
-            if len(chunk) == 1:
-                await chunk[0].delete()
-            else:
-                await ch.delete_messages(chunk, reason=reason)
-        await asyncio.gather(*(one(todo[i:i + 100]) for i in range(0, len(todo), 100)))
-
-    @staticmethod
-    def _notice(ch, text: str, **kw):
-        """Send the short result without making the command wait for it."""
-        async def go():
+        if self.bot.is_noprefix(author):
             try:
-                await ch.send(text, delete_after=7, **kw)
-            except discord.HTTPException:
-                pass
-        asyncio.create_task(go())
+                ctx = await self.bot.get_context(m)
+            except Exception:
+                return False
+            return bool(ctx.valid)
+        return False
 
     @commands.command(name="purgebot", aliases=["pb"])
     @commands.has_permissions(manage_messages=True)
@@ -110,31 +78,35 @@ class Purge(commands.Cog):
 
         limit_age = discord.utils.utcnow() - timedelta(days=14) + timedelta(minutes=5)
         found, skipped_old = [], 0
-        kinds = {"bot replies": 0, "commands": 0}
         async for m in ch.history(limit=min(amount * SCAN_FACTOR + 20, 1500), before=ctx.message):
             if await self.is_target(m, prefixes):
                 if m.created_at < limit_age:
                     skipped_old += 1
                     continue
                 found.append(m)
-                kinds["bot replies" if (m.author.bot or m.webhook_id) else "commands"] += 1
                 if len(found) >= amount:
                     break
 
         todo = [ctx.message, *found]
         try:
-            await self._delete(ch, todo, f"purgebot by {ctx.author} ({ctx.author.id})")
+            for i in range(0, len(todo), 100):
+                chunk = todo[i:i + 100]
+                if len(chunk) == 1:
+                    await chunk[0].delete()
+                else:
+                    await ch.delete_messages(chunk, reason=f"purgebot by {ctx.author} ({ctx.author.id})")
         except discord.HTTPException as e:
             raise VCError(f"Couldn't delete: {e.text or e.status}")
 
         text = f"{I.s('check')} Deleted **{len(found)}** bot message{'s' if len(found) != 1 else ''}."
-        if found:
-            text += f"\n-# {report(kinds)}"
         if clamped:
             text += f" (max is {MAX})"
         if skipped_old:
             text += f" {skipped_old} older than 14 days skipped."
-        self._notice(ch, text)
+        try:
+            await ch.send(text, delete_after=5)
+        except discord.HTTPException:
+            pass
 
 
     # ---------- $p / $purgemember ----------
@@ -144,8 +116,6 @@ class Purge(commands.Cog):
         """$p @member [amount] - delete a member's messages (default 10, max 500). Reply to a member + `$p` works too."""
         profile = self.bot.get_command("profile")
         if not ctx.author.guild_permissions.manage_messages:        # normal members: $p = profile like before
-            if ctx.invoked_with == "clean":                         # the new name is cleanup only (no profile surprise)
-                raise commands.CheckFailure("needs Manage Messages")
             target = None
             if args:
                 try:
@@ -185,7 +155,6 @@ class Purge(commands.Cog):
 
         limit_age = discord.utils.utcnow() - timedelta(days=14) + timedelta(minutes=5)
         found, skipped_old = [], 0
-        kinds = {"text": 0, "files": 0, "links": 0}
         async for m in ch.history(limit=min(amount * SCAN_FACTOR + 50, 3000), before=ctx.message):
             if m.author.id != member.id:
                 continue
@@ -193,24 +162,29 @@ class Purge(commands.Cog):
                 skipped_old += 1
                 continue
             found.append(m)
-            kinds["files" if m.attachments else "links" if "http" in (m.content or "") else "text"] += 1
             if len(found) >= amount:
                 break
 
         todo = [ctx.message, *found]
         try:
-            await self._delete(ch, todo, f"purgemember by {ctx.author} ({ctx.author.id})")
+            for i in range(0, len(todo), 100):
+                chunk = todo[i:i + 100]
+                if len(chunk) == 1:
+                    await chunk[0].delete()
+                else:
+                    await ch.delete_messages(chunk, reason=f"purgemember by {ctx.author} ({ctx.author.id})")
         except discord.HTTPException as e:
             raise VCError(f"Couldn't delete: {e.text or e.status}")
 
         text = f"{I.s('check')} Deleted **{len(found)}** message{'s' if len(found) != 1 else ''} from {member.mention}."
-        if found:
-            text += f"\n-# {report(kinds)}"
         if clamped:
             text += f" (max is {MAX})"
         if skipped_old:
             text += f" {skipped_old} older than 14 days skipped."
-        self._notice(ch, text, allowed_mentions=discord.AllowedMentions.none())
+        try:
+            await ch.send(text, delete_after=5, allowed_mentions=discord.AllowedMentions.none())
+        except discord.HTTPException:
+            pass
 
 
 async def setup(bot):

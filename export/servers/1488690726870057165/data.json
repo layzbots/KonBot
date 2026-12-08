@@ -3,75 +3,16 @@
   "vc_data.guilds": {
     "create": 1488691385266864208,
     "interface": 1488691445769568306,
-    "panel_msg": 1576407760931913879,
-    "panel_ver": "e92508a794b863d1",
-    "dashboard": {
-      "aliases": {
-        "aliases": [
-          {
-            "name": "backupload",
-            "command": "bload"
-          }
-        ]
-      },
-      "self_roles": {
-        "channel": "1488691387653161131",
-        "title": "Self Roles :",
-        "title_emoji": "<:Spider_Diamond:1570309161198293013>",
-        "footer": "Click the buttons below to toggle your roles.",
-        "color": "#ff9100",
-        "banner_url": "https://cdn.discordapp.com/attachments/1572381729233051669/1572382469939011624/banner_1488690726870057165.gif?ex=6b00250a&is=6afed38a&hm=cc8806b939ea85d7d95df02c8276839444e69fde897cbf07edc3160bc530f326&",
-        "roles": [
-          {
-            "role": "1488691267574698006",
-            "label": "Event Ping",
-            "emoji": "<:cal2:1570309163999821864>"
-          },
-          {
-            "role": "1488691305323167774",
-            "label": "Fun Ping",
-            "emoji": "<:senpai_wow:1570309166965465138>"
-          },
-          {
-            "role": "1488691271101972531",
-            "label": "Giveaway Ping",
-            "emoji": "<:Spider_Diamond:1570309161198293013>"
-          },
-          {
-            "role": "1488691273446719489",
-            "label": "Social Feeds",
-            "emoji": "<:Senpai_Information:1517499045117952060>"
-          }
-        ]
-      },
-      "points": {
-        "chat_enabled": true,
-        "chat_msgs": 10,
-        "chat_points": 1,
-        "cooldown": 0,
-        "chat_everywhere": true,
-        "enabled_channels": [],
-        "disabled_channels": [
-          "1570386957056348251",
-          "1488691349212495892"
-        ],
-        "channel_rules": [],
-        "vc_enabled": true,
-        "vc_mins": 1,
-        "vc_points": 1,
-        "vc_need_others": false,
-        "vc_need_muted": false,
-        "vc_disabled_channels": []
-      }
-    }
+    "panel_msg": 1573473132516212869,
+    "panel_ver": "cf4fe9877c500fc2"
   },
   "vc_data.selfroles": {
     "channel": 1488691387653161131,
-    "message": 1575605856186400800,
+    "message": 1573004560971079892,
     "title": "Self Roles :",
     "title_emoji": "<:Spider_Diamond:1570309161198293013>",
     "footer": "Click the buttons below to toggle your roles.",
-    "color": 16748800,
+    "color": 4906624,
     "banner": null,
     "roles": [
       {
@@ -103,7 +44,7 @@
         "line_emoji": "<:Senpai_Information:1517499045117952060>"
       }
     ],
-    "banner_url": "https://cdn.discordapp.com/attachments/1572381729233051669/1572382469939011624/banner_1488690726870057165.gif?ex=6b095f8a&is=6b080e0a&hm=624422229740cffbdbe0a1b4b9232095209061d172220a288124f002c8e769b6&",
+    "banner_url": "https://cdn.discordapp.com/attachments/1572381729233051669/1572382469939011624/banner_1488690726870057165.gif?ex=6b00250a&is=6afed38a&hm=cc8806b939ea85d7d95df02c8276839444e69fde897cbf07edc3160bc530f326&",
     "banner_ref": {
       "c": 1572381729233051669,
       "m": 1572382470312296601
@@ -111,12 +52,12 @@
     "missing": []
   },
   "vc_data.vcs": {
-    "1578722299870187605": {
+    "1573513094372790432": {
       "guild": 1488690726870057165,
-      "owner": 1418875905085935637,
+      "owner": 650534818517483526,
       "banned": [],
       "block_drags": false,
-      "created": 1796467133.7587094
+      "created": 1795225156.2974296
     }
   },
   "vc_data.mutes": {},
@@ -141,19 +82,19 @@
       "type": "text",
       "category_id": 1488691343382286338,
       "category": "╰ ¤〢Custom VC ︲🌱︲",
-      "position": 47
+      "position": 46
     },
-    "panel_message_id": 1576407760931913879
+    "panel_message_id": 1573473132516212869
   },
   "afk_data.afk": {
-    "1488690726870057165:1512822379061969028": {
+    "1512822379061969028": {
       "reason": "sone ja raha",
       "since": 1794505670.9405162,
       "guild_id": 1488690726870057165,
       "old_nick": null,
       "mentions": []
     },
-    "1488690726870057165:1502235313081290855": {
+    "1502235313081290855": {
       "reason": "gn",
       "since": 1794852923.8723984,
       "guild_id": 1488690726870057165,
@@ -167,23 +108,58 @@
         }
       ]
     },
-    "1488690726870057165:1172102565291364375": {
-      "reason": "phone is not charged",
-      "since": 1796007744.0129137,
+    "1476239945172648142": {
+      "reason": "AFK",
+      "since": 1795095061.9590423,
+      "guild_id": 1488690726870057165,
+      "old_nick": null,
+      "mentions": [
+        {
+          "author": "🜲 SeNvaTor 'メD | 神",
+          "channel_id": 1488691402039627776,
+          "url": "https://discord.com/channels/1488690726870057165/1488691402039627776/1573366469935243455",
+          "content": "<@1476239945172648142>"
+        }
+      ]
+    },
+    "743845224287043665": {
+      "reason": "Aaya wait",
+      "since": 1795193581.1193664,
       "guild_id": 1488690726870057165,
       "old_nick": null,
       "mentions": []
     },
-    "1488690726870057165:1458784851669811222": {
-      "reason": "AFK",
-      "since": 1796053281.8944058,
+    "1299765230011678834": {
+      "reason": "tuta hua saaz hu mei <:sad:1570501583660126249> <:sad:1569605312170823803>",
+      "since": 1795199980.0513644,
       "guild_id": 1488690726870057165,
       "old_nick": null,
-      "mentions": []
+      "mentions": [
+        {
+          "author": "Nope {>.<}",
+          "channel_id": 1488691402039627776,
+          "url": "https://discord.com/channels/1488690726870057165/1488691402039627776/1573407747192528980",
+          "content": "chala gaya 🥀"
+        }
+      ]
     },
-    "1488690726870057165:743845224287043665": {
-      "reason": "AFK",
-      "since": 1796059428.0890899,
+    "1538573910839140575": {
+      "reason": "sleep bro very tired",
+      "since": 1795200761.0500762,
+      "guild_id": 1488690726870057165,
+      "old_nick": null,
+      "mentions": [
+        {
+          "author": "Goku",
+          "channel_id": 1526981496462901399,
+          "url": "https://discord.com/channels/1524797937836621874/1526981496462901399/1573498093805117451",
+          "content": "<@1538573910839140575> on hai?"
+        }
+      ]
+    },
+    "1543476735469691002": {
+      "reason": "bahne logz",
+      "since": 1795233344.6211426,
       "guild_id": 1488690726870057165,
       "old_nick": null,
       "mentions": []

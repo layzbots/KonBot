@@ -125,7 +125,7 @@ class SelfRoleEditor(OwnedView):
     def __init__(self, cog: "SelfRoles", ctx: commands.Context):
         super().__init__(ctx.author.id, timeout=900)
         self.cog, self.guild = cog, ctx.guild
-        # custom emojis from the servers (core/icons.py) - no normal unicode emojis on the buttons
+        # custom (application) emojis from assets/icons - no normal unicode emojis on the buttons
         for btn, icon in ((self.add_btn, "plus"), (self.edit_btn, "edit"), (self.remove_btn, "user_minus"),
                           (self.banner_btn, "image"), (self.banner_off_btn, "cross"), (self.title_btn, "tag"),
                           (self.footer_btn, "menu"), (self.colour_btn, "palette"),
@@ -389,8 +389,6 @@ class SelfRoles(commands.Cog):
     @staticmethod
     def shown(text, gone, icon: str = "diamond"):
         """Emoji text for messages / embeds: a deleted custom emoji becomes Kon's own icon."""
-        if text == "🍃":                      # the default leaf -> Kon's own leaf icon
-            return I.s("leaf")
         if text and any(i in gone for i in emo.ids_in(text)):
             return I.s(icon)
         return text
@@ -651,7 +649,7 @@ class SelfRoles(commands.Cog):
                 await member.add_roles(role, reason="Self role")
                 text = ok(f"You have {role.mention} now.")
         except discord.HTTPException:
-            text = err("I couldn't change that role - check that my role is above it and I have Manage Roles.")
+            text = err("Something broke. Try again.")
         await interaction.followup.send(text, ephemeral=True, allowed_mentions=discord.AllowedMentions.none())
 
     @commands.Cog.listener()
