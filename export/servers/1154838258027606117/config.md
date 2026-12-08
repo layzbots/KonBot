@@ -422,6 +422,10 @@
     - **by**: `650534818517483526` → Lazy (whysolayz)
     - **ts**: 1796680479
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*

@@ -188,71 +188,7 @@
    "ts": 1795771074.630478
   }
  ],
- "left_members": [
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1335708405226147851,
-   "name": "LegendKatana | buyin 500+ server (@legendkatana.)",
-   "roles": "[]",
-   "left_ts": 1796483686.2746894
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1455774654433071310,
-   "name": "Vortex (@muhsin07750)",
-   "roles": "[]",
-   "left_ts": 1796496330.303377
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1526416708728787076,
-   "name": "Abbanshadow (@abban_shawdow)",
-   "roles": "[]",
-   "left_ts": 1796553697.3808947
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1436769035831349410,
-   "name": "! dx (@egodx.)",
-   "roles": "[]",
-   "left_ts": 1796610377.5318112
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1201570602121703536,
-   "name": "Zuyrix| (@fahmoosh_24675)",
-   "roles": "[]",
-   "left_ts": 1796622536.879597
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1385920145700032562,
-   "name": "SELLING UNFLAGGED ACCOUNTS (@cooked_lol)",
-   "roles": "[]",
-   "left_ts": 1796631727.0111358
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1548949744192192518,
-   "name": "Greedy (@greedy08191)",
-   "roles": "[]",
-   "left_ts": 1796636099.9037187
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1523307149722390650,
-   "name": "Axix (@elijah_axix.)",
-   "roles": "[]",
-   "left_ts": 1796644396.872762
-  },
-  {
-   "guild_id": 1562735431051903090,
-   "user_id": 1554945105981603880,
-   "name": "Mexy (@mexzon_0205)",
-   "roles": "[1574003226045321347]",
-   "left_ts": 1796680825.7905352
-  }
- ],
+ "left_members": [],
  "aura_log": [],
  "transfer_log": []
 }

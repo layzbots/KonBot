@@ -4,7 +4,7 @@
     "name": "Brainrot Hub | Daily Invite Rewards",
     "bot_is_in_server": true,
     "owner_id": 1577302237091209247,
-    "members": 378
+    "members": 385
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -53,6 +53,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {

@@ -135,6 +135,10 @@
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*

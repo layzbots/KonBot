@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+  - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -88,6 +88,10 @@
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -106,7 +110,7 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+    - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players

@@ -1,31 +1,31 @@
 # Kon - server configuration
 
-## Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ  (`1561595482604703805`)
+## Sᴀᴛᴏʀᴜᴜ Eᴍᴘɪʀᴇ  (`1561595482604703805`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
-- **join_to_create_channel**: `1571375173926654022` → #・🍀〢Custom Vcゝ
-- **interface_channel**: `1571375053285757028` → #・🍀〢interfaceゝ
+- **join_to_create_channel**: `1571375173926654022` → #⤿﹒🥥〢Custom Vcゝ
+- **interface_channel**: `1571375053285757028` → #⤿﹒🥥〢interfaceゝ
 - **interface_message_id**: `1575134338125799445` → *not found (deleted / bot not in server)*
 - **saved_setup (last known, survives channel deletion)**:
   - **join_to_create**:
-    - **id**: `1571375173926654022` → #・🍀〢Custom Vcゝ
-    - **name**: ・🍀〢Custom Vcゝ
+    - **id**: `1571375173926654022` → #⤿﹒🥥〢Custom Vcゝ
+    - **name**: ⤿﹒🥥〢Custom Vcゝ
     - **type**: voice
-    - **category_id**: `1571374990505287721` → #ㆍ🍀〢Custom VCsゝ
-    - **category**: ㆍ🍀〢Custom VCsゝ
+    - **category_id**: `1571374990505287721` → #ㆍ🥥〢Custom VCsゝ
+    - **category**: ㆍ🥥〢Custom VCsゝ
     - **position**: 0
     - **bitrate**: 64000
     - **user_limit**: 1
     - **currently_set**: yes
     - **exists_now**: yes
   - **interface**:
-    - **id**: `1571375053285757028` → #・🍀〢interfaceゝ
-    - **name**: ・🍀〢interfaceゝ
+    - **id**: `1571375053285757028` → #⤿﹒🥥〢interfaceゝ
+    - **name**: ⤿﹒🥥〢interfaceゝ
     - **type**: text
-    - **category_id**: `1571374990505287721` → #ㆍ🍀〢Custom VCsゝ
-    - **category**: ㆍ🍀〢Custom VCsゝ
-    - **position**: 19
+    - **category_id**: `1571374990505287721` → #ㆍ🥥〢Custom VCsゝ
+    - **category**: ㆍ🥥〢Custom VCsゝ
+    - **position**: 20
     - **currently_set**: yes
     - **exists_now**: yes
   - **panel_message_id**: `1575134338125799445`
@@ -106,6 +106,10 @@
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 

@@ -85,6 +85,10 @@
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -104,4 +108,4 @@
 
 ### Players
 
-- 0 players stored in `data/kon.db` (full list: `export/players_1522544256307433562.csv`)
+- 1 players stored in `data/kon.db` (full list: `export/players_1522544256307433562.csv`)

@@ -4,7 +4,7 @@
     "name": "Blaze Paradox | Drag Gw",
     "bot_is_in_server": true,
     "owner_id": 1354322876962177045,
-    "members": 548
+    "members": 526
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -54,6 +54,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {
@@ -71,5 +72,5 @@
       ]
     }
   },
-  "players_in_database": 262
+  "players_in_database": 263
 }

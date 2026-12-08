@@ -1,7 +1,7 @@
 {
   "server": {
     "id": 1561595482604703805,
-    "name": "Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ",
+    "name": "Sᴀᴛᴏʀᴜᴜ Eᴍᴘɪʀᴇ",
     "bot_is_in_server": true,
     "owner_id": 1418933578007580683,
     "members": 64
@@ -13,10 +13,10 @@
     "saved_setup (last known, survives channel deletion)": {
       "join_to_create": {
         "id": 1571375173926654022,
-        "name": "・🍀〢Custom Vcゝ",
+        "name": "⤿﹒🥥〢Custom Vcゝ",
         "type": "voice",
         "category_id": 1571374990505287721,
-        "category": "ㆍ🍀〢Custom VCsゝ",
+        "category": "ㆍ🥥〢Custom VCsゝ",
         "position": 0,
         "bitrate": 64000,
         "user_limit": 1,
@@ -25,11 +25,11 @@
       },
       "interface": {
         "id": 1571375053285757028,
-        "name": "・🍀〢interfaceゝ",
+        "name": "⤿﹒🥥〢interfaceゝ",
         "type": "text",
         "category_id": 1571374990505287721,
-        "category": "ㆍ🍀〢Custom VCsゝ",
-        "position": 19,
+        "category": "ㆍ🥥〢Custom VCsゝ",
+        "position": 20,
         "currently_set": true,
         "exists_now": true
       },
@@ -82,6 +82,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {

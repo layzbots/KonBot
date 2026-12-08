@@ -1,0 +1,23 @@
+{
+ "server_id": 1522544256307433562,
+ "users": [
+  {
+   "guild_id": 1522544256307433562,
+   "user_id": 1520228971365666996,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  }
+ ],
+ "channel_progress": [],
+ "badges": [],
+ "shop_items": [],
+ "purchases": [],
+ "settings": [],
+ "point_log": [],
+ "left_members": [],
+ "aura_log": [],
+ "transfer_log": []
+}

@@ -599,7 +599,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+      - `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -674,7 +674,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -752,7 +752,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -831,13 +831,13 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
     - **ended**: 1795578822 (2026-11-25 03:53 UTC)
     - **winners**:
-      - `743845224287043665` → whoknow_008 (whoknow_008)
+      - `743845224287043665` → whoknow_08 (whoknow_08)
       - `1455775148962746411` → OG_ARYAN (aryan_0825)
     - **entries**: 14
     - **users_with_counted_messages**: 0
@@ -911,7 +911,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -989,7 +989,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -1061,7 +1061,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+      - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
       - **channel**: *none*
 - **deleted**: *(empty)*
 
@@ -1080,7 +1080,7 @@ __select category from the dropdown menu to contact us__`
     - `<a:Nova_Quenn:1572638654252187669>`
   - **1548153523709943863**:
     - `<a:Madira_eating:1570284028093792286>`
-  - **743845224287043665** → whoknow_008 (whoknow_008):
+  - **743845224287043665** → whoknow_08 (whoknow_08):
     - `<a:Cat:1570284005067198464>`
   - **1086203964300730449**:
     - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -1273,7 +1273,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡...Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → [AFK]♡゙....Anshu >_< (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -1354,6 +1354,10 @@ __select category from the dropdown menu to contact us__`
     - **by**: `650534818517483526` → Lazy (whysolayz)
     - **ts**: 1794955515
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - **rules**:
@@ -1380,8 +1384,8 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
-  - **name**: ♡...Anshu >_< (anshumanfr_)
+  - **id**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
+  - **name**: [AFK]♡゙....Anshu >_< (anshumanfr_)
   - **found**: yes
 - #2
   - **id**: `1154489620499800127` → lzyooo
@@ -1446,7 +1450,7 @@ __select category from the dropdown menu to contact us__`
       - `<a:Nova_Quenn:1572638654252187669>`
     - **1548153523709943863**:
       - `<a:Madira_eating:1570284028093792286>`
-    - **743845224287043665** → whoknow_008 (whoknow_008):
+    - **743845224287043665** → whoknow_08 (whoknow_08):
       - `<a:Cat:1570284005067198464>`
     - **1086203964300730449**:
       - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -1686,7 +1690,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+        - `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -1761,7 +1765,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -1839,7 +1843,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -1918,13 +1922,13 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
       - **ended**: 1795578822 (2026-11-25 03:53 UTC)
       - **winners**:
-        - `743845224287043665` → whoknow_008 (whoknow_008)
+        - `743845224287043665` → whoknow_08 (whoknow_08)
         - `1455775148962746411` → OG_ARYAN (aryan_0825)
       - **entries**: 14
       - **users_with_counted_messages**: 0
@@ -1998,7 +2002,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -2076,7 +2080,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -2148,7 +2152,7 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+        - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
         - **channel**: *none*
   - **deleted**: *(empty)*
 - **guessanime**:
@@ -2290,7 +2294,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡...Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → [AFK]♡゙....Anshu >_< (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0

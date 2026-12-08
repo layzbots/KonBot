@@ -4,7 +4,7 @@
     "name": "Mickeyy's HomeTown",
     "bot_is_in_server": true,
     "owner_id": 1321469633823244321,
-    "members": 515
+    "members": 520
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -53,6 +53,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {

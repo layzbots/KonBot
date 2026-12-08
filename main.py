@@ -13,6 +13,7 @@ from core.config import AUTO_SYNC, DATA_DIR, DB_FILE, OWNER_IDS, PREFIX, TOKEN, 
 from core.db import DB
 from core.icons import I
 from core.store import Store
+from name_style import apply_name_style
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("kon")
@@ -54,6 +55,7 @@ class Kon(commands.Bot):
         self._pref_cache: dict[int, list] = {}
         self._closing = False
         self._closed_evt = asyncio.Event()
+        self._style_task = None
 
 
     # ---------- owner + extra owners ($konextra) ----------
@@ -225,12 +227,24 @@ class Kon(commands.Bot):
 
     async def on_ready(self):
         log.info("Logged in as %s (%s)", self.user, self.user.id)
+        if self._style_task is None:               # once only, not on every reconnect
+            self._style_task = asyncio.create_task(self._run_name_style())
+
+    async def _run_name_style(self):
+        try:
+            await apply_name_style(self)
+        except asyncio.CancelledError:
+            raise
+        except Exception as e:
+            log.warning("name style not applied: %r", e)
 
     async def close(self):
         if self._closing:
             await self._closed_evt.wait()       # 2nd caller (async-with exit) waits for the 1st to finish
             return
         self._closing = True
+        if self._style_task and not self._style_task.done():
+            self._style_task.cancel()
         backup = self.get_cog("Backup")
         if backup:                                  # last backup + "offline" status
             try:

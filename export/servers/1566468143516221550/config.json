@@ -4,7 +4,7 @@
     "name": "KorbloxFund studio",
     "bot_is_in_server": true,
     "owner_id": 1556662987862052956,
-    "members": 60
+    "members": 61
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -48,6 +48,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {

@@ -127,15 +127,7 @@
   }
  ],
  "point_log": [],
- "left_members": [
-  {
-   "guild_id": 1321508509354823750,
-   "user_id": 1188490260745818113,
-   "name": "NotFiree (@notfire9)",
-   "roles": "[1482384347473641623]",
-   "left_ts": 1796663358.756083
-  }
- ],
+ "left_members": [],
  "aura_log": [],
  "transfer_log": []
 }

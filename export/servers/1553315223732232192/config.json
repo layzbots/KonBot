@@ -3,8 +3,8 @@
     "id": 1553315223732232192,
     "name": "Amoxy's Nation",
     "bot_is_in_server": true,
-    "owner_id": 676593273506103300,
-    "members": 100
+    "owner_id": 1418933578007580683,
+    "members": 101
   },
   "custom_vc": {
     "join_to_create_channel": 1575128383052845156,
@@ -115,6 +115,7 @@
     "simonsays": null
   },
   "saved_images ($tolink names -> links)": null,
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": null,
   "extra_owners": [],
   "afk": {

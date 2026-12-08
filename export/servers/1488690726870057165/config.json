@@ -4,7 +4,7 @@
     "name": "Dark ︲ Spider's Web",
     "bot_is_in_server": true,
     "owner_id": 1400039022855852113,
-    "members": 237
+    "members": 236
   },
   "custom_vc": {
     "join_to_create_channel": 1488691385266864208,
@@ -587,6 +587,7 @@
       }
     }
   },
+  "tags ($tag create)": null,
   "command_disable ($disablecommand)": {
     "rules": {
       "cog:Purge": [
@@ -614,7 +615,7 @@
   "extra_owners": [
     {
       "id": 1262248731353546763,
-      "name": "♡...Anshu >_< (anshumanfr_)",
+      "name": "[AFK]♡゙....Anshu >_< (anshumanfr_)",
       "found": true
     },
     {

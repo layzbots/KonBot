@@ -8,7 +8,7 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
   - **name**: Kon#9118
   - **id**: `1569712165932236842` → Kon#9118
 - **voice_mutes_running**: *(empty)*
-- **slash_sync_hash**: d7872a8b89764eb88c63f144a317688917b7599a
+- **slash_sync_hash**: 38e5600415d6cdb3fd0683a7157c09b448a9a94c
 
 ## (server 0 - bot not in it)  (`0`)
 
@@ -92,6 +92,10 @@ Every channel / role / user ID below is followed by its name (as the bot sees it
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -262,6 +266,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -761,6 +769,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - **by**: `650534818517483526` → Lazy (whysolayz)
     - **ts**: 1796680479
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -1192,6 +1204,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -1298,6 +1314,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -1921,7 +1941,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+      - `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -1996,7 +2016,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -2074,7 +2094,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -2153,13 +2173,13 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
     - **ended**: 1795578822 (2026-11-25 03:53 UTC)
     - **winners**:
-      - `743845224287043665` → whoknow_008 (whoknow_008)
+      - `743845224287043665` → whoknow_08 (whoknow_08)
       - `1455775148962746411` → OG_ARYAN (aryan_0825)
     - **entries**: 14
     - **users_with_counted_messages**: 0
@@ -2233,7 +2253,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -2311,7 +2331,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
@@ -2383,7 +2403,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+      - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
       - **channel**: *none*
 - **deleted**: *(empty)*
 
@@ -2402,7 +2422,7 @@ __select category from the dropdown menu to contact us__`
     - `<a:Nova_Quenn:1572638654252187669>`
   - **1548153523709943863**:
     - `<a:Madira_eating:1570284028093792286>`
-  - **743845224287043665** → whoknow_008 (whoknow_008):
+  - **743845224287043665** → whoknow_08 (whoknow_08):
     - `<a:Cat:1570284005067198464>`
   - **1086203964300730449**:
     - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -2595,7 +2615,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡...Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → [AFK]♡゙....Anshu >_< (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2676,6 +2696,10 @@ __select category from the dropdown menu to contact us__`
     - **by**: `650534818517483526` → Lazy (whysolayz)
     - **ts**: 1794955515
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - **rules**:
@@ -2702,8 +2726,8 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
-  - **name**: ♡...Anshu >_< (anshumanfr_)
+  - **id**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
+  - **name**: [AFK]♡゙....Anshu >_< (anshumanfr_)
   - **found**: yes
 - #2
   - **id**: `1154489620499800127` → lzyooo
@@ -2768,7 +2792,7 @@ __select category from the dropdown menu to contact us__`
       - `<a:Nova_Quenn:1572638654252187669>`
     - **1548153523709943863**:
       - `<a:Madira_eating:1570284028093792286>`
-    - **743845224287043665** → whoknow_008 (whoknow_008):
+    - **743845224287043665** → whoknow_08 (whoknow_08):
       - `<a:Cat:1570284005067198464>`
     - **1086203964300730449**:
       - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -3008,7 +3032,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+        - `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -3083,7 +3107,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -3161,7 +3185,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -3240,13 +3264,13 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
       - **ended**: 1795578822 (2026-11-25 03:53 UTC)
       - **winners**:
-        - `743845224287043665` → whoknow_008 (whoknow_008)
+        - `743845224287043665` → whoknow_08 (whoknow_08)
         - `1455775148962746411` → OG_ARYAN (aryan_0825)
       - **entries**: 14
       - **users_with_counted_messages**: 0
@@ -3320,7 +3344,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -3398,7 +3422,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
@@ -3470,7 +3494,7 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+        - **target**: `1262248731353546763` → [AFK]♡゙....Anshu >_< (anshumanfr_)
         - **channel**: *none*
   - **deleted**: *(empty)*
 - **guessanime**:
@@ -3612,7 +3636,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡...Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → [AFK]♡゙....Anshu >_< (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -4003,6 +4027,10 @@ __select category from the dropdown menu to contact us__`
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -4109,6 +4137,10 @@ __select category from the dropdown menu to contact us__`
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -4128,7 +4160,7 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 0 players stored in `data/kon.db` (full list: `export/players_1522544256307433562.csv`)
+- 1 players stored in `data/kon.db` (full list: `export/players_1522544256307433562.csv`)
 
 ## Twin's Empire 2.0  (`1524797937836621874`)
 
@@ -4165,7 +4197,7 @@ __select category from the dropdown menu to contact us__`
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+  - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -4218,6 +4250,10 @@ __select category from the dropdown menu to contact us__`
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -4236,7 +4272,7 @@ __select category from the dropdown menu to contact us__`
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → ♡...Anshu >_< (anshumanfr_)
+    - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players
@@ -4325,6 +4361,10 @@ __select category from the dropdown menu to contact us__`
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -4436,6 +4476,10 @@ __select category from the dropdown menu to contact us__`
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -4551,6 +4595,10 @@ __select category from the dropdown menu to contact us__`
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -4824,6 +4872,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -5132,6 +5184,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -5252,6 +5308,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -5361,6 +5421,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -5382,32 +5446,32 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - 17 players stored in `data/kon.db` (full list: `export/players_1559521164194353232.csv`)
 
-## Sᴀᴛᴏʀᴜᴜ Fᴀᴍɪʟʏ  (`1561595482604703805`)
+## Sᴀᴛᴏʀᴜᴜ Eᴍᴘɪʀᴇ  (`1561595482604703805`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
-- **join_to_create_channel**: `1571375173926654022` → #・🍀〢Custom Vcゝ
-- **interface_channel**: `1571375053285757028` → #・🍀〢interfaceゝ
+- **join_to_create_channel**: `1571375173926654022` → #⤿﹒🥥〢Custom Vcゝ
+- **interface_channel**: `1571375053285757028` → #⤿﹒🥥〢interfaceゝ
 - **interface_message_id**: `1575134338125799445` → *not found (deleted / bot not in server)*
 - **saved_setup (last known, survives channel deletion)**:
   - **join_to_create**:
-    - **id**: `1571375173926654022` → #・🍀〢Custom Vcゝ
-    - **name**: ・🍀〢Custom Vcゝ
+    - **id**: `1571375173926654022` → #⤿﹒🥥〢Custom Vcゝ
+    - **name**: ⤿﹒🥥〢Custom Vcゝ
     - **type**: voice
-    - **category_id**: `1571374990505287721` → #ㆍ🍀〢Custom VCsゝ
-    - **category**: ㆍ🍀〢Custom VCsゝ
+    - **category_id**: `1571374990505287721` → #ㆍ🥥〢Custom VCsゝ
+    - **category**: ㆍ🥥〢Custom VCsゝ
     - **position**: 0
     - **bitrate**: 64000
     - **user_limit**: 1
     - **currently_set**: yes
     - **exists_now**: yes
   - **interface**:
-    - **id**: `1571375053285757028` → #・🍀〢interfaceゝ
-    - **name**: ・🍀〢interfaceゝ
+    - **id**: `1571375053285757028` → #⤿﹒🥥〢interfaceゝ
+    - **name**: ⤿﹒🥥〢interfaceゝ
     - **type**: text
-    - **category_id**: `1571374990505287721` → #ㆍ🍀〢Custom VCsゝ
-    - **category**: ㆍ🍀〢Custom VCsゝ
-    - **position**: 19
+    - **category_id**: `1571374990505287721` → #ㆍ🥥〢Custom VCsゝ
+    - **category**: ㆍ🥥〢Custom VCsゝ
+    - **position**: 20
     - **currently_set**: yes
     - **exists_now**: yes
   - **panel_message_id**: `1575134338125799445`
@@ -5488,6 +5552,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -5602,6 +5670,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -5763,6 +5835,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -5889,6 +5965,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -5992,6 +6072,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -6120,6 +6204,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -6226,6 +6314,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -6329,6 +6421,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 
@@ -6441,6 +6537,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
@@ -6464,7 +6564,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 262 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
+- 263 players stored in `data/kon.db` (full list: `export/players_1574603839133192317.csv`)
 
 ## Lastrokuhira's  (`1576383968163536979`)
 
@@ -6548,6 +6648,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **simonsays**: *none*
 
 ### Saved images ($tolink)
+
+- *not configured*
+
+### Tags ($tag)
 
 - *not configured*
 

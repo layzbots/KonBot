@@ -248,6 +248,10 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 - *not configured*
 
+### Tags ($tag)
+
+- *not configured*
+
 ### Disabled commands
 
 - *not configured*
