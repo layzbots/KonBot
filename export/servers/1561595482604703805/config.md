@@ -25,7 +25,7 @@
     - **type**: text
     - **category_id**: `1571374990505287721` → #ㆍ🥥〢Custom VCsゝ
     - **category**: ㆍ🥥〢Custom VCsゝ
-    - **position**: 20
+    - **position**: 21
     - **currently_set**: yes
     - **exists_now**: yes
   - **panel_message_id**: `1575134338125799445`
@@ -140,4 +140,4 @@
 
 ### Players
 
-- 12 players stored in `data/kon.db` (full list: `export/players_1561595482604703805.csv`)
+- 13 players stored in `data/kon.db` (full list: `export/players_1561595482604703805.csv`)

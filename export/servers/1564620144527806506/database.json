@@ -4,8 +4,8 @@
   {
    "guild_id": 1564620144527806506,
    "user_id": 1483807914249420950,
-   "points": 2007,
-   "chat_total": 72,
+   "points": 2207,
+   "chat_total": 74,
    "chat_progress": 0,
    "vc_total": 0,
    "vc_progress": 0
@@ -443,6 +443,22 @@
    "delta": 100,
    "reason": "chat",
    "ts": 1795717175.9263723
+  },
+  {
+   "id": 37104,
+   "guild_id": 1564620144527806506,
+   "user_id": 1483807914249420950,
+   "delta": 100,
+   "reason": "chat",
+   "ts": 1796810245.3952997
+  },
+  {
+   "id": 37105,
+   "guild_id": 1564620144527806506,
+   "user_id": 1483807914249420950,
+   "delta": 100,
+   "reason": "chat",
+   "ts": 1796810249.3045125
   }
  ],
  "left_members": [],

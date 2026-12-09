@@ -90,7 +90,14 @@
       "exists_now": true
     },
     "panel_message_id": 1576407760931913879,
-    "active_custom_vcs": {}
+    "active_custom_vcs": {
+      "1580221070978326651": {
+        "owner": 1262248731353546763,
+        "banned": [],
+        "block_drags": false,
+        "created": 1796824463.2300088
+      }
+    }
   },
   "1506692944604823696": {
     "server_name": "OG-Bunny  (testing server)",
@@ -202,7 +209,7 @@
       "type": "text",
       "category_id": 1571374990505287721,
       "category": "ㆍ🥥〢Custom VCsゝ",
-      "position": 20,
+      "position": 21,
       "currently_set": true,
       "exists_now": true
     },

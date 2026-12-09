@@ -400,9 +400,9 @@
   {
    "guild_id": 1556044009661530124,
    "user_id": 1549159087487459450,
-   "points": 3,
-   "chat_total": 199,
-   "chat_progress": 49,
+   "points": 4,
+   "chat_total": 202,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -680,8 +680,8 @@
    "guild_id": 1556044009661530124,
    "user_id": 1568596849978507395,
    "points": 30,
-   "chat_total": 1508,
-   "chat_progress": 8,
+   "chat_total": 1510,
+   "chat_progress": 10,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -734,8 +734,8 @@
    "guild_id": 1556044009661530124,
    "user_id": 1577302237091209247,
    "points": 0,
-   "chat_total": 45,
-   "chat_progress": 45,
+   "chat_total": 48,
+   "chat_progress": 48,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -916,6 +916,15 @@
    "points": 0,
    "chat_total": 7,
    "chat_progress": 7,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1556044009661530124,
+   "user_id": 1456942399774396434,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   }
@@ -1384,9 +1393,32 @@
    "delta": 1,
    "reason": "chat",
    "ts": 1796671308.9011471
+  },
+  {
+   "id": 36910,
+   "guild_id": 1556044009661530124,
+   "user_id": 1549159087487459450,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796782733.50087
   }
  ],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1556044009661530124,
+   "user_id": 1483031931200213134,
+   "name": "ᗪᴀᴅᴅʏ Kʜᴜsʜ ᥫ᭡ (@khush.tf)",
+   "roles": "[1577392035743146197, 1574617260595871814]",
+   "left_ts": 1796807148.5991104
+  },
+  {
+   "guild_id": 1556044009661530124,
+   "user_id": 1377597591524474911,
+   "name": "Footballshortcontent 7 VOUCHES (@banana032586)",
+   "roles": "[1577392035743146197, 1574617263779094539, 1574617264102182913, 1574617260595871814]",
+   "left_ts": 1796823371.250984
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }

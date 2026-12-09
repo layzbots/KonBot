@@ -4,7 +4,7 @@
     "name": "Blaze Paradox | Drag Gw",
     "bot_is_in_server": true,
     "owner_id": 1354322876962177045,
-    "members": 526
+    "members": 518
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -72,5 +72,5 @@
       ]
     }
   },
-  "players_in_database": 263
+  "players_in_database": 266
 }

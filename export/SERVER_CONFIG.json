@@ -1,7 +1,7 @@
 {
   "bot": {
     "bot": {
-      "name": "Kon#9118",
+      "name": "Loki#9118",
       "id": 1569712165932236842
     },
     "voice_mutes_running": {},
@@ -1148,7 +1148,7 @@
         "name": "Mickeyy's HomeTown",
         "bot_is_in_server": true,
         "owner_id": 1321469633823244321,
-        "members": 520
+        "members": 521
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -1214,7 +1214,7 @@
           ]
         }
       },
-      "players_in_database": 12
+      "players_in_database": 13
     },
     "1469352773509189699": {
       "server": {
@@ -1284,7 +1284,7 @@
         "name": "Dark ︲ Spider's Web",
         "bot_is_in_server": true,
         "owner_id": 1400039022855852113,
-        "members": 236
+        "members": 237
       },
       "custom_vc": {
         "join_to_create_channel": 1488691385266864208,
@@ -1377,7 +1377,14 @@
             }
           }
         },
-        "active_custom_vcs": {}
+        "active_custom_vcs": {
+          "1580221070978326651": {
+            "owner": 1262248731353546763,
+            "banned": [],
+            "block_drags": false,
+            "created": 1796824463.2300088
+          }
+        }
       },
       "self_roles": {
         "channel": 1488691387653161131,
@@ -1895,7 +1902,7 @@
       "extra_owners": [
         {
           "id": 1262248731353546763,
-          "name": "[AFK]♡゙....Anshu >_< (anshumanfr_)",
+          "name": "♡゙....Anshu >_< (anshumanfr_)",
           "found": true
         },
         {
@@ -1936,12 +1943,6 @@
             "since": 1796577274.5207493,
             "old_nick": null,
             "mentions_waiting": 0
-          },
-          "1425991437396217960": {
-            "reason": "bye",
-            "since": 1796650205.2765996,
-            "old_nick": null,
-            "mentions_waiting": 1
           }
         }
       },
@@ -4291,7 +4292,7 @@
           }
         }
       },
-      "players_in_database": 192
+      "players_in_database": 193
     },
     "1506692944604823696": {
       "server": {
@@ -4561,7 +4562,7 @@
         "name": "Blox District | DAILY INVITE REWARDS!",
         "bot_is_in_server": true,
         "owner_id": 1556600326617042959,
-        "members": 1668
+        "members": 1665
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -4637,7 +4638,7 @@
           }
         }
       },
-      "players_in_database": 135
+      "players_in_database": 136
     },
     "1543872217920573493": {
       "server": {
@@ -4721,7 +4722,7 @@
         "name": "The Blaze Nebula | Drag GW",
         "bot_is_in_server": true,
         "owner_id": 1519731963244580987,
-        "members": 1086
+        "members": 1156
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5085,7 +5086,7 @@
           }
         }
       },
-      "players_in_database": 568
+      "players_in_database": 587
     },
     "1553315223732232192": {
       "server": {
@@ -5243,7 +5244,7 @@
         "name": "Brainrot Hub | Daily Invite Rewards",
         "bot_is_in_server": true,
         "owner_id": 1577302237091209247,
-        "members": 385
+        "members": 383
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -5309,7 +5310,7 @@
           ]
         }
       },
-      "players_in_database": 102
+      "players_in_database": 103
     },
     "1559521164194353232": {
       "server": {
@@ -5371,7 +5372,7 @@
       "tickets (panels, categories, open tickets)": null,
       "giveaways (templates, running, ended)": null,
       "all_settings_raw": {},
-      "players_in_database": 17
+      "players_in_database": 18
     },
     "1561595482604703805": {
       "server": {
@@ -5379,7 +5380,7 @@
         "name": "Sᴀᴛᴏʀᴜᴜ Eᴍᴘɪʀᴇ",
         "bot_is_in_server": true,
         "owner_id": 1418933578007580683,
-        "members": 64
+        "members": 67
       },
       "custom_vc": {
         "join_to_create_channel": 1571375173926654022,
@@ -5404,7 +5405,7 @@
             "type": "text",
             "category_id": 1571374990505287721,
             "category": "ㆍ🥥〢Custom VCsゝ",
-            "position": 20,
+            "position": 21,
             "currently_set": true,
             "exists_now": true
           },
@@ -5482,7 +5483,7 @@
           ]
         }
       },
-      "players_in_database": 12
+      "players_in_database": 13
     },
     "1562735431051903090": {
       "server": {
@@ -6040,7 +6041,7 @@
         "name": "Blaze Paradox | Drag Gw",
         "bot_is_in_server": true,
         "owner_id": 1354322876962177045,
-        "members": 526
+        "members": 518
       },
       "custom_vc": {
         "join_to_create_channel": null,
@@ -6108,7 +6109,7 @@
           ]
         }
       },
-      "players_in_database": 263
+      "players_in_database": 266
     },
     "1576383968163536979": {
       "server": {

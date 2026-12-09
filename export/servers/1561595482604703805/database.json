@@ -5,17 +5,17 @@
    "guild_id": 1561595482604703805,
    "user_id": 676593273506103300,
    "points": 97,
-   "chat_total": 1,
-   "chat_progress": 1,
+   "chat_total": 29,
+   "chat_progress": 29,
    "vc_total": 29355,
    "vc_progress": 255
   },
   {
    "guild_id": 1561595482604703805,
    "user_id": 1418933578007580683,
-   "points": 80,
-   "chat_total": 80,
-   "chat_progress": 30,
+   "points": 81,
+   "chat_total": 133,
+   "chat_progress": 33,
    "vc_total": 23784,
    "vc_progress": 84
   },
@@ -106,6 +106,15 @@
    "points": 0,
    "chat_total": 1,
    "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1413175756590419998,
+   "points": 1,
+   "chat_total": 50,
+   "chat_progress": 0,
    "vc_total": 0,
    "vc_progress": 0
   }
@@ -2258,9 +2267,33 @@
    "delta": 1,
    "reason": "vc",
    "ts": 1796528086.908214
+  },
+  {
+   "id": 37108,
+   "guild_id": 1561595482604703805,
+   "user_id": 1418933578007580683,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796810523.8610342
+  },
+  {
+   "id": 37255,
+   "guild_id": 1561595482604703805,
+   "user_id": 1413175756590419998,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796819141.4419045
   }
  ],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1413175756590419998,
+   "name": "ArchAngeL (@thearcangelgod)",
+   "roles": "[1571374956334419978, 1571374953696075857, 1570104091395493928, 1570104085900955730, 1571374905541398560, 1571374891997986858]",
+   "left_ts": 1796819164.9445806
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }

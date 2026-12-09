@@ -5,8 +5,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1510881768792789002,
    "points": 22,
-   "chat_total": 1134,
-   "chat_progress": 34,
+   "chat_total": 1137,
+   "chat_progress": 37,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -32,8 +32,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 918439212041269259,
    "points": 0,
-   "chat_total": 16,
-   "chat_progress": 16,
+   "chat_total": 17,
+   "chat_progress": 17,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -58,9 +58,9 @@
   {
    "guild_id": 1553315223732232192,
    "user_id": 1418933578007580683,
-   "points": 26,
-   "chat_total": 1349,
-   "chat_progress": 49,
+   "points": 27,
+   "chat_total": 1350,
+   "chat_progress": 0,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -68,8 +68,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1397969945329143812,
    "points": 0,
-   "chat_total": 48,
-   "chat_progress": 48,
+   "chat_total": 49,
+   "chat_progress": 49,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -77,8 +77,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1495612261450911865,
    "points": 1,
-   "chat_total": 50,
-   "chat_progress": 0,
+   "chat_total": 51,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -203,8 +203,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1467715454087991428,
    "points": 3,
-   "chat_total": 190,
-   "chat_progress": 40,
+   "chat_total": 194,
+   "chat_progress": 44,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -248,8 +248,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1088753178159349861,
    "points": 3,
-   "chat_total": 196,
-   "chat_progress": 46,
+   "chat_total": 198,
+   "chat_progress": 48,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -374,8 +374,8 @@
    "guild_id": 1553315223732232192,
    "user_id": 1478304117511422012,
    "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
+   "chat_total": 15,
+   "chat_progress": 15,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -959,6 +959,14 @@
    "delta": 1,
    "reason": "chat",
    "ts": 1796559853.4945793
+  },
+  {
+   "id": 37120,
+   "guild_id": 1553315223732232192,
+   "user_id": 1418933578007580683,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796812027.674569
   }
  ],
  "left_members": [],

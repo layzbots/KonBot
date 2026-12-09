@@ -1,9 +1,9 @@
 {
-  "bot": "Kon#9118",
-  "created": "2026-12-08T23:06:45.066652+00:00",
+  "bot": "Loki#9118",
+  "created": "2026-12-09T14:40:54.381529+00:00",
   "reason": "Automatic (every 30s)",
   "status": "online",
-  "backup_number": 176,
+  "backup_number": 1850,
   "kind": "code",
   "files": [
     {
@@ -338,38 +338,38 @@
     },
     {
       "path": "export/SERVER_CONFIG.json",
-      "size": 208733,
-      "sha1": "c6ff7663418beac80c0f67ea6af5ac6b9a5e0982"
+      "size": 208747,
+      "sha1": "03a2af8f12c6975361111d4d61f740893f87fa17"
     },
     {
       "path": "export/SERVER_CONFIG.md",
-      "size": 195403,
-      "sha1": "c6cb6499d403e4472bf3681fa9fe565f3939ec16"
+      "size": 195760,
+      "sha1": "a6e4c162150d2cccebd1db343d16bc26c3b21a4c"
     },
     {
       "path": "export/afk.json",
-      "size": 1789,
-      "sha1": "47f23a287675ce50200c6c051a331778faaf293c"
+      "size": 1334,
+      "sha1": "2af08a6f171a8fa2ff0e690ffbd13555022e0a44"
     },
     {
       "path": "export/custom_vc_channels.json",
-      "size": 8025,
-      "sha1": "baa750f358c5da18f95ae2bb55b82c9c46b53799"
+      "size": 8197,
+      "sha1": "339524e81c822ab682321715c00c1099f20c8a8b"
     },
     {
       "path": "export/db_dump.json",
-      "size": 6140586,
-      "sha1": "e18b4ba37ff35b0f7d81f0ce8c31f6aae56bb6e1"
+      "size": 6239685,
+      "sha1": "f8f56fdad47fc94bef394eaf08ffdebba82423c3"
     },
     {
       "path": "export/players_1154838258027606117.csv",
       "size": 280,
-      "sha1": "0cdc926da662482632306fbec5c607d9c741cfd6"
+      "sha1": "743cfd721e5a47f0a0146b80951d29267c0c6c79"
     },
     {
       "path": "export/players_1321508509354823750.csv",
-      "size": 961,
-      "sha1": "ac13d30bc3f2286de3bb94e0fd7cb84f660b47a4"
+      "size": 1023,
+      "sha1": "70d1ff89b90be3362f21e55d4b0aee1190939ada"
     },
     {
       "path": "export/players_1469352773509189699.csv",
@@ -378,8 +378,8 @@
     },
     {
       "path": "export/players_1488690726870057165.csv",
-      "size": 12811,
-      "sha1": "5dbf5c7febe5ed29cae7268570405b0f581f30a0"
+      "size": 12877,
+      "sha1": "c7ba981eff47990d68c59c234914879c4e0a423e"
     },
     {
       "path": "export/players_1506692944604823696.csv",
@@ -393,18 +393,18 @@
     },
     {
       "path": "export/players_1524797937836621874.csv",
-      "size": 3436,
-      "sha1": "b292935044cf5017c4f85a1a4e03315bd0600b84"
+      "size": 3438,
+      "sha1": "c2297428eb959a9f6eb6b25fefa924f1ab868abb"
     },
     {
       "path": "export/players_1528097634273984807.csv",
       "size": 1022,
-      "sha1": "125788184118362787d83ee7082737d1476c29a2"
+      "sha1": "8839a30bf188ec08e6efa06cb4a46485e4271df4"
     },
     {
       "path": "export/players_1539934209530134618.csv",
-      "size": 9391,
-      "sha1": "c3886fd89fce8f4ea92eff40c0e46426d322d79b"
+      "size": 9446,
+      "sha1": "8f4c86cf0580e7c1833b3ff8abf5a250acb0ec3a"
     },
     {
       "path": "export/players_1543872217920573493.csv",
@@ -413,43 +413,43 @@
     },
     {
       "path": "export/players_1547650379448188999.csv",
-      "size": 36568,
-      "sha1": "1e27fe1b005f9c6b9f4bec35eb41434771472cf3"
+      "size": 38068,
+      "sha1": "ea49b393fa3fb7a83732030d93f5b92f7cd9dd29"
     },
     {
       "path": "export/players_1553315223732232192.csv",
-      "size": 2917,
-      "sha1": "27161e714df51cf8924c940270d6c50b93fac4ca"
+      "size": 2918,
+      "sha1": "907515f8560c7e691e28ee906ae7eea2a63a1119"
     },
     {
       "path": "export/players_1556044009661530124.csv",
-      "size": 6641,
-      "sha1": "3f3ab211a8c71ba3ff972e18944a89cf131f0b14"
+      "size": 6717,
+      "sha1": "f99ffc7456cb1da83cc1d4d49c2eb0024b8302e4"
     },
     {
       "path": "export/players_1559521164194353232.csv",
-      "size": 1046,
-      "sha1": "298b28e209d1c4d06e13eb17fd489dc9f3b661ea"
+      "size": 1114,
+      "sha1": "3fcd30c41bb2b45a69581a1aca6caf95860dd817"
     },
     {
       "path": "export/players_1561595482604703805.csv",
-      "size": 912,
-      "sha1": "310461cbdb654a011f8b211058e553a7deb01f5a"
+      "size": 938,
+      "sha1": "3858ad7975b462337a44463452ce23b2e3e51177"
     },
     {
       "path": "export/players_1562735431051903090.csv",
-      "size": 1368,
-      "sha1": "6fad8d766b9502a949660f90236b6c15a0158bc0"
+      "size": 1366,
+      "sha1": "cf1263332815d7f4a936666ab7389673b83eaa24"
     },
     {
       "path": "export/players_1564620144527806506.csv",
       "size": 350,
-      "sha1": "a9a1a37bf1f28c17b60b48c8e166ff1efdebbcc2"
+      "sha1": "b71c8cd7fa058f3bf672e5302c19d7ba31793c1a"
     },
     {
       "path": "export/players_1566468143516221550.csv",
       "size": 770,
-      "sha1": "7ccea573107a474da1ebb2d33e7c0de2b390db17"
+      "sha1": "5847b905d13e900c165a279f37732b1ea35543e7"
     },
     {
       "path": "export/players_1569526897614786571.csv",
@@ -458,13 +458,13 @@
     },
     {
       "path": "export/players_1570937514917630063.csv",
-      "size": 811,
-      "sha1": "f89363d2722251c7caab5d499c3f4d900154989e"
+      "size": 809,
+      "sha1": "b0e3f2530167838a7b9982ecc6bb7eb5e4b97eae"
     },
     {
       "path": "export/players_1574603839133192317.csv",
-      "size": 17105,
-      "sha1": "67512c272a4e8a85da7ed6b6388a27378581d4e5"
+      "size": 17290,
+      "sha1": "c35cbf1dd34cd4c64f9cc282a7408e66d6c57f17"
     },
     {
       "path": "export/servers/0/config.json",
@@ -504,17 +504,17 @@
     {
       "path": "export/servers/1154838258027606117/database.json",
       "size": 12568,
-      "sha1": "0c4cae554c726d515decde46033bc8c561e455d5"
+      "sha1": "241011d1d5eaa33274b3686aafed1f3272b1c420"
     },
     {
       "path": "export/servers/1321508509354823750/config.json",
       "size": 1632,
-      "sha1": "a22f45f51265e697a566c65963fa3fc621a2b1e7"
+      "sha1": "59fcf47b6d0bcbd08ecd182305e9f719715ee83f"
     },
     {
       "path": "export/servers/1321508509354823750/config.md",
       "size": 2011,
-      "sha1": "1b4b607258939e288a8358a5e63b982f8f199a38"
+      "sha1": "456d9b6f5b843de8cd07bf0742a5772d3d4bd9ab"
     },
     {
       "path": "export/servers/1321508509354823750/data.json",
@@ -523,8 +523,8 @@
     },
     {
       "path": "export/servers/1321508509354823750/database.json",
-      "size": 2522,
-      "sha1": "ef48472b302a1d74a28aa0e0a2b703e39a4473a5"
+      "size": 2935,
+      "sha1": "cbe7a4d977a8891cd6b2184aa793e8ce4f565f31"
     },
     {
       "path": "export/servers/1469352773509189699/config.json",
@@ -548,23 +548,23 @@
     },
     {
       "path": "export/servers/1488690726870057165/config.json",
-      "size": 98818,
-      "sha1": "7b0fdcc4ff49f4d3c0e5e4e9f89d9276a6b7e2a9"
+      "size": 98827,
+      "sha1": "f2394e7b00cfa875e8f508a8e6e4878c18056130"
     },
     {
       "path": "export/servers/1488690726870057165/config.md",
-      "size": 102217,
-      "sha1": "663c0746d28450211884467ccb6be681fc90c858"
+      "size": 102516,
+      "sha1": "143cf10389077427f0eee978f49b2bb4c1f9313e"
     },
     {
       "path": "export/servers/1488690726870057165/data.json",
-      "size": 6126,
-      "sha1": "19ec1cdacf323fb26f6234aaaf1eadb52b0e3308"
+      "size": 5865,
+      "sha1": "7a57d59a9afcb5476452df5f79ce03276bf9c591"
     },
     {
       "path": "export/servers/1488690726870057165/database.json",
-      "size": 4997846,
-      "sha1": "fbde3a8a7cf6c49614957239abf18705666adff7"
+      "size": 5033876,
+      "sha1": "7f7e087844a577cdd2941a91eee512e0c5d1771f"
     },
     {
       "path": "export/servers/1506692944604823696/config.json",
@@ -623,8 +623,8 @@
     },
     {
       "path": "export/servers/1524797937836621874/database.json",
-      "size": 12178,
-      "sha1": "2e1dd3b45bfb74783723fc33799072ac102ae728"
+      "size": 12180,
+      "sha1": "c8273ae75b9b9fb4628fde3501252c0800c15f4f"
     },
     {
       "path": "export/servers/1528097634273984807/config.json",
@@ -644,17 +644,17 @@
     {
       "path": "export/servers/1528097634273984807/database.json",
       "size": 3804,
-      "sha1": "90deace89cc1e832d8005ba3fa3f282a6593b7bf"
+      "sha1": "cb99c435e89a4ef81aa00d3e1f3214fc4f7f9019"
     },
     {
       "path": "export/servers/1539934209530134618/config.json",
       "size": 1918,
-      "sha1": "4e49250d572329507448817fbb0294a868eff97a"
+      "sha1": "a652761ab14d059fda0d7e1d6e2d1b3bd7af8edc"
     },
     {
       "path": "export/servers/1539934209530134618/config.md",
       "size": 2306,
-      "sha1": "9a22e5e7cb492094749c13e7183720c77e98cb2d"
+      "sha1": "854d96fb1c9a25fdc0aa06f742e8dca2285b7862"
     },
     {
       "path": "export/servers/1539934209530134618/data.json",
@@ -663,8 +663,8 @@
     },
     {
       "path": "export/servers/1539934209530134618/database.json",
-      "size": 29768,
-      "sha1": "6d8cf07ffdb86c26effc727d65591d49550b9cc8"
+      "size": 30519,
+      "sha1": "a77bd4a29f76e4ebdd4e0f6c7efdf5e1eac9b1d5"
     },
     {
       "path": "export/servers/1543872217920573493/config.json",
@@ -689,12 +689,12 @@
     {
       "path": "export/servers/1547650379448188999/config.json",
       "size": 11797,
-      "sha1": "728646adffcb4475d143f1057bc99b8f56ec0df3"
+      "sha1": "80393734bf3476d2ad01ede38caf2b6a68c821a9"
     },
     {
       "path": "export/servers/1547650379448188999/config.md",
-      "size": 13196,
-      "sha1": "b0543675f98912dead64ec9ec53c0e9f10d4e732"
+      "size": 13252,
+      "sha1": "8aafd1202b748f24fcb081ec92ec7ff08504abca"
     },
     {
       "path": "export/servers/1547650379448188999/data.json",
@@ -703,8 +703,8 @@
     },
     {
       "path": "export/servers/1547650379448188999/database.json",
-      "size": 289554,
-      "sha1": "defe0924e1d77ab9f9d4b523ebc6273c713e9da0"
+      "size": 296444,
+      "sha1": "30c0deb274c33d16c39d9d0b7af1033b76a611dc"
     },
     {
       "path": "export/servers/1553315223732232192/config.json",
@@ -723,18 +723,18 @@
     },
     {
       "path": "export/servers/1553315223732232192/database.json",
-      "size": 19034,
-      "sha1": "e8983bece622441e887282a5e84eb4260d1ff4c6"
+      "size": 19194,
+      "sha1": "7786c5d8a02feed2aa0a38757f7d3f972150886b"
     },
     {
       "path": "export/servers/1556044009661530124/config.json",
       "size": 1620,
-      "sha1": "ce00e8d0935faf4404ffa188f15c6787ac5787e3"
+      "sha1": "8d77e925cae45fe02f190289563aeaaba8f9ddc6"
     },
     {
       "path": "export/servers/1556044009661530124/config.md",
       "size": 1931,
-      "sha1": "809f2282a71668b139fbbe427222ad9c41888523"
+      "sha1": "1f461755826d6e5906ceb79dd04906dc796275f3"
     },
     {
       "path": "export/servers/1556044009661530124/data.json",
@@ -743,18 +743,18 @@
     },
     {
       "path": "export/servers/1556044009661530124/database.json",
-      "size": 27449,
-      "sha1": "5a5ac06a362db3c6675ca0f0f73419ed2bf738fa"
+      "size": 28287,
+      "sha1": "67070865c67060a085c827f0ecf2091b80101b98"
     },
     {
       "path": "export/servers/1559521164194353232/config.json",
       "size": 1432,
-      "sha1": "79364fae2989d6cf3431068befe49e673575f479"
+      "sha1": "e3767865029952e421a3be472237d3e88098bfbe"
     },
     {
       "path": "export/servers/1559521164194353232/config.md",
       "size": 1778,
-      "sha1": "43789745273a168daa4af33bc22fc5c383d24cf8"
+      "sha1": "bfc800ac5744ea9278533de01626d555db6c04ad"
     },
     {
       "path": "export/servers/1559521164194353232/data.json",
@@ -763,28 +763,28 @@
     },
     {
       "path": "export/servers/1559521164194353232/database.json",
-      "size": 3719,
-      "sha1": "3417a92bcc680c42012992e624b68c677d80261f"
+      "size": 3896,
+      "sha1": "e75beface3108f6a5b9b0f0e63fae601af0c0117"
     },
     {
       "path": "export/servers/1561595482604703805/config.json",
       "size": 2613,
-      "sha1": "111ee3449832f15d77bf9a6eb23d2cf8bce1ca68"
+      "sha1": "9f367c89070bd4ffe2e16bd939022f91d2259d7d"
     },
     {
       "path": "export/servers/1561595482604703805/config.md",
       "size": 3095,
-      "sha1": "6039c82043cc1cefd60400428b461ec5fbf069d4"
+      "sha1": "6f5c53ff737c90a0e0dc1c248ee5db0f13d3c2a7"
     },
     {
       "path": "export/servers/1561595482604703805/data.json",
       "size": 940,
-      "sha1": "0bb928156ea86d95a9cdaf9354e9c3f42072132a"
+      "sha1": "bab0c13d59cd5ff1c9038904b578de1a61024bf6"
     },
     {
       "path": "export/servers/1561595482604703805/database.json",
-      "size": 44448,
-      "sha1": "f0fb0b42784b369c84ec86fd713947dae10be25c"
+      "size": 45247,
+      "sha1": "73f17955ced9121a1a49ff1f6036188acff968f2"
     },
     {
       "path": "export/servers/1562735431051903090/config.json",
@@ -823,8 +823,8 @@
     },
     {
       "path": "export/servers/1564620144527806506/database.json",
-      "size": 8901,
-      "sha1": "d49eb6145bf8384d48f7f408f4b4001d253365a0"
+      "size": 9225,
+      "sha1": "660a2d21e9233d1977b5eefbd95e5bd0f6509fec"
     },
     {
       "path": "export/servers/1566468143516221550/config.json",
@@ -844,7 +844,7 @@
     {
       "path": "export/servers/1566468143516221550/database.json",
       "size": 1979,
-      "sha1": "b51575c2eafb5665a7c23de566cc0737e21a36cc"
+      "sha1": "26409fab3cb9391c18a1b7e65895bc94ac1e40aa"
     },
     {
       "path": "export/servers/1569042863465963680/config.json",
@@ -898,8 +898,8 @@
     },
     {
       "path": "export/servers/1570937514917630063/database.json",
-      "size": 612039,
-      "sha1": "24d92ec69e224e723a87321caa4bb7f9b228946d"
+      "size": 662172,
+      "sha1": "08b9fdfdfad9f6f1851aa2d69e648361cbacec16"
     },
     {
       "path": "export/servers/1573601753965011035/config.json",
@@ -919,12 +919,12 @@
     {
       "path": "export/servers/1574603839133192317/config.json",
       "size": 1664,
-      "sha1": "763e9f6a33bfb2d2b59099f9e218bc7ec4afc267"
+      "sha1": "ae646e882d11dcc19aed63400c9dcdde234a80ae"
     },
     {
       "path": "export/servers/1574603839133192317/config.md",
       "size": 2035,
-      "sha1": "3c2feb1764b1590cda752fab4813206831676769"
+      "sha1": "899701d4496b65540613cfac8c8c6eda05b0a60b"
     },
     {
       "path": "export/servers/1574603839133192317/data.json",
@@ -933,8 +933,8 @@
     },
     {
       "path": "export/servers/1574603839133192317/database.json",
-      "size": 65403,
-      "sha1": "82c4814c52763456d40cc3d27e7c25b4dc74a655"
+      "size": 67988,
+      "sha1": "b8e30b3df4b67308d3318b54bc2bb39b90efff06"
     },
     {
       "path": "export/servers/1576383968163536979/config.json",
@@ -973,8 +973,13 @@
     },
     {
       "path": "main.py",
-      "size": 12269,
-      "sha1": "cc45a269420cb83d2e4673eb1b2ff28cbb88e507"
+      "size": 12839,
+      "sha1": "607fd7615515a892735333d792618c28ad48315e"
+    },
+    {
+      "path": "name_style.py",
+      "size": 1385,
+      "sha1": "428a96dd25063af0f81e01b632372233e4e7980a"
     },
     {
       "path": "requirements-tools.txt",

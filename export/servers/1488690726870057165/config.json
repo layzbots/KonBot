@@ -4,7 +4,7 @@
     "name": "Dark ︲ Spider's Web",
     "bot_is_in_server": true,
     "owner_id": 1400039022855852113,
-    "members": 236
+    "members": 237
   },
   "custom_vc": {
     "join_to_create_channel": 1488691385266864208,
@@ -97,7 +97,14 @@
         }
       }
     },
-    "active_custom_vcs": {}
+    "active_custom_vcs": {
+      "1580221070978326651": {
+        "owner": 1262248731353546763,
+        "banned": [],
+        "block_drags": false,
+        "created": 1796824463.2300088
+      }
+    }
   },
   "self_roles": {
     "channel": 1488691387653161131,
@@ -615,7 +622,7 @@
   "extra_owners": [
     {
       "id": 1262248731353546763,
-      "name": "[AFK]♡゙....Anshu >_< (anshumanfr_)",
+      "name": "♡゙....Anshu >_< (anshumanfr_)",
       "found": true
     },
     {
@@ -656,12 +663,6 @@
         "since": 1796577274.5207493,
         "old_nick": null,
         "mentions_waiting": 0
-      },
-      "1425991437396217960": {
-        "reason": "bye",
-        "since": 1796650205.2765996,
-        "old_nick": null,
-        "mentions_waiting": 1
       }
     }
   },
@@ -3011,5 +3012,5 @@
       }
     }
   },
-  "players_in_database": 192
+  "players_in_database": 193
 }

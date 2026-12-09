@@ -4,7 +4,7 @@
     "name": "Mickeyy's HomeTown",
     "bot_is_in_server": true,
     "owner_id": 1321469633823244321,
-    "members": 520
+    "members": 521
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -70,5 +70,5 @@
       ]
     }
   },
-  "players_in_database": 12
+  "players_in_database": 13
 }

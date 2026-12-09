@@ -153,6 +153,15 @@
    "chat_progress": 5,
    "vc_total": 0,
    "vc_progress": 0
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1534498624988250224,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
   }
  ],
  "channel_progress": [],

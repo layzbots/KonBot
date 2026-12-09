@@ -815,6 +815,28 @@ class Expressions(commands.Cog):
             await ctx.reply(text_out, mention_author=False)
 
     # ---------- $ei ----------
+    @commands.command(name="delemoji")
+    async def delemoji(self, ctx: commands.Context, *, target: str = ""):
+        """Delete one or more emojis from this server: $delemoji <emoji/name>."""
+        if ctx.guild is None:
+            raise VCError("This command only works in a server.")
+        if ctx.author.id != ctx.guild.owner_id and not ctx.author.guild_permissions.administrator:
+            raise VCError("Only this server's owner or an administrator can delete emojis.")
+        if not target.strip():
+            raise VCError("Use `$delemoji <emoji or name>`.")
+        await self.text_remove(ctx, "emoji", target, undo=False)
+
+    @commands.command(name="delsticker")
+    async def delsticker(self, ctx: commands.Context, *, target: str = ""):
+        """Delete one or more stickers from this server: $delsticker <name>."""
+        if ctx.guild is None:
+            raise VCError("This command only works in a server.")
+        if ctx.author.id != ctx.guild.owner_id and not ctx.author.guild_permissions.administrator:
+            raise VCError("Only this server's owner or an administrator can delete stickers.")
+        if not target.strip():
+            raise VCError("Use `$delsticker <sticker name>`.")
+        await self.text_remove(ctx, "sticker", target, undo=False)
+
     @commands.hybrid_command(name="ei", aliases=["emojiids", "animated"],
                              description="List animated emojis with their IDs (or look up one emoji ID)")
     @app_commands.describe(search="Part of a name, `here` (this server only) or an emoji ID")

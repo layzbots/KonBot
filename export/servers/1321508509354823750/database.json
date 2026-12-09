@@ -5,8 +5,8 @@
    "guild_id": 1321508509354823750,
    "user_id": 1418933578007580683,
    "points": 0,
-   "chat_total": 25,
-   "chat_progress": 25,
+   "chat_total": 30,
+   "chat_progress": 30,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -23,8 +23,8 @@
    "guild_id": 1321508509354823750,
    "user_id": 1557625328124436483,
    "points": 0,
-   "chat_total": 6,
-   "chat_progress": 6,
+   "chat_total": 8,
+   "chat_progress": 8,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -50,8 +50,8 @@
    "guild_id": 1321508509354823750,
    "user_id": 1321469633823244321,
    "points": 0,
-   "chat_total": 10,
-   "chat_progress": 10,
+   "chat_total": 12,
+   "chat_progress": 12,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -68,8 +68,8 @@
    "guild_id": 1321508509354823750,
    "user_id": 1507334721699582204,
    "points": 0,
-   "chat_total": 1,
-   "chat_progress": 1,
+   "chat_total": 2,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -77,8 +77,8 @@
    "guild_id": 1321508509354823750,
    "user_id": 1507949863239684248,
    "points": 0,
-   "chat_total": 14,
-   "chat_progress": 14,
+   "chat_total": 19,
+   "chat_progress": 19,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -108,6 +108,15 @@
    "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
+  },
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 955112843093631037,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
   }
  ],
  "channel_progress": [],
@@ -127,7 +136,15 @@
   }
  ],
  "point_log": [],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1321508509354823750,
+   "user_id": 1459532822812430409,
+   "name": "Jishangamerz (@jishangamerz1)",
+   "roles": "[1493421587481755708, 1493413032682848266, 1482384347473641623]",
+   "left_ts": 1796809625.1053338
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }

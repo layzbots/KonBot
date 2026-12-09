@@ -72,7 +72,7 @@
   - `1423371939556233247` → 1 April 2027 (whitebeardxz)
   - `1543476735469691002` → Batak Sir (ryomentheog.)
   - `1575313903104172175` → Nebulix (Nebulix#6028)
-  - `829689719633215498` → _vortextheog
+  - `829689719633215498` → !Lol Vortex (_vortextheog)
   - `650534818517483526` → Lazy (whysolayz)
 
 ### Aliases
@@ -181,7 +181,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **users**:
   - **1562817118641062029** → growup.buddyy:
     - `<a:Oliviaaa_nooooo:1570865411195543645>`
-  - **829689719633215498** → _vortextheog:
+  - **829689719633215498** → !Lol Vortex (_vortextheog):
     - `<:nebula_Bored:1561078200325382194>`
   - **1519731963244580987** → Blaze zzz (btwkartikxz):
     - `<:nebula_hawww:1563397980332105730>`
@@ -275,7 +275,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
   - **users**:
     - **1562817118641062029** → growup.buddyy:
       - `<a:Oliviaaa_nooooo:1570865411195543645>`
-    - **829689719633215498** → _vortextheog:
+    - **829689719633215498** → !Lol Vortex (_vortextheog):
       - `<:nebula_Bored:1561078200325382194>`
     - **1519731963244580987** → Blaze zzz (btwkartikxz):
       - `<:nebula_hawww:1563397980332105730>`
@@ -329,7 +329,7 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `1423371939556233247` → 1 April 2027 (whitebeardxz)
     - `1543476735469691002` → Batak Sir (ryomentheog.)
     - `1575313903104172175` → Nebulix (Nebulix#6028)
-    - `829689719633215498` → _vortextheog
+    - `829689719633215498` → !Lol Vortex (_vortextheog)
     - `650534818517483526` → Lazy (whysolayz)
 - **tickets**:
   - **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
@@ -420,4 +420,4 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 568 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 587 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

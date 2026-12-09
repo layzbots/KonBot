@@ -5,8 +5,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1514498444201431040,
    "points": 0,
-   "chat_total": 33,
-   "chat_progress": 33,
+   "chat_total": 34,
+   "chat_progress": 34,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -14,8 +14,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556662987862052956,
    "points": 1,
-   "chat_total": 50,
-   "chat_progress": 0,
+   "chat_total": 51,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -77,8 +77,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556245317207334922,
    "points": 0,
-   "chat_total": 3,
-   "chat_progress": 3,
+   "chat_total": 4,
+   "chat_progress": 4,
    "vc_total": 0,
    "vc_progress": 0
   }
