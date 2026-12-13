@@ -4,7 +4,7 @@
     "name": "Dark ︲ Spider's Web",
     "bot_is_in_server": true,
     "owner_id": 1400039022855852113,
-    "members": 237
+    "members": 242
   },
   "custom_vc": {
     "join_to_create_channel": 1488691385266864208,
@@ -98,11 +98,11 @@
       }
     },
     "active_custom_vcs": {
-      "1580221070978326651": {
-        "owner": 1262248731353546763,
+      "1580482096395325624": {
+        "owner": 1358292499655036999,
         "banned": [],
         "block_drags": false,
-        "created": 1796824463.2300088
+        "created": 1796886696.5236363
       }
     }
   },
@@ -190,7 +190,7 @@
         "guild_id": 1488690726870057165,
         "role_id": 1488691208019771402,
         "price": 500,
-        "stock": 2,
+        "stock": 1,
         "emoji": "<:Kool:1569605493607890995>",
         "position": 2
       },
@@ -208,7 +208,7 @@
         "guild_id": 1488690726870057165,
         "role_id": 1488691206891503758,
         "price": 500,
-        "stock": 2,
+        "stock": 1,
         "emoji": "<:cute:1569605481364852909>",
         "position": 4
       },
@@ -622,7 +622,7 @@
   "extra_owners": [
     {
       "id": 1262248731353546763,
-      "name": "♡゙....Anshu >_< (anshumanfr_)",
+      "name": "AnshumanFR_   𓏲𝄢 (anshumanfr_)",
       "found": true
     },
     {
@@ -640,12 +640,6 @@
         "old_nick": null,
         "mentions_waiting": 0
       },
-      "1502235313081290855": {
-        "reason": "gn",
-        "since": 1794852923.8723984,
-        "old_nick": null,
-        "mentions_waiting": 1
-      },
       "1172102565291364375": {
         "reason": "phone is not charged",
         "since": 1796007744.0129137,
@@ -655,12 +649,6 @@
       "1458784851669811222": {
         "reason": "AFK",
         "since": 1796053281.8944058,
-        "old_nick": null,
-        "mentions_waiting": 0
-      },
-      "1297140568207527966": {
-        "reason": "kashmir posting bye",
-        "since": 1796577274.5207493,
         "old_nick": null,
         "mentions_waiting": 0
       }
@@ -742,7 +730,7 @@
         "opener_can_close": false
       }
     },
-    "counter": 22,
+    "counter": 24,
     "blacklist": [],
     "tickets": {
       "1573974490554044548": {
@@ -787,32 +775,32 @@
         "closing": false,
         "welcome_msg": 1574458192396689620
       },
-      "1577281341882368112": {
-        "num": 21,
-        "channel": 1577281341882368112,
-        "name": "ticket-pronikhilbro007",
+      "1581037306154983454": {
+        "num": 24,
+        "channel": 1581037306154983454,
+        "name": "ticket-whoknow_08",
         "panel": "main",
-        "category": "dsw-support",
-        "category_name": "General Support",
-        "question": "Kindly Mention your issue!",
-        "opener": 1214800662102020107,
-        "created": 1796123578.5289657,
-        "claimed_by": null,
-        "claimed_at": null,
-        "first_reply_by": 1547837265961685072,
-        "first_reply_at": 1796124111.119,
-        "answer": ".",
+        "category": "df8fd6b2",
+        "category_name": "Currency Loan",
+        "question": "Kindly mention the amount",
+        "opener": 743845224287043665,
+        "created": 1797019070.0463753,
+        "claimed_by": 1418933578007580683,
+        "claimed_at": 1797039339.753599,
+        "first_reply_by": 1409148182944022699,
+        "first_reply_at": 1797019087.486,
+        "answer": "1m ka lone lena hai",
         "log": [
           1570531039187566715,
-          1577281345187741720
+          1581037311368499273
         ],
         "closing": false,
-        "welcome_msg": 1577281342977212585
+        "welcome_msg": 1581037307547361442
       }
     },
     "stats": {
-      "opened": 22,
-      "closed": 19
+      "opened": 24,
+      "closed": 21
     }
   },
   "giveaways (templates, running, ended)": {
@@ -2854,7 +2842,7 @@
           "opener_can_close": false
         }
       },
-      "counter": 22,
+      "counter": 24,
       "blacklist": [],
       "tickets": {
         "1573974490554044548": {
@@ -2899,32 +2887,32 @@
           "closing": false,
           "welcome_msg": 1574458192396689620
         },
-        "1577281341882368112": {
-          "num": 21,
-          "channel": 1577281341882368112,
-          "name": "ticket-pronikhilbro007",
+        "1581037306154983454": {
+          "num": 24,
+          "channel": 1581037306154983454,
+          "name": "ticket-whoknow_08",
           "panel": "main",
-          "category": "dsw-support",
-          "category_name": "General Support",
-          "question": "Kindly Mention your issue!",
-          "opener": 1214800662102020107,
-          "created": 1796123578.5289657,
-          "claimed_by": null,
-          "claimed_at": null,
-          "first_reply_by": 1547837265961685072,
-          "first_reply_at": 1796124111.119,
-          "answer": ".",
+          "category": "df8fd6b2",
+          "category_name": "Currency Loan",
+          "question": "Kindly mention the amount",
+          "opener": 743845224287043665,
+          "created": 1797019070.0463753,
+          "claimed_by": 1418933578007580683,
+          "claimed_at": 1797039339.753599,
+          "first_reply_by": 1409148182944022699,
+          "first_reply_at": 1797019087.486,
+          "answer": "1m ka lone lena hai",
           "log": [
             1570531039187566715,
-            1577281345187741720
+            1581037311368499273
           ],
           "closing": false,
-          "welcome_msg": 1577281342977212585
+          "welcome_msg": 1581037307547361442
         }
       },
       "stats": {
-        "opened": 22,
-        "closed": 19
+        "opened": 24,
+        "closed": 21
       }
     },
     "tictactoe": {
@@ -3012,5 +3000,5 @@
       }
     }
   },
-  "players_in_database": 193
+  "players_in_database": 202
 }

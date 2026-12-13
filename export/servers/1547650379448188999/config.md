@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## The Blaze Nebula | Drag GW  (`1547650379448188999`)
+## The Divine Nebula | Drag GW  (`1547650379448188999`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -41,7 +41,7 @@
 - **items**:
   - #1
     - **id**: 8
-    - **guild_id**: `1547650379448188999` → server The Blaze Nebula | Drag GW
+    - **guild_id**: `1547650379448188999` → server The Divine Nebula | Drag GW
     - **role_id**: `1566249609846726758` → *not found (deleted / bot not in server)*
     - **price**: 100
     - **stock**: 2
@@ -49,7 +49,7 @@
     - **position**: 1
   - #2
     - **id**: 9
-    - **guild_id**: `1547650379448188999` → server The Blaze Nebula | Drag GW
+    - **guild_id**: `1547650379448188999` → server The Divine Nebula | Drag GW
     - **role_id**: `1566249676989005834` → @4x luck
     - **price**: 550
     - **stock**: 2
@@ -66,13 +66,13 @@
   - `1562817118641062029` → growup.buddyy
   - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
   - `1519731963244580987` → Blaze zzz (btwkartikxz)
-  - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
+  - `1340198074387267634` → original.tact_kage
   - `1537639385879683212` → hell Ruler (hellruler08457)
   - `1554280108632842295` → .arnav.gg
   - `1423371939556233247` → 1 April 2027 (whitebeardxz)
   - `1543476735469691002` → Batak Sir (ryomentheog.)
   - `1575313903104172175` → Nebulix (Nebulix#6028)
-  - `829689719633215498` → !Lol Vortex (_vortextheog)
+  - `829689719633215498` → !Immortal (_still.immortal)
   - `650534818517483526` → Lazy (whysolayz)
 
 ### Aliases
@@ -181,13 +181,13 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 - **users**:
   - **1562817118641062029** → growup.buddyy:
     - `<a:Oliviaaa_nooooo:1570865411195543645>`
-  - **829689719633215498** → !Lol Vortex (_vortextheog):
+  - **829689719633215498** → !Immortal (_still.immortal):
     - `<:nebula_Bored:1561078200325382194>`
   - **1519731963244580987** → Blaze zzz (btwkartikxz):
     - `<:nebula_hawww:1563397980332105730>`
   - **560591477500018725** → !     Meow (meowtheog.):
     - `<a:disco:1572571259601031259>`
-  - **1554945105981603880** → Hmm? (mexzon_0205):
+  - **1554945105981603880** → Blazee (mexzon_0205):
     - `<:nebula_hawww:1563397980332105730>`
   - **1385099857781329961** → D3ADB9Y (d3adb9y1113):
     - `<:Cute_Cry:1549341301282185329>`
@@ -259,8 +259,8 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1554945105981603880` → Hmm? (mexzon_0205)
-  - **name**: Hmm? (mexzon_0205)
+  - **id**: `1554945105981603880` → Blazee (mexzon_0205)
+  - **name**: Blazee (mexzon_0205)
   - **found**: yes
 
 ### AFK
@@ -275,13 +275,13 @@ Tell us what is going on in as much detail as you can - a staff member will be w
   - **users**:
     - **1562817118641062029** → growup.buddyy:
       - `<a:Oliviaaa_nooooo:1570865411195543645>`
-    - **829689719633215498** → !Lol Vortex (_vortextheog):
+    - **829689719633215498** → !Immortal (_still.immortal):
       - `<:nebula_Bored:1561078200325382194>`
     - **1519731963244580987** → Blaze zzz (btwkartikxz):
       - `<:nebula_hawww:1563397980332105730>`
     - **560591477500018725** → !     Meow (meowtheog.):
       - `<a:disco:1572571259601031259>`
-    - **1554945105981603880** → Hmm? (mexzon_0205):
+    - **1554945105981603880** → Blazee (mexzon_0205):
       - `<:nebula_hawww:1563397980332105730>`
     - **1385099857781329961** → D3ADB9Y (d3adb9y1113):
       - `<:Cute_Cry:1549341301282185329>`
@@ -323,13 +323,13 @@ Tell us what is going on in as much detail as you can - a staff member will be w
     - `1562817118641062029` → growup.buddyy
     - `1556600326617042959` → 4LC_DR4K3N (4lc_dr4k3n)
     - `1519731963244580987` → Blaze zzz (btwkartikxz)
-    - `1340198074387267634` → ADMIN | TacticalShower (original.tact_kage)
+    - `1340198074387267634` → original.tact_kage
     - `1537639385879683212` → hell Ruler (hellruler08457)
     - `1554280108632842295` → .arnav.gg
     - `1423371939556233247` → 1 April 2027 (whitebeardxz)
     - `1543476735469691002` → Batak Sir (ryomentheog.)
     - `1575313903104172175` → Nebulix (Nebulix#6028)
-    - `829689719633215498` → !Lol Vortex (_vortextheog)
+    - `829689719633215498` → !Immortal (_still.immortal)
     - `650534818517483526` → Lazy (whysolayz)
 - **tickets**:
   - **panel_channel**: `1568343826425323692` → *not found (deleted / bot not in server)*
@@ -420,4 +420,4 @@ Tell us what is going on in as much detail as you can - a staff member will be w
 
 ### Players
 
-- 587 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)
+- 632 players stored in `data/kon.db` (full list: `export/players_1547650379448188999.csv`)

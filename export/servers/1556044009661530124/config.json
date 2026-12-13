@@ -1,10 +1,10 @@
 {
   "server": {
     "id": 1556044009661530124,
-    "name": "Brainrot Hub | Daily Invite Rewards",
+    "name": "Brainrot Hub | Drag Giveaway",
     "bot_is_in_server": true,
     "owner_id": 1577302237091209247,
-    "members": 383
+    "members": 384
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -70,5 +70,5 @@
       ]
     }
   },
-  "players_in_database": 103
+  "players_in_database": 115
 }

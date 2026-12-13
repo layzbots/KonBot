@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## Brainrot Hub | Daily Invite Rewards  (`1556044009661530124`)
+## Brainrot Hub | Drag Giveaway  (`1556044009661530124`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -113,4 +113,4 @@
 
 ### Players
 
-- 103 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)
+- 115 players stored in `data/kon.db` (full list: `export/players_1556044009661530124.csv`)

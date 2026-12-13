@@ -14,6 +14,9 @@
 
     $ei [search | here | <emoji id>]  -> list animated emojis with their IDs (all servers you share with Kon), or look up one ID
 
+    $delemoji / $delsticker (server admins)  -> a menu: pick emojis / stickers from a dropdown (page, search, select all), confirm, delete.
+    Typing still works too: $delemoji <emoji or name>  |  $delsticker <name>
+
 After adding, the message has three buttons: **Undo** (delete everything that command just added), **Remove**
 (pick which of them to delete) and **Rename** (pick one, type a new name). Text versions:
     $ae undo  |  $ae remove <:emoji:> or name ...        $as undo  |  $as remove <sticker name>
@@ -31,7 +34,7 @@ from discord import app_commands
 from discord.ext import commands
 
 from core import emoji as emojis
-from core.config import BLURPLE
+from core.config import BLURPLE, BRAND
 from core.errors import VCError
 from core.icons import I, err, ok
 from core.ui import FieldsModal, OwnedView, replied_message
@@ -438,6 +441,212 @@ class EmojiPages(OwnedView):
         await interaction.response.edit_message(embed=self.pages[self.i], view=self)
 
 
+DEL_PER_PAGE = 25            # Discord allows 25 options in one dropdown
+RED = 0xED4245
+
+
+class DeleteView(OwnedView):
+    """$delemoji / $delsticker menu: pick from a dropdown (no typing), look it over, confirm, done.
+
+    The picks are kept while you flip pages / search / change the filter, so you can collect emojis from
+    several pages and delete them all in one go."""
+
+    def __init__(self, cog: "Expressions", ctx: commands.Context, kind: str):
+        super().__init__(ctx.author.id, timeout=300)
+        self.cog, self.ctx, self.kind = cog, ctx, kind
+        self.noun = "emoji" if kind == "emoji" else "sticker"
+        self.picked: set[int] = set()
+        self.page, self.query, self.mode = 0, "", "all"       # mode (emoji only): all / animated / static
+        self.confirming = False
+        self.page_items: list = []
+        self.build()
+
+    # ----- data -----
+    def everything(self) -> list:
+        g = self.ctx.guild
+        return sorted(g.emojis if self.kind == "emoji" else g.stickers, key=lambda x: x.name.lower())
+
+    def filtered(self) -> list:
+        items = self.everything()
+        if self.query:
+            items = [i for i in items if self.query in i.name.lower()]
+        if self.kind == "emoji" and self.mode != "all":
+            items = [i for i in items if i.animated == (self.mode == "animated")]
+        return items
+
+    def pages(self) -> int:
+        return max(1, -(-len(self.filtered()) // DEL_PER_PAGE))
+
+    def chosen(self) -> list:
+        return [i for i in self.everything() if i.id in self.picked]
+
+    # ----- look -----
+    @staticmethod
+    def label(item, kind: str) -> str:
+        return f"{item} `{item.name}`" if kind == "emoji" else f"**{item.name}**"
+
+    def embed(self) -> discord.Embed:
+        g = self.ctx.guild
+        if self.confirming:
+            picks = self.chosen()
+            lines = [f"{I.s('cross')} {self.label(i, self.kind)}" for i in picks[:30]]
+            if len(picks) > 30:
+                lines.append(f"*…and {len(picks) - 30} more*")
+            e = discord.Embed(color=RED, title=f"{I.s('warning')} Delete {len(picks)} {self.noun}{'s' if len(picks) != 1 else ''}?",
+                              description="\n".join(lines) + f"\n\n{I.s('exclaim')} **This can't be undone.**")
+            e.set_author(name=g.name, icon_url=g.icon.url if g.icon else None)
+            return e
+        items = self.filtered()
+        pages = self.pages()
+        self.page = max(0, min(self.page, pages - 1))
+        self.page_items = items[self.page * DEL_PER_PAGE:(self.page + 1) * DEL_PER_PAGE]
+        total = len(self.everything())
+        head = f"{I.s('image')} **{total}** {self.noun}{'s' if total != 1 else ''} in this server"
+        tags = []
+        if self.query:
+            tags.append(f"{I.s('target')} search: `{self.query}`")
+        if self.kind == "emoji" and self.mode != "all":
+            tags.append(f"{I.s('sparkles')} {self.mode} only")
+        if tags:
+            head += f"  ·  {len(items)} match  ·  " + "  ·  ".join(tags)
+        body = []
+        for it in self.page_items:
+            mark = I.s("check") if it.id in self.picked else "▫️"
+            body.append(f"{mark} {self.label(it, self.kind)}")
+        if not body:
+            body = [f"*No {self.noun}s match.*" if total else f"*This server has no {self.noun}s.*"]
+        hint = f"-# {I.s('info')} Pick from the menu · your picks stay while you change pages"
+        e = discord.Embed(color=BRAND, title=f"{I.s('tools')} Delete {self.noun}s",
+                          description=f"{head}\n{hint}\n\n" + "\n".join(body))
+        e.set_author(name=g.name, icon_url=g.icon.url if g.icon else None)
+        if self.kind == "sticker":
+            show = next((i for i in self.page_items if i.id in self.picked), None) or (self.page_items[0] if self.page_items else None)
+            if show is not None and show.format is not discord.StickerFormatType.lottie:
+                e.set_thumbnail(url=show.url)
+        e.set_footer(text=f"Page {self.page + 1}/{pages} · {len(self.picked)} selected")
+        return e
+
+    # ----- buttons / menu -----
+    def build(self):
+        self.clear_items()
+        if self.confirming:
+            n = len(self.picked)
+            yes = discord.ui.Button(label=f"Yes, delete {n}", style=discord.ButtonStyle.danger, emoji=I.e("check"))
+            back = discord.ui.Button(label="Back", style=discord.ButtonStyle.secondary, emoji=I.e("left"))
+            yes.callback, back.callback = self.on_yes, self.on_back
+            self.add_item(yes)
+            self.add_item(back)
+            return
+        self.embed()                                              # refreshes self.page_items / clamps the page
+        pages = self.pages()
+        if self.page_items:
+            opts = []
+            for it in self.page_items:
+                if self.kind == "emoji":
+                    opts.append(discord.SelectOption(label=it.name[:100], value=str(it.id), emoji=it,
+                                                     description="Animated" if it.animated else "Static",
+                                                     default=it.id in self.picked))
+                else:
+                    opts.append(discord.SelectOption(label=it.name[:100], value=str(it.id),
+                                                     description=(it.description or None) and it.description[:100],
+                                                     default=it.id in self.picked))
+            sel = discord.ui.Select(placeholder=f"Pick {self.noun}s to delete…", options=opts,
+                                    min_values=0, max_values=len(opts), row=0)
+            sel.callback = self.on_select
+            self.sel = sel
+            self.add_item(sel)
+
+        def btn(label, emoji, cb, row, style=discord.ButtonStyle.secondary, disabled=False):
+            b = discord.ui.Button(label=label, emoji=I.e(emoji) if emoji else None, style=style, disabled=disabled, row=row)
+            b.callback = cb
+            self.add_item(b)
+        btn("Prev", "left", self.on_prev, 1, disabled=self.page <= 0)
+        btn(f"{self.page + 1}/{pages}", None, self.on_prev, 1, disabled=True)
+        btn("Next", "right", self.on_next, 1, disabled=self.page >= pages - 1)
+        btn("Clear search" if self.query else "Search", "target", self.on_search, 1)
+        if self.kind == "emoji":
+            btn(f"Type: {self.mode.title()}", "sparkles", self.on_mode, 1)
+        none_here = not self.page_items
+        btn("Select page", "plus", self.on_page_all, 2, disabled=none_here)
+        btn("Select all", "grid", self.on_all, 2, disabled=none_here)
+        btn("Clear", "refresh", self.on_clear, 2, disabled=not self.picked)
+        btn(f"Delete ({len(self.picked)})", "minus", self.on_delete, 2, discord.ButtonStyle.danger, disabled=not self.picked)
+        btn("Close", "cross", self.on_close, 2)
+
+    async def redraw(self, interaction: discord.Interaction):
+        self.build()
+        await interaction.response.edit_message(embed=self.embed(), view=self)
+
+    async def on_select(self, interaction: discord.Interaction):
+        here = {i.id for i in self.page_items}
+        self.picked = (self.picked - here) | {int(v) for v in self.sel.values}
+        await self.redraw(interaction)
+
+    async def on_prev(self, interaction: discord.Interaction):
+        self.page -= 1
+        await self.redraw(interaction)
+
+    async def on_next(self, interaction: discord.Interaction):
+        self.page += 1
+        await self.redraw(interaction)
+
+    async def on_search(self, interaction: discord.Interaction):
+        if self.query:
+            self.query, self.page = "", 0
+            return await self.redraw(interaction)
+
+        async def done(i: discord.Interaction, v):
+            self.query, self.page = v[0].lower().strip().strip(":"), 0
+            await self.redraw(i)
+        await interaction.response.send_modal(FieldsModal(f"Search {self.noun}s", [("Name contains", "", 32, True)], done))
+
+    async def on_mode(self, interaction: discord.Interaction):
+        self.mode = {"all": "animated", "animated": "static", "static": "all"}[self.mode]
+        self.page = 0
+        await self.redraw(interaction)
+
+    async def on_page_all(self, interaction: discord.Interaction):
+        self.picked |= {i.id for i in self.page_items}
+        await self.redraw(interaction)
+
+    async def on_all(self, interaction: discord.Interaction):
+        self.picked |= {i.id for i in self.filtered()}
+        await self.redraw(interaction)
+
+    async def on_clear(self, interaction: discord.Interaction):
+        self.picked.clear()
+        await self.redraw(interaction)
+
+    async def on_delete(self, interaction: discord.Interaction):
+        self.picked &= {i.id for i in self.everything()}          # forget anything already deleted elsewhere
+        if not self.picked:
+            return await interaction.response.send_message(err(f"Pick at least one {self.noun} first."), ephemeral=True)
+        self.confirming = True
+        await self.redraw(interaction)
+
+    async def on_back(self, interaction: discord.Interaction):
+        self.confirming = False
+        await self.redraw(interaction)
+
+    async def on_close(self, interaction: discord.Interaction):
+        self.stop()
+        await interaction.response.edit_message(embed=discord.Embed(color=BRAND, description=f"{I.s('check')} Closed."), view=None)
+
+    async def on_yes(self, interaction: discord.Interaction):
+        targets = self.chosen()
+        self.stop()
+        wait = discord.Embed(color=BRAND, description=f"{I.s('hourglass')} Deleting **{len(targets)}** {self.noun}{'s' if len(targets) != 1 else ''}…")
+        await interaction.response.edit_message(embed=wait, view=None)
+        n = await delete_items(targets, f"$del{self.noun} menu by {interaction.user} ({interaction.user.id})")
+        left = len(targets) - n
+        text = f"{I.s('check')} Deleted **{n}** {self.noun}{'s' if n != 1 else ''}."
+        if left:
+            text += f"\n{I.s('warning')} **{left}** couldn't be deleted (already gone or no permission)."
+        done = discord.Embed(color=BRAND if not left else 0xF58219, title=f"{I.s('tools')} Delete {self.noun}s", description=text)
+        done.set_author(name=self.ctx.guild.name, icon_url=self.ctx.guild.icon.url if self.ctx.guild.icon else None)
+        await interaction.edit_original_response(embed=done, view=None)
+
+
 class Expressions(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
@@ -815,28 +1024,33 @@ class Expressions(commands.Cog):
             await ctx.reply(text_out, mention_author=False)
 
     # ---------- $ei ----------
+    # ---------- $delemoji / $delsticker (server admins) ----------
+    async def delete_menu(self, ctx: commands.Context, kind: str, target: str):
+        """No text -> the pick-from-a-menu screen. With text (`$delemoji <emoji or name>`) -> deletes right away, as before."""
+        self.check_perms(ctx)
+        if target.strip():
+            return await self.text_remove(ctx, kind, target, undo=False)
+        pool = ctx.guild.emojis if kind == "emoji" else ctx.guild.stickers
+        if not pool:
+            raise VCError(f"This server has no {kind}s.")
+        view = DeleteView(self, ctx, kind)
+        view.message = await ctx.reply(embed=view.embed(), view=view, mention_author=False)
+
     @commands.command(name="delemoji")
+    @commands.has_permissions(administrator=True)
+    @commands.guild_only()
     async def delemoji(self, ctx: commands.Context, *, target: str = ""):
-        """Delete one or more emojis from this server: $delemoji <emoji/name>."""
-        if ctx.guild is None:
-            raise VCError("This command only works in a server.")
-        if ctx.author.id != ctx.guild.owner_id and not ctx.author.guild_permissions.administrator:
-            raise VCError("Only this server's owner or an administrator can delete emojis.")
-        if not target.strip():
-            raise VCError("Use `$delemoji <emoji or name>`.")
-        await self.text_remove(ctx, "emoji", target, undo=False)
+        """Delete emojis from this server: `$delemoji` opens a menu where you just pick them (server admins)."""
+        await self.delete_menu(ctx, "emoji", target)
 
     @commands.command(name="delsticker")
+    @commands.has_permissions(administrator=True)
+    @commands.guild_only()
     async def delsticker(self, ctx: commands.Context, *, target: str = ""):
-        """Delete one or more stickers from this server: $delsticker <name>."""
-        if ctx.guild is None:
-            raise VCError("This command only works in a server.")
-        if ctx.author.id != ctx.guild.owner_id and not ctx.author.guild_permissions.administrator:
-            raise VCError("Only this server's owner or an administrator can delete stickers.")
-        if not target.strip():
-            raise VCError("Use `$delsticker <sticker name>`.")
-        await self.text_remove(ctx, "sticker", target, undo=False)
+        """Delete stickers from this server: `$delsticker` opens a menu where you just pick them (server admins)."""
+        await self.delete_menu(ctx, "sticker", target)
 
+    # ---------- $ei ----------
     @commands.hybrid_command(name="ei", aliases=["emojiids", "animated"],
                              description="List animated emojis with their IDs (or look up one emoji ID)")
     @app_commands.describe(search="Part of a name, `here` (this server only) or an emoji ID")

@@ -91,11 +91,11 @@
     },
     "panel_message_id": 1576407760931913879,
     "active_custom_vcs": {
-      "1580221070978326651": {
-        "owner": 1262248731353546763,
+      "1580482096395325624": {
+        "owner": 1358292499655036999,
         "banned": [],
         "block_drags": false,
-        "created": 1796824463.2300088
+        "created": 1796886696.5236363
       }
     }
   },
@@ -127,8 +127,15 @@
     "panel_message_id": null,
     "active_custom_vcs": {}
   },
+  "1532771590566314175": {
+    "server_name": "Blox Verse | Dragon gwy",
+    "join_to_create": null,
+    "interface": null,
+    "panel_message_id": null,
+    "active_custom_vcs": {}
+  },
   "1539934209530134618": {
-    "server_name": "Blox District | DAILY INVITE REWARDS!",
+    "server_name": "Hell Dynasty",
     "join_to_create": null,
     "interface": null,
     "panel_message_id": null,
@@ -142,7 +149,7 @@
     "active_custom_vcs": {}
   },
   "1547650379448188999": {
-    "server_name": "The Blaze Nebula | Drag GW",
+    "server_name": "The Divine Nebula | Drag GW",
     "join_to_create": null,
     "interface": null,
     "panel_message_id": null,
@@ -176,7 +183,7 @@
     "active_custom_vcs": {}
   },
   "1556044009661530124": {
-    "server_name": "Brainrot Hub | Daily Invite Rewards",
+    "server_name": "Brainrot Hub | Drag Giveaway",
     "join_to_create": null,
     "interface": null,
     "panel_message_id": null,
@@ -294,6 +301,13 @@
   },
   "1576383968163536979": {
     "server_name": "Lastrokuhira's",
+    "join_to_create": null,
+    "interface": null,
+    "panel_message_id": null,
+    "active_custom_vcs": {}
+  },
+  "1580732959311401003": {
+    "server_name": "NIGGERS",
     "join_to_create": null,
     "interface": null,
     "panel_message_id": null,

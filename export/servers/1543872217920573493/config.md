@@ -35,8 +35,8 @@
 
 - **role**: *none*
 - **users**:
-  - `1554945105981603880` → Mexy (mexzon_0205)
-  - `829689719633215498` → !Lol Vortex (_vortextheog)
+  - `1554945105981603880` → Blaze (mexzon_0205)
+  - `829689719633215498` → !Immortal (_still.immortal)
 
 ### Aliases
 
@@ -103,16 +103,21 @@
 ### AFK
 
 - **tag_enabled**: yes
-- **users**: *(empty)*
+- **users**:
+  - **829689719633215498** → !Immortal (_still.immortal):
+    - **reason**: AFK
+    - **since**: 1797047610 (2026-12-12 03:53 UTC)
+    - **old_nick**: *none*
+    - **mentions_waiting**: 0
 
 ### EVERYTHING saved for this server (raw settings, nothing left out)
 
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1554945105981603880` → Mexy (mexzon_0205)
-    - `829689719633215498` → !Lol Vortex (_vortextheog)
+    - `1554945105981603880` → Blaze (mexzon_0205)
+    - `829689719633215498` → !Immortal (_still.immortal)
 
 ### Players
 
-- 4 players stored in `data/kon.db` (full list: `export/players_1543872217920573493.csv`)
+- 5 players stored in `data/kon.db` (full list: `export/players_1543872217920573493.csv`)

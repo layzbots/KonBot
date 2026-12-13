@@ -29,7 +29,7 @@ CATEGORIES = {
     "BlackTea": ("BlackTea", "leaf"), "TimeTap": ("TimeTap", "stopwatch"), "Handfight": ("Handfight", "rock"), "Games": ("Games", "gamepad"), "GuessAnime": ("Guess the Anime", "star_fill"),
     "GuessEmoji": ("Guess the Emoji", "sparkles"), "SimonSays": ("Simon Says", "gamepad"), "ImageHost": ("Image Links", "image"), "Tags": ("Tags", "tag"),
     "Tickets": ("Tickets", "headset"), "Giveaway": ("Giveaways", "gift"), "SpecialRole": ("Special Roles", "crown"),
-    "SoulGuard": ("Temporary: Soul Stop", "ghost"), "LazyTop": ("Temporary: Lazy Top", "ghost"), "TempCmd": ("Temporary", "tools"),
+    "ProfileTools": ("Bot Profile", "palette"), "SoulGuard": ("Temporary: Soul Stop", "ghost"), "LazyTop": ("Temporary: Lazy Top", "ghost"), "TempCmd": ("Temporary", "tools"),
 }
 # $help is split into a few big groups (key -> (title, icon, short text, [categories in it]))
 GROUPS = {
@@ -38,7 +38,7 @@ GROUPS = {
     "voice": ("Voice", "speaker", "Custom VC and drag", ["VC", "Drag"]),
     "economy": ("Souls & Shop", "ghost", "Souls, badges, leaderboard, soul shop", ["Points", "Shop"]),
     "community": ("Community, Tickets & Giveaways", "headset", "Tickets, giveaways, self roles, autoreact, role commands", ["Tickets", "Giveaway", "SelfRoles", "Autoreact", "RoleCmds", "RoleTransfer", "SpecialRole"]),
-    "mod": ("Moderation & Admin", "setting", "Cleanup, command control, setup, backup", ["Purge", "CmdControl", "Interface", "Admin", "Backup", "SoulGuard", "LazyTop", "TempCmd"]),
+    "mod": ("Moderation & Admin", "setting", "Cleanup, command control, setup, backup, bot profile", ["Purge", "CmdControl", "Interface", "Admin", "Backup", "ProfileTools", "SoulGuard", "LazyTop", "TempCmd"]),
 }
 GROUP_OF = {cog: key for key, (_, _, _, cogs) in GROUPS.items() for cog in cogs}
 
@@ -73,10 +73,10 @@ DESC = {
     "selfrole": "Self-role overview", "selfrole setup": "Open the self-role editor", "setsr": "Set the self-role channel and post it",
     "editsr": "Edit banner, title, roles, emojis", "addemoji": "Add emojis from a reply, an attached / replied image or GIF (`$ae name`), or a whole **.zip** of images / GIFs (skips look-alikes) - buttons: Undo / Remove / Rename (`$ae rename <emoji> <new name>`)",
     "addsticker": "Add a sticker from a reply, or from an attached / replied image (`$as name`) - buttons: Undo / Remove / Rename",
-    "delemoji": "Delete emojis from this server (`$delemoji <emoji or name>`)",
-    "delsticker": "Delete stickers from this server (`$delsticker <name>`)",
-    "editbot": "Bot owner only: change Kon's nickname and server avatar in this server",
-    "editprofile": "Bot owner only: change display-name font/effect/hex colors or refresh the style",
+    "delemoji": "Delete emojis: pick them from a menu (page, search, select all) - or `$delemoji <emoji or name>`",
+    "delsticker": "Delete stickers: pick them from a menu (page, search, select all) - or `$delsticker <name>`",
+    "editbot": "Change Kon's nickname and server avatar in this server",
+    "editprofile": "Change display-name font / effect / hex colors, or `refresh` the style",
     "purgebot": "Delete bot + command messages (default 10, max 500)",
     "purgemember": "Delete a member's messages: `$p @member 50` or reply + `$p` (default 10, max 500)",
     "customvc": "Set the join-to-create channel", "customvc config": "Who can't be vc-banned, kicked or muted", "vcconfig": "Pick the staff roles nobody can vc-ban / kick / mute (`$vc config`)",
@@ -609,11 +609,8 @@ class Meta(commands.Cog):
 
     @staticmethod
     def _cog_bucket(pages: dict, cog: str) -> tuple:
-        gkey = GROUP_OF.get(cog, "other")
-        if gkey in GROUPS:
-            title, icon, text, _ = GROUPS[gkey]
-        else:
-            title, icon, text = "More", "menu", "Everything else"
+        gkey = GROUP_OF.get(cog, "general")                 # unlisted cogs go to General & Utility (there is no "More" any more)
+        title, icon, text, _ = GROUPS[gkey]
         group = pages.setdefault(gkey, (title, icon, text, {}))
         ctitle, cicon = CATEGORIES.get(cog, (cog, "menu"))
         return group[3].setdefault(cog, (ctitle, cicon, {}))

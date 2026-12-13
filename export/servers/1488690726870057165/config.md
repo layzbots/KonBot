@@ -79,11 +79,11 @@
       - **vc_need_muted**: no
       - **vc_disabled_channels**: *(empty)*
 - **active_custom_vcs**:
-  - **1580221070978326651** → #anshumanfr_:
-    - **owner**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+  - **1580482096395325624** → #Until DoomsDay:
+    - **owner**: `1358292499655036999` → ឵឵឵ ឵឵឵ ឵឵឵ ឵឵឵ ឵឵឵ ឵឵ (anshuman.ka.alt)
     - **banned**: *(empty)*
     - **block_drags**: no
-    - **created**: 1796824463 (2026-12-09 13:54 UTC)
+    - **created**: 1796886697 (2026-12-10 07:11 UTC)
 
 ### Custom VC protection ($customvc config)
 
@@ -167,7 +167,7 @@
     - **guild_id**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **role_id**: `1488691208019771402` → @ゝAura Gold ⌝
     - **price**: 500
-    - **stock**: 2
+    - **stock**: 1
     - **emoji**: `<:Kool:1569605493607890995>`
     - **position**: 2
   - #3
@@ -183,7 +183,7 @@
     - **guild_id**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **role_id**: `1488691206891503758` → @ゝNot Bull ⌝
     - **price**: 500
-    - **stock**: 2
+    - **stock**: 1
     - **emoji**: `<:cute:1569605481364852909>`
     - **position**: 4
   - #5
@@ -216,7 +216,7 @@
 - **role**: `1569999856171229255` → @︲No Prefix 」
 - **users**:
   - `1418875905085935637` → 🜲 SeNvaTor 'メD | 神 (senvator.)
-  - `650534818517483526` → Why So Aalsi? (whysolayz)
+  - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
   - `1502959831772823762` → DeadSoul (.thedeadsoul)
 
 ### Aliases
@@ -327,7 +327,7 @@ __select category from the dropdown menu to contact us__`
     - **max_open**: 1
     - **name_format**: ticket-{user}
     - **opener_can_close**: no
-- **counter**: 22
+- **counter**: 24
 - **blacklist**: *(empty)*
 - **tickets**:
   - **1573974490554044548** → #ticket-luffy_07_09:
@@ -339,9 +339,9 @@ __select category from the dropdown menu to contact us__`
     - **question**: Kindly mention the amount
     - **opener**: `1513085640642920458` → Luffy !¡ (luffy_07_09)
     - **created**: 1795335162 (2026-11-22 08:12 UTC)
-    - **claimed_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **claimed_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **claimed_at**: 1795335167 (2026-11-22 08:12 UTC)
-    - **first_reply_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **first_reply_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **first_reply_at**: 1795335170 (2026-11-22 08:12 UTC)
     - **answer**: 500k
     - **log**:
@@ -358,7 +358,7 @@ __select category from the dropdown menu to contact us__`
     - **question**: Kindly mention the amount
     - **opener**: `1407327765933461606` → !ꜱᴇɴᴘᴀɪ_xᴅ (yourzoru)
     - **created**: 1795450485 (2026-11-23 16:14 UTC)
-    - **claimed_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **claimed_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **claimed_at**: 1795495873 (2026-11-24 04:51 UTC)
     - **first_reply_by**: `1554945105981603880` → [H MOD] Kartik (mexzon_0205)
     - **first_reply_at**: 1795450512 (2026-11-23 16:15 UTC)
@@ -368,29 +368,29 @@ __select category from the dropdown menu to contact us__`
       - `1574458194493972553`
     - **closing**: no
     - **welcome_msg**: `1574458192396689620`
-  - **1577281341882368112** → #ticket-pronikhilbro007:
-    - **num**: 21
-    - **channel**: `1577281341882368112` → #ticket-pronikhilbro007
-    - **name**: ticket-pronikhilbro007
+  - **1581037306154983454** → #ticket-whoknow_08:
+    - **num**: 24
+    - **channel**: `1581037306154983454` → #ticket-whoknow_08
+    - **name**: ticket-whoknow_08
     - **panel**: main
-    - **category**: dsw-support
-    - **category_name**: General Support
-    - **question**: Kindly Mention your issue!
-    - **opener**: `1214800662102020107` → T Mod | KuzeNikhil (pronikhilbro007)
-    - **created**: 1796123579 (2026-12-01 11:12 UTC)
-    - **claimed_by**: *none*
-    - **claimed_at**: *none*
-    - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
-    - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
-    - **answer**: .
+    - **category**: df8fd6b2
+    - **category_name**: Currency Loan
+    - **question**: Kindly mention the amount
+    - **opener**: `743845224287043665` → 𓄀 Whoknow (whoknow_08)
+    - **created**: 1797019070 (2026-12-11 19:57 UTC)
+    - **claimed_by**: `1418933578007580683` → T Mod | Sᴀᴛᴏʀᴜᴜ (itsme_satoruu)
+    - **claimed_at**: 1797039340 (2026-12-12 01:35 UTC)
+    - **first_reply_by**: `1409148182944022699` → [T MOD] BRAVY (bravyrz)
+    - **first_reply_at**: 1797019087 (2026-12-11 19:58 UTC)
+    - **answer**: 1m ka lone lena hai
     - **log**:
       - `1570531039187566715` → #︲🛠・opened」
-      - `1577281345187741720`
+      - `1581037311368499273`
     - **closing**: no
-    - **welcome_msg**: `1577281342977212585`
+    - **welcome_msg**: `1581037307547361442`
 - **stats**:
-  - **opened**: 22
-  - **closed**: 19
+  - **opened**: 24
+  - **closed**: 21
 
 ### Giveaways ($giveaway)
 
@@ -465,7 +465,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
     - **msg**: `1574623540207026270`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795489907 (2026-11-24 03:11 UTC)
     - **end**: 1795576306
     - **cfg**:
@@ -527,7 +527,7 @@ __select category from the dropdown menu to contact us__`
     - **valid**: 1
     - **ended**: 1795576310 (2026-11-25 03:11 UTC)
     - **winners**:
-      - `650534818517483526` → Why So Aalsi? (whysolayz)
+      - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **entries**: 1
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -537,7 +537,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
     - **msg**: `1574624507035918348`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795490137 (2026-11-24 03:15 UTC)
     - **end**: 1795576537
     - **cfg**:
@@ -604,7 +604,7 @@ __select category from the dropdown menu to contact us__`
     - **ended**: 1795576540 (2026-11-25 03:15 UTC)
     - **winners**:
       - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-      - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+      - `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
     - **entries**: 7
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -614,7 +614,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
     - **msg**: `1574630785024135219`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795491634 (2026-11-24 03:40 UTC)
     - **end**: 1795578034
     - **cfg**:
@@ -679,7 +679,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -694,7 +694,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
     - **msg**: `1574631196334362695`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795491732 (2026-11-24 03:42 UTC)
     - **end**: 1795578131
     - **cfg**:
@@ -757,13 +757,13 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
     - **ended**: 1795578131 (2026-11-25 03:42 UTC)
     - **winners**:
-      - `650534818517483526` → Why So Aalsi? (whysolayz)
+      - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **entries**: 4
     - **users_with_counted_messages**: 38
     - **inviters**: 0
@@ -773,7 +773,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
     - **msg**: `1574634081432379435`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795492420 (2026-11-24 03:53 UTC)
     - **end**: 1795578819
     - **cfg**:
@@ -836,13 +836,13 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 14
     - **ended**: 1795578822 (2026-11-25 03:53 UTC)
     - **winners**:
-      - `743845224287043665` → whoknow_08 (whoknow_08)
+      - `743845224287043665` → 𓄀 Whoknow (whoknow_08)
       - `1455775148962746411` → OG_ARYAN (aryan_0825)
     - **entries**: 14
     - **users_with_counted_messages**: 0
@@ -853,7 +853,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
     - **msg**: `1576753900680118315`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795997824 (2026-11-30 00:17 UTC)
     - **end**: 1796084224
     - **cfg**:
@@ -916,7 +916,7 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 0
@@ -931,7 +931,7 @@ __select category from the dropdown menu to contact us__`
     - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
     - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
     - **msg**: `1576754043102171309`
-    - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **start**: 1795997857 (2026-11-30 00:17 UTC)
     - **end**: 1796084257
     - **cfg**:
@@ -994,13 +994,13 @@ __select category from the dropdown menu to contact us__`
         - **task**:
           - **enabled**: no
           - **phrase**: happy birthday
-          - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+          - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
           - **channel**: *none*
     - **status**: ended
     - **valid**: 1
     - **ended**: 1796084258 (2026-12-01 00:17 UTC)
     - **winners**:
-      - `650534818517483526` → Why So Aalsi? (whysolayz)
+      - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **entries**: 1
     - **users_with_counted_messages**: 0
     - **inviters**: 0
@@ -1066,7 +1066,7 @@ __select category from the dropdown menu to contact us__`
     - **task**:
       - **enabled**: no
       - **phrase**: happy birthday
-      - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+      - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
       - **channel**: *none*
 - **deleted**: *(empty)*
 
@@ -1079,13 +1079,13 @@ __select category from the dropdown menu to contact us__`
   - `1488691206891503758` → @ゝNot Bull ⌝
   - `1488691206375608330` → @ゝLoop ⌝
 - **users**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - `<:LazyCafeDogesh:1570285024895434802>`
   - **1425991437396217960** → [MOD] Sofiyaa (sofiya2.0.0):
     - `<a:Nova_Quenn:1572638654252187669>`
   - **1548153523709943863**:
     - `<a:Madira_eating:1570284028093792286>`
-  - **743845224287043665** → whoknow_08 (whoknow_08):
+  - **743845224287043665** → 𓄀 Whoknow (whoknow_08):
     - `<a:Cat:1570284005067198464>`
   - **1086203964300730449**:
     - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -1119,7 +1119,7 @@ __select category from the dropdown menu to contact us__`
 ### Game stats
 
 - **timetap**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 3
     - **false_starts**: 2
     - **taps**: 14
@@ -1131,7 +1131,7 @@ __select category from the dropdown menu to contact us__`
     - **best_clean**: 6
     - **best_ms**: 1067
     - **train_best_avg**: 1172
-  - **1028298097664733215** → Nope {>.<} (nontastic_player):
+  - **1028298097664733215** → Nope {>.<} (nontastic.uk):
     - **games**: 4
     - **false_starts**: 1
     - **taps**: 18
@@ -1190,7 +1190,7 @@ __select category from the dropdown menu to contact us__`
     - **train_runs**: 0
     - **best_clean**: 0
 - **handfight**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 6
     - **titles**: 4
     - **rounds_won**: 9
@@ -1278,7 +1278,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡゙....Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → AnshumanFR_   𓏲𝄢 (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -1301,7 +1301,7 @@ __select category from the dropdown menu to contact us__`
     - **paper**: 2
     - **scissors**: 2
 - **guessanime**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 3
     - **wins**: 1
     - **points**: 867
@@ -1332,7 +1332,7 @@ __select category from the dropdown menu to contact us__`
     - **correct**: 6
     - **best**: 959
 - **guessemoji**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 1
     - **wins**: 1
     - **points**: 362
@@ -1356,7 +1356,7 @@ __select category from the dropdown menu to contact us__`
     - **url**: https://cdn.discordapp.com/attachments/1572381729233051669/1572382140719566910/img-1.jpg?ex=6afe2a7b&is=6afcd8fb&hm=7dc1873b7f51d216fcd45fa9d66a08d3670041fe7dcdf081e0dd6ef0b57cb025&
     - **t**: jpg
     - **s**: 99697
-    - **by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+    - **by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - **ts**: 1794955515
 
 ### Tags ($tag)
@@ -1389,8 +1389,8 @@ __select category from the dropdown menu to contact us__`
 ### Extra owners ($konextra - this server only)
 
 - #1
-  - **id**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
-  - **name**: ♡゙....Anshu >_< (anshumanfr_)
+  - **id**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
+  - **name**: AnshumanFR_   𓏲𝄢 (anshumanfr_)
   - **found**: yes
 - #2
   - **id**: `1154489620499800127` → lzyooo
@@ -1406,11 +1406,6 @@ __select category from the dropdown menu to contact us__`
     - **since**: 1794505671 (2026-11-12 17:47 UTC)
     - **old_nick**: *none*
     - **mentions_waiting**: 0
-  - **1502235313081290855** → Locked In (gottalockin_.):
-    - **reason**: gn
-    - **since**: 1794852924 (2026-11-16 18:15 UTC)
-    - **old_nick**: *none*
-    - **mentions_waiting**: 1
   - **1172102565291364375**:
     - **reason**: phone is not charged
     - **since**: 1796007744 (2026-11-30 03:02 UTC)
@@ -1419,11 +1414,6 @@ __select category from the dropdown menu to contact us__`
   - **1458784851669811222** → Carbon (1carbon_):
     - **reason**: AFK
     - **since**: 1796053282 (2026-11-30 15:41 UTC)
-    - **old_nick**: *none*
-    - **mentions_waiting**: 0
-  - **1297140568207527966** → NiMbuu The GreAt (nimbuu.the.great):
-    - **reason**: kashmir posting bye
-    - **since**: 1796577275 (2026-12-06 17:14 UTC)
     - **old_nick**: *none*
     - **mentions_waiting**: 0
 
@@ -1444,13 +1434,13 @@ __select category from the dropdown menu to contact us__`
     - `1488691206891503758` → @ゝNot Bull ⌝
     - `1488691206375608330` → @ゝLoop ⌝
   - **users**:
-    - **650534818517483526** → Why So Aalsi? (whysolayz):
+    - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
       - `<:LazyCafeDogesh:1570285024895434802>`
     - **1425991437396217960** → [MOD] Sofiyaa (sofiya2.0.0):
       - `<a:Nova_Quenn:1572638654252187669>`
     - **1548153523709943863**:
       - `<a:Madira_eating:1570284028093792286>`
-    - **743845224287043665** → whoknow_08 (whoknow_08):
+    - **743845224287043665** → 𓄀 Whoknow (whoknow_08):
       - `<a:Cat:1570284005067198464>`
     - **1086203964300730449**:
       - `<a:Oliviaaa_nooooo:1570284034532188210>`
@@ -1551,7 +1541,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
       - **msg**: `1574623540207026270`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795489907 (2026-11-24 03:11 UTC)
       - **end**: 1795576306
       - **cfg**:
@@ -1613,7 +1603,7 @@ __select category from the dropdown menu to contact us__`
       - **valid**: 1
       - **ended**: 1795576310 (2026-11-25 03:11 UTC)
       - **winners**:
-        - `650534818517483526` → Why So Aalsi? (whysolayz)
+        - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **entries**: 1
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -1623,7 +1613,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
       - **msg**: `1574624507035918348`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795490137 (2026-11-24 03:15 UTC)
       - **end**: 1795576537
       - **cfg**:
@@ -1690,7 +1680,7 @@ __select category from the dropdown menu to contact us__`
       - **ended**: 1795576540 (2026-11-25 03:15 UTC)
       - **winners**:
         - `1414153115602518067` → 🜲 Shaitan Ladka ツ (shaitan_ladka)
-        - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+        - `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
       - **entries**: 7
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -1700,7 +1690,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
       - **msg**: `1574630785024135219`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795491634 (2026-11-24 03:40 UTC)
       - **end**: 1795578034
       - **cfg**:
@@ -1765,7 +1755,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -1780,7 +1770,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
       - **msg**: `1574631196334362695`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795491732 (2026-11-24 03:42 UTC)
       - **end**: 1795578131
       - **cfg**:
@@ -1843,13 +1833,13 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
       - **ended**: 1795578131 (2026-11-25 03:42 UTC)
       - **winners**:
-        - `650534818517483526` → Why So Aalsi? (whysolayz)
+        - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **entries**: 4
       - **users_with_counted_messages**: 38
       - **inviters**: 0
@@ -1859,7 +1849,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
       - **msg**: `1574634081432379435`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795492420 (2026-11-24 03:53 UTC)
       - **end**: 1795578819
       - **cfg**:
@@ -1922,13 +1912,13 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 14
       - **ended**: 1795578822 (2026-11-25 03:53 UTC)
       - **winners**:
-        - `743845224287043665` → whoknow_08 (whoknow_08)
+        - `743845224287043665` → 𓄀 Whoknow (whoknow_08)
         - `1455775148962746411` → OG_ARYAN (aryan_0825)
       - **entries**: 14
       - **users_with_counted_messages**: 0
@@ -1939,7 +1929,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1517397020049014926` → #🌿︲giveaway⌝
       - **msg**: `1576753900680118315`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795997824 (2026-11-30 00:17 UTC)
       - **end**: 1796084224
       - **cfg**:
@@ -2002,7 +1992,7 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 0
@@ -2017,7 +2007,7 @@ __select category from the dropdown menu to contact us__`
       - **gid**: `1488690726870057165` → server Dark ︲ Spider's Web
       - **ch**: `1572381729233051669` → #︲🛠・bot-kon」
       - **msg**: `1576754043102171309`
-      - **host**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **host**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **start**: 1795997857 (2026-11-30 00:17 UTC)
       - **end**: 1796084257
       - **cfg**:
@@ -2080,13 +2070,13 @@ __select category from the dropdown menu to contact us__`
           - **task**:
             - **enabled**: no
             - **phrase**: happy birthday
-            - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+            - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
             - **channel**: *none*
       - **status**: ended
       - **valid**: 1
       - **ended**: 1796084258 (2026-12-01 00:17 UTC)
       - **winners**:
-        - `650534818517483526` → Why So Aalsi? (whysolayz)
+        - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **entries**: 1
       - **users_with_counted_messages**: 0
       - **inviters**: 0
@@ -2152,13 +2142,13 @@ __select category from the dropdown menu to contact us__`
       - **task**:
         - **enabled**: no
         - **phrase**: happy birthday
-        - **target**: `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+        - **target**: `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
         - **channel**: *none*
   - **deleted**: *(empty)*
 - **guessanime**:
   - **channel**: `1575970396094599298` → #🎄︲guessanime⌝
 - **guessanime_stats**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 3
     - **wins**: 1
     - **points**: 867
@@ -2191,7 +2181,7 @@ __select category from the dropdown menu to contact us__`
 - **guessemoji**:
   - **channel**: `1575970446325846046` → #🎄︲guessemojie⌝
 - **guessemoji_stats**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 1
     - **wins**: 1
     - **points**: 362
@@ -2206,7 +2196,7 @@ __select category from the dropdown menu to contact us__`
 - **handfight**:
   - **channel**: `1572828244758241330` → #🎄︲handfight⌝
 - **handfight_stats**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 6
     - **titles**: 4
     - **rounds_won**: 9
@@ -2294,7 +2284,7 @@ __select category from the dropdown menu to contact us__`
     - **rock**: 3
     - **paper**: 1
     - **scissors**: 2
-  - **1262248731353546763** → ♡゙....Anshu >_< (anshumanfr_):
+  - **1262248731353546763** → AnshumanFR_   𓏲𝄢 (anshumanfr_):
     - **games**: 1
     - **titles**: 0
     - **rounds_won**: 0
@@ -2325,13 +2315,13 @@ __select category from the dropdown menu to contact us__`
       - **url**: https://cdn.discordapp.com/attachments/1572381729233051669/1572382140719566910/img-1.jpg?ex=6afe2a7b&is=6afcd8fb&hm=7dc1873b7f51d216fcd45fa9d66a08d3670041fe7dcdf081e0dd6ef0b57cb025&
       - **t**: jpg
       - **s**: 99697
-      - **by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **ts**: 1794955515
 - **noprefix**:
   - **role**: `1569999856171229255` → @︲No Prefix 」
   - **users**:
     - `1418875905085935637` → 🜲 SeNvaTor 'メD | 神 (senvator.)
-    - `650534818517483526` → Why So Aalsi? (whysolayz)
+    - `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
     - `1502959831772823762` → DeadSoul (.thedeadsoul)
 - **points**:
   - **chat_enabled**: yes
@@ -2456,7 +2446,7 @@ __select category from the dropdown menu to contact us__`
       - **max_open**: 1
       - **name_format**: ticket-{user}
       - **opener_can_close**: no
-  - **counter**: 22
+  - **counter**: 24
   - **blacklist**: *(empty)*
   - **tickets**:
     - **1573974490554044548** → #ticket-luffy_07_09:
@@ -2468,9 +2458,9 @@ __select category from the dropdown menu to contact us__`
       - **question**: Kindly mention the amount
       - **opener**: `1513085640642920458` → Luffy !¡ (luffy_07_09)
       - **created**: 1795335162 (2026-11-22 08:12 UTC)
-      - **claimed_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **claimed_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **claimed_at**: 1795335167 (2026-11-22 08:12 UTC)
-      - **first_reply_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **first_reply_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **first_reply_at**: 1795335170 (2026-11-22 08:12 UTC)
       - **answer**: 500k
       - **log**:
@@ -2487,7 +2477,7 @@ __select category from the dropdown menu to contact us__`
       - **question**: Kindly mention the amount
       - **opener**: `1407327765933461606` → !ꜱᴇɴᴘᴀɪ_xᴅ (yourzoru)
       - **created**: 1795450485 (2026-11-23 16:14 UTC)
-      - **claimed_by**: `650534818517483526` → Why So Aalsi? (whysolayz)
+      - **claimed_by**: `650534818517483526` → Why Itna Jada Aalsi 🥲 (whysolayz)
       - **claimed_at**: 1795495873 (2026-11-24 04:51 UTC)
       - **first_reply_by**: `1554945105981603880` → [H MOD] Kartik (mexzon_0205)
       - **first_reply_at**: 1795450512 (2026-11-23 16:15 UTC)
@@ -2497,35 +2487,35 @@ __select category from the dropdown menu to contact us__`
         - `1574458194493972553`
       - **closing**: no
       - **welcome_msg**: `1574458192396689620`
-    - **1577281341882368112** → #ticket-pronikhilbro007:
-      - **num**: 21
-      - **channel**: `1577281341882368112` → #ticket-pronikhilbro007
-      - **name**: ticket-pronikhilbro007
+    - **1581037306154983454** → #ticket-whoknow_08:
+      - **num**: 24
+      - **channel**: `1581037306154983454` → #ticket-whoknow_08
+      - **name**: ticket-whoknow_08
       - **panel**: main
-      - **category**: dsw-support
-      - **category_name**: General Support
-      - **question**: Kindly Mention your issue!
-      - **opener**: `1214800662102020107` → T Mod | KuzeNikhil (pronikhilbro007)
-      - **created**: 1796123579 (2026-12-01 11:12 UTC)
-      - **claimed_by**: *none*
-      - **claimed_at**: *none*
-      - **first_reply_by**: `1547837265961685072` → Lynx (lynx._.96)
-      - **first_reply_at**: 1796124111 (2026-12-01 11:21 UTC)
-      - **answer**: .
+      - **category**: df8fd6b2
+      - **category_name**: Currency Loan
+      - **question**: Kindly mention the amount
+      - **opener**: `743845224287043665` → 𓄀 Whoknow (whoknow_08)
+      - **created**: 1797019070 (2026-12-11 19:57 UTC)
+      - **claimed_by**: `1418933578007580683` → T Mod | Sᴀᴛᴏʀᴜᴜ (itsme_satoruu)
+      - **claimed_at**: 1797039340 (2026-12-12 01:35 UTC)
+      - **first_reply_by**: `1409148182944022699` → [T MOD] BRAVY (bravyrz)
+      - **first_reply_at**: 1797019087 (2026-12-11 19:58 UTC)
+      - **answer**: 1m ka lone lena hai
       - **log**:
         - `1570531039187566715` → #︲🛠・opened」
-        - `1577281345187741720`
+        - `1581037311368499273`
       - **closing**: no
-      - **welcome_msg**: `1577281342977212585`
+      - **welcome_msg**: `1581037307547361442`
   - **stats**:
-    - **opened**: 22
-    - **closed**: 19
+    - **opened**: 24
+    - **closed**: 21
 - **tictactoe**:
   - **channel**: `1572117193712209960` → #🎄︲tic_tac_toe⌝
 - **timetap**:
   - **channel**: `1572828188332007465` → #🎄︲timetap⌝
 - **timetap_stats**:
-  - **650534818517483526** → Why So Aalsi? (whysolayz):
+  - **650534818517483526** → Why Itna Jada Aalsi 🥲 (whysolayz):
     - **games**: 3
     - **false_starts**: 2
     - **taps**: 14
@@ -2537,7 +2527,7 @@ __select category from the dropdown menu to contact us__`
     - **best_clean**: 6
     - **best_ms**: 1067
     - **train_best_avg**: 1172
-  - **1028298097664733215** → Nope {>.<} (nontastic_player):
+  - **1028298097664733215** → Nope {>.<} (nontastic.uk):
     - **games**: 4
     - **false_starts**: 1
     - **taps**: 18
@@ -2598,4 +2588,4 @@ __select category from the dropdown menu to contact us__`
 
 ### Players
 
-- 193 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)
+- 202 players stored in `data/kon.db` (full list: `export/players_1488690726870057165.csv`)

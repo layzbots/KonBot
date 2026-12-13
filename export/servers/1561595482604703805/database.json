@@ -4,20 +4,20 @@
   {
    "guild_id": 1561595482604703805,
    "user_id": 676593273506103300,
-   "points": 97,
+   "points": 99,
    "chat_total": 29,
    "chat_progress": 29,
-   "vc_total": 29355,
-   "vc_progress": 255
+   "vc_total": 29712,
+   "vc_progress": 12
   },
   {
    "guild_id": 1561595482604703805,
    "user_id": 1418933578007580683,
-   "points": 81,
-   "chat_total": 133,
-   "chat_progress": 33,
-   "vc_total": 23784,
-   "vc_progress": 84
+   "points": 83,
+   "chat_total": 153,
+   "chat_progress": 3,
+   "vc_total": 24141,
+   "vc_progress": 141
   },
   {
    "guild_id": 1561595482604703805,
@@ -59,8 +59,8 @@
    "guild_id": 1561595482604703805,
    "user_id": 1517493672931758162,
    "points": 1,
-   "chat_total": 58,
-   "chat_progress": 8,
+   "chat_total": 68,
+   "chat_progress": 18,
    "vc_total": 29,
    "vc_progress": 29
   },
@@ -115,6 +115,42 @@
    "points": 1,
    "chat_total": 50,
    "chat_progress": 0,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1556593130969632842,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1476876784531280026,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1516840098451292160,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1566779478125051982,
+   "points": 0,
+   "chat_total": 1,
+   "chat_progress": 1,
    "vc_total": 0,
    "vc_progress": 0
   }
@@ -2283,15 +2319,61 @@
    "delta": 1,
    "reason": "chat",
    "ts": 1796819141.4419045
+  },
+  {
+   "id": 37524,
+   "guild_id": 1561595482604703805,
+   "user_id": 1418933578007580683,
+   "delta": 1,
+   "reason": "chat",
+   "ts": 1796834541.3380613
+  },
+  {
+   "id": 37773,
+   "guild_id": 1561595482604703805,
+   "user_id": 676593273506103300,
+   "delta": 1,
+   "reason": "vc",
+   "ts": 1796880151.5913477
+  },
+  {
+   "id": 37774,
+   "guild_id": 1561595482604703805,
+   "user_id": 1418933578007580683,
+   "delta": 1,
+   "reason": "vc",
+   "ts": 1796880331.565068
+  },
+  {
+   "id": 37775,
+   "guild_id": 1561595482604703805,
+   "user_id": 676593273506103300,
+   "delta": 1,
+   "reason": "vc",
+   "ts": 1796880451.5708084
   }
  ],
  "left_members": [
   {
    "guild_id": 1561595482604703805,
-   "user_id": 1413175756590419998,
-   "name": "ArchAngeL (@thearcangelgod)",
-   "roles": "[1571374956334419978, 1571374953696075857, 1570104091395493928, 1570104085900955730, 1571374905541398560, 1571374891997986858]",
-   "left_ts": 1796819164.9445806
+   "user_id": 1321469633823244321,
+   "name": "Mickeyy (@nexusmickey)",
+   "roles": "[1570104085900955730]",
+   "left_ts": 1796830192.4661593
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1545055947389669516,
+   "name": "Enderbrine6798 (@enderbrine6798_52835)",
+   "roles": "[1570104102808195213, 1570104095254249476, 1570104093622407269, 1570104091395493928, 1570104085900955730]",
+   "left_ts": 1796876807.7963557
+  },
+  {
+   "guild_id": 1561595482604703805,
+   "user_id": 1430571864899584061,
+   "name": "Mai hu Suresh (@epicsuresh)",
+   "roles": "[1571374956334419978, 1571374953696075857, 1570104091395493928, 1570104085900955730]",
+   "left_ts": 1796984535.3750353
   }
  ],
  "aura_log": [],

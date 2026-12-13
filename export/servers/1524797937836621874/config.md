@@ -35,7 +35,7 @@
 
 - **role**: *none*
 - **users**:
-  - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+  - `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
   - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Aliases
@@ -110,9 +110,9 @@
 - **noprefix**:
   - **role**: *none*
   - **users**:
-    - `1262248731353546763` → ♡゙....Anshu >_< (anshumanfr_)
+    - `1262248731353546763` → AnshumanFR_   𓏲𝄢 (anshumanfr_)
     - `1538573910839140575` → Patrick Badmosh (patrickbadmosh)
 
 ### Players
 
-- 51 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)
+- 52 players stored in `data/kon.db` (full list: `export/players_1524797937836621874.csv`)

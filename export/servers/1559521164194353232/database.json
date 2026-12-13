@@ -14,8 +14,8 @@
    "guild_id": 1559521164194353232,
    "user_id": 883620221112434718,
    "points": 2,
-   "chat_total": 128,
-   "chat_progress": 28,
+   "chat_total": 136,
+   "chat_progress": 36,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -95,8 +95,8 @@
    "guild_id": 1559521164194353232,
    "user_id": 1393855216008298516,
    "points": 0,
-   "chat_total": 7,
-   "chat_progress": 7,
+   "chat_total": 10,
+   "chat_progress": 10,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -149,14 +149,41 @@
    "guild_id": 1559521164194353232,
    "user_id": 1461714967236706385,
    "points": 0,
-   "chat_total": 5,
-   "chat_progress": 5,
+   "chat_total": 6,
+   "chat_progress": 6,
    "vc_total": 0,
    "vc_progress": 0
   },
   {
    "guild_id": 1559521164194353232,
    "user_id": 1534498624988250224,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1434102535140016201,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1442811148700221494,
+   "points": 0,
+   "chat_total": 2,
+   "chat_progress": 2,
+   "vc_total": 0,
+   "vc_progress": 0
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1291062211573190738,
    "points": 0,
    "chat_total": 2,
    "chat_progress": 2,
@@ -195,7 +222,22 @@
    "ts": 1796421900.2217197
   }
  ],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1446446256825040966,
+   "name": "𝓔𝓷𝓭𝓮𝓻_𝓰𝓸𝓭_ (@ender_god_xd)",
+   "roles": "[1570469541564391616, 1559531207127994418]",
+   "left_ts": 1796968788.5157511
+  },
+  {
+   "guild_id": 1559521164194353232,
+   "user_id": 1398668523999330374,
+   "name": "Deadxlegend (@deadxlegend_1)",
+   "roles": "[1559531207127994418]",
+   "left_ts": 1796977572.2135508
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }

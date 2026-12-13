@@ -5,8 +5,8 @@
    "guild_id": 1562735431051903090,
    "user_id": 1556600326617042959,
    "points": 1,
-   "chat_total": 54,
-   "chat_progress": 4,
+   "chat_total": 61,
+   "chat_progress": 11,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -14,8 +14,8 @@
    "guild_id": 1562735431051903090,
    "user_id": 728772603661254758,
    "points": 0,
-   "chat_total": 17,
-   "chat_progress": 17,
+   "chat_total": 18,
+   "chat_progress": 18,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -171,6 +171,15 @@
    "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
+  },
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 1384135259724976229,
+   "points": 0,
+   "chat_total": 15,
+   "chat_progress": 15,
+   "vc_total": 0,
+   "vc_progress": 0
   }
  ],
  "channel_progress": [],
@@ -188,7 +197,43 @@
    "ts": 1795771074.630478
   }
  ],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 1466814256623255592,
+   "name": "MARDARCHOD (@madarchodlaude10)",
+   "roles": "[]",
+   "left_ts": 1796917651.7876523
+  },
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 1336459320933748818,
+   "name": "Talzo2.0 (@talzo2.0)",
+   "roles": "[]",
+   "left_ts": 1796918739.851831
+  },
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 697293704062566402,
+   "name": "Axro (@axro_0)",
+   "roles": "[]",
+   "left_ts": 1796928043.547362
+  },
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 1456850142106878004,
+   "name": "☬ 𝐑𝐄𝐀𝐏𝐄𝐑 (@death_series)",
+   "roles": "[]",
+   "left_ts": 1797065270.3237655
+  },
+  {
+   "guild_id": 1562735431051903090,
+   "user_id": 1563976313180659752,
+   "name": "GOJOGAMINGDICER (@rudrablox0217)",
+   "roles": "[]",
+   "left_ts": 1797077379.8368127
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }

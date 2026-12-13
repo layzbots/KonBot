@@ -4,7 +4,7 @@
     "name": "Vortex's Empire | FREE REWARDS",
     "bot_is_in_server": true,
     "owner_id": 829689719633215498,
-    "members": 75
+    "members": 76
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -59,7 +59,14 @@
   "extra_owners": [],
   "afk": {
     "tag_enabled": true,
-    "users": {}
+    "users": {
+      "829689719633215498": {
+        "reason": "AFK",
+        "since": 1797047610.377974,
+        "old_nick": null,
+        "mentions_waiting": 0
+      }
+    }
   },
   "tickets (panels, categories, open tickets)": null,
   "giveaways (templates, running, ended)": null,
@@ -72,5 +79,5 @@
       ]
     }
   },
-  "players_in_database": 4
+  "players_in_database": 5
 }

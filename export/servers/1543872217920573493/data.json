@@ -6,6 +6,14 @@
   "vc_data.mutes": {},
   "vc_data.guild_owners": [],
   "vc_data.vc_setup": {},
-  "afk_data.afk": {},
+  "afk_data.afk": {
+    "1543872217920573493:829689719633215498": {
+      "reason": "AFK",
+      "since": 1797047610.377974,
+      "guild_id": 1543872217920573493,
+      "old_nick": null,
+      "mentions": []
+    }
+  },
   "afk_data.tag": true
 }

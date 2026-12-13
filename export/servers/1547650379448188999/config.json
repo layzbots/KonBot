@@ -1,10 +1,10 @@
 {
   "server": {
     "id": 1547650379448188999,
-    "name": "The Blaze Nebula | Drag GW",
+    "name": "The Divine Nebula | Drag GW",
     "bot_is_in_server": true,
     "owner_id": 1519731963244580987,
-    "members": 1156
+    "members": 1174
   },
   "custom_vc": {
     "join_to_create_channel": null,
@@ -154,7 +154,7 @@
   "extra_owners": [
     {
       "id": 1554945105981603880,
-      "name": "Hmm? (mexzon_0205)",
+      "name": "Blazee (mexzon_0205)",
       "found": true
     }
   ],
@@ -368,5 +368,5 @@
       }
     }
   },
-  "players_in_database": 587
+  "players_in_database": 632
 }

@@ -1,4 +1,6 @@
-"""Bot-owner tools for server-specific bot appearance and display-name styling."""
+"""Bot-owner tools for server-specific bot appearance and display-name styling.
+
+Both commands carry a real owner check, so only the bot owner can run them AND $help hides them from everybody else."""
 import base64
 import re
 from pathlib import Path
@@ -8,6 +10,7 @@ import discord
 from discord.http import Route
 from discord.ext import commands
 
+from core import checks
 from core.config import OWNER_IDS
 from core.errors import VCError
 from name_style import apply_name_style, load_style_config, save_style_config
@@ -48,6 +51,8 @@ class ProfileTools(commands.Cog):
         return None
 
     @commands.command(name="editbot")
+    @commands.guild_only()
+    @checks.true_owner_only()
     async def editbot(self, ctx, *, details: str = ""):
         """Change Kon's nickname and guild avatar in this server (bot owner only)."""
         if ctx.guild is None:
@@ -89,6 +94,7 @@ class ProfileTools(commands.Cog):
         await ctx.reply("Updated the bot's server-only appearance.", mention_author=False)
 
     @commands.command(name="editprofile")
+    @checks.true_owner_only()
     async def editprofile(self, ctx, *, settings: str = ""):
         """Set display-name font/effect/hex colors, or refresh styling across servers."""
         await self._require_owner(ctx)

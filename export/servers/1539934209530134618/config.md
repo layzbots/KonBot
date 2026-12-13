@@ -1,6 +1,6 @@
 # Kon - server configuration
 
-## Blox District | DAILY INVITE REWARDS!  (`1539934209530134618`)
+## Hell Dynasty  (`1539934209530134618`)
 
 ### Custom VC (join-to-create + control panel + live VCs)
 
@@ -57,7 +57,7 @@
 - **users**:
   - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
     - `<:awesome:1539949741457018983>`
-  - **1566815333447372985** → zoxy | comeback (eliteplayer738833639414041):
+  - **1566815333447372985** → eliteplayer738833639414041:
     - `<:shinzo_bade_log:1569663448604741812>`
 
 ### Aura ($aura config)
@@ -114,9 +114,9 @@
   - **users**:
     - **1556600326617042959** → 4LC_DR4K3N (4lc_dr4k3n):
       - `<:awesome:1539949741457018983>`
-    - **1566815333447372985** → zoxy | comeback (eliteplayer738833639414041):
+    - **1566815333447372985** → eliteplayer738833639414041:
       - `<:shinzo_bade_log:1569663448604741812>`
 
 ### Players
 
-- 136 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)
+- 154 players stored in `data/kon.db` (full list: `export/players_1539934209530134618.csv`)

@@ -5,8 +5,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1514498444201431040,
    "points": 0,
-   "chat_total": 34,
-   "chat_progress": 34,
+   "chat_total": 35,
+   "chat_progress": 35,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -14,8 +14,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556662987862052956,
    "points": 1,
-   "chat_total": 51,
-   "chat_progress": 1,
+   "chat_total": 52,
+   "chat_progress": 2,
    "vc_total": 0,
    "vc_progress": 0
   },
@@ -77,8 +77,8 @@
    "guild_id": 1566468143516221550,
    "user_id": 1556245317207334922,
    "points": 0,
-   "chat_total": 4,
-   "chat_progress": 4,
+   "chat_total": 5,
+   "chat_progress": 5,
    "vc_total": 0,
    "vc_progress": 0
   }
@@ -98,7 +98,15 @@
    "ts": 1796657313.556966
   }
  ],
- "left_members": [],
+ "left_members": [
+  {
+   "guild_id": 1566468143516221550,
+   "user_id": 1533062383805796524,
+   "name": "SIDDHVIAANPRO2 (@siddhviaanpro2)",
+   "roles": "[1566811187319021670]",
+   "left_ts": 1797080067.9038672
+  }
+ ],
  "aura_log": [],
  "transfer_log": []
 }
